@@ -70,42 +70,6 @@ const Reset = ({ onReset }: { onReset: () => void }) => {
   );
 };
 
-const StudySwitch = ({
-  on,
-  onChange,
-}: {
-  on: boolean;
-  onChange: (next: boolean) => void;
-}) => (
-  <button
-    type="button"
-    role="switch"
-    aria-checked={on}
-    onClick={() => onChange(!on)}
-    className={`flex items-center gap-x-2 text-xs font-bold uppercase tracking-wide duration-300 ${
-      on
-        ? "text-[var(--title-color)]"
-        : "text-[var(--muted-color)] hover:text-[var(--title-color)]"
-    }`}
-  >
-    Study mode
-    <span
-      aria-hidden
-      className={`flex h-[20px] w-[36px] items-center rounded-[999px] p-[3px] duration-300 ${
-        on ? "bg-[var(--primary-color)]" : "bg-[var(--body-color)]"
-      }`}
-    >
-      <span
-        className={`h-[14px] w-[14px] rounded-[999px] duration-300 ${
-          on
-            ? "translate-x-[16px] bg-[var(--on-primary)]"
-            : "bg-[var(--muted-color)]"
-        }`}
-      />
-    </span>
-  </button>
-);
-
 const chip =
   "flex items-center gap-x-2 rounded-md px-3 py-1 text-xs font-bold uppercase tracking-wide duration-300";
 
@@ -241,7 +205,7 @@ const Fill = ({
   );
 };
 
-const Count = ({ children }: { children: ReactNode }) => {
+export const Count = ({ children }: { children: ReactNode }) => {
   const ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
@@ -264,19 +228,8 @@ const Count = ({ children }: { children: ReactNode }) => {
   );
 };
 
-const Chip = ({
-  on,
-  tone,
-  onPick,
-  children,
-  disabled,
-}: {
-  on: boolean;
-  tone: string;
-  onPick: () => void;
-  children: ReactNode;
-  disabled?: boolean;
-}) => {
+// Gives a toggle button a small swell the moment it becomes the selected one.
+export const usePulse = (on: boolean) => {
   const ref = useRef<HTMLButtonElement>(null);
   const was = useRef(on);
 
@@ -295,6 +248,24 @@ const Chip = ({
     );
     return () => animation.cancel();
   }, [on]);
+
+  return ref;
+};
+
+const Chip = ({
+  on,
+  tone,
+  onPick,
+  children,
+  disabled,
+}: {
+  on: boolean;
+  tone: string;
+  onPick: () => void;
+  children: ReactNode;
+  disabled?: boolean;
+}) => {
+  const ref = usePulse(on);
 
   return (
     <button
@@ -477,8 +448,6 @@ const ChapterSet = ({
   left,
   onStart,
   onReset,
-  study,
-  onStudy,
 }: {
   chapters: ChapterType[];
   active: PickType | null;
@@ -496,8 +465,6 @@ const ChapterSet = ({
   left: number;
   onStart: (pick: PickType, at: number) => void;
   onReset: () => void;
-  study: boolean;
-  onStudy: (next: boolean) => void;
 }) => {
   const [open, setOpen] = useState<string | null>(null);
   const [arrow, setArrow] = useState(0);
@@ -584,7 +551,7 @@ const ChapterSet = ({
             }}
           >
             All
-            {lens === "all" && <Count>{total} questions</Count>}
+            {lens === "all" && <Count>{total}</Count>}
           </Chip>
 
           <Chip
@@ -599,7 +566,7 @@ const ChapterSet = ({
             }}
           >
             Incomplete
-            {lens === "incomplete" && <Count>{left} left</Count>}
+            {lens === "incomplete" && <Count>{left}</Count>}
           </Chip>
 
           {picker === "menu" && (
@@ -653,8 +620,7 @@ const ChapterSet = ({
           )}
         </span>
 
-        <span className="ml-auto flex flex-wrap items-center justify-end gap-x-5 gap-y-2 pl-3">
-          <StudySwitch on={study} onChange={onStudy} />
+        <span className="ml-auto pl-3">
           <Reset onReset={onReset} />
         </span>
       </div>

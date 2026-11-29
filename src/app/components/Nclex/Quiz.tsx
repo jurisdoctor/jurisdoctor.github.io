@@ -18,8 +18,6 @@ import {
   isHighlight,
   isMatching,
   isMulti,
-  answerStamp,
-  PickedType,
   isOrdered,
   keysOf,
   OptionType,
@@ -40,8 +38,6 @@ const POP = [
   { transform: "scale(0.995)" },
   { transform: "scale(1)" },
 ];
-
-const STUDY_PAUSE = 450;
 
 const Option = ({
   option,
@@ -142,23 +138,16 @@ const Aside = ({
   label,
   body,
   italic,
-  note,
 }: {
   label: string;
   body: string;
   italic?: boolean;
-  note?: string;
 }) => (
   <div>
     <span className="text-xs font-bold uppercase tracking-wide text-[var(--muted-color)]">
       {label}
     </span>
     <p className={`mt-1 max-w-[80ch] ${italic ? "italic" : ""}`}>{body}</p>
-    {note && (
-      <p className="mt-1.5 max-w-[80ch] text-sm italic text-[var(--muted-color)]">
-        {note}
-      </p>
-    )}
   </div>
 );
 
@@ -181,10 +170,6 @@ const Quiz = ({
   onStar,
   finalRedoOnly = false,
   jumpToAnswer = true,
-  study = false,
-  recallable = false,
-  picks,
-  onPicks,
 }: {
   label: string;
   questions: QuestionType[];
@@ -199,25 +184,10 @@ const Quiz = ({
   onStar?: (id: string) => void;
   finalRedoOnly?: boolean;
   jumpToAnswer?: boolean;
-  study?: boolean;
-  recallable?: boolean;
-  picks?: Record<string, PickedType>;
-  onPicks?: (id: string, picked: PickedType) => void;
 }) => {
-  const recallAt = (index: number) => {
-    const entry = questions[index];
-    if (!study || !recallable || !entry || !results[entry.id]) return undefined;
-    const kept = picks?.[entry.id];
-    return kept && kept.stamp === answerStamp(entry) ? kept : undefined;
-  };
   const [at, setAt] = useState(start);
-  const [recall, setRecall] = useState(() => recallAt(start));
-  const [chosen, setChosen] = useState<string[]>(() =>
-    Array.isArray(recall?.value) ? (recall.value as string[]) : [],
-  );
-  const [answered, setAnswered] = useState(!!recall);
-  const [reveal, setReveal] = useState(false);
-  const [leaving, setLeaving] = useState(false);
+  const [chosen, setChosen] = useState<string[]>([]);
+  const [answered, setAnswered] = useState(false);
   const [redo, setRedo] = useState(0);
   const [done, setDone] = useState(false);
   const topRef = useRef<HTMLDivElement>(null);
@@ -228,12 +198,12 @@ const Quiz = ({
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   useEffect(() => {
-    if (!answered || !reveal || !jumpToAnswer) return;
+    if (!answered || !jumpToAnswer) return;
     answerRef.current?.scrollIntoView({
       behavior: calm() ? "auto" : "smooth",
       block: "start",
     });
-  }, [answered, reveal, jumpToAnswer]);
+  }, [answered, jumpToAnswer]);
 
   const right = questions.filter(
     (entry) => results[entry.id] === "solved",
@@ -245,18 +215,9 @@ const Quiz = ({
   }, [at, onMove]);
 
   useEffect(() => {
-    const node = topRef.current;
-    if (redo === 0 || !node) return;
-    if (study && node.getBoundingClientRect().top >= 0) return;
-    node.scrollIntoView({ behavior: "auto", block: "start" });
-  }, [redo, study]);
-
-  const advance = useRef(() => {});
-  useEffect(() => {
-    if (!leaving) return;
-    const timer = window.setTimeout(() => advance.current(), STUDY_PAUSE);
-    return () => window.clearTimeout(timer);
-  }, [leaving]);
+    if (redo === 0) return;
+    topRef.current?.scrollIntoView({ behavior: "auto", block: "start" });
+  }, [redo]);
 
   const question = questions[at];
   if (!question) return null;
@@ -279,26 +240,20 @@ const Quiz = ({
     ? results[question.id] === "solved"
     : chosen.length === keys.length && keys.every((id) => chosen.includes(id));
 
-  const finish = (hit: boolean, value: unknown) => {
-    if (leaving) return;
-    onResult(question.id, hit);
-    onPicks?.(question.id, { stamp: answerStamp(question), value });
-    if (study) {
-      setLeaving(true);
-      return;
-    }
-    setReveal(true);
+  const settleBuilt = (hit: boolean) => {
     setAnswered(true);
+    onResult(question.id, hit);
   };
 
-  const settle = (picked: string[]) => {
+  const settle = (picks: string[]) => {
+    setAnswered(true);
     const hit =
-      picked.length === keys.length && keys.every((id) => picked.includes(id));
-    finish(hit, picked);
+      picks.length === keys.length && keys.every((id) => picks.includes(id));
+    onResult(question.id, hit);
   };
 
   const toggle = (id: string) => {
-    if (answered || leaving) return;
+    if (answered) return;
     if (!multi) {
       setChosen([id]);
       settle([id]);
@@ -309,25 +264,20 @@ const Quiz = ({
     );
   };
 
-  const clear = (kept?: PickedType) => {
-    setRecall(kept);
-    setChosen(Array.isArray(kept?.value) ? (kept.value as string[]) : []);
-    setAnswered(!!kept);
-    setReveal(false);
-    setLeaving(false);
+  const clear = () => {
+    setChosen([]);
+    setAnswered(false);
     setRedo((prev) => prev + 1);
   };
 
   const next = () => {
     if (at + 1 >= questions.length) {
-      setLeaving(false);
       setDone(true);
       return;
     }
     setAt(at + 1);
-    clear(recallAt(at + 1));
+    clear();
   };
-  advance.current = next;
 
   const redoQuestion = () => {
     clear();
@@ -366,9 +316,9 @@ const Quiz = ({
     <div
       ref={topRef}
       data-shapes-safe
-      className={`animate-fadeIn scroll-mt-4 rounded-xl bg-[var(--container-color)] p-7 shadow-xl ${
+      className={`animate-fadeIn scroll-mt-4 rounded-xl bg-[var(--container-color)] p-7 shadow-xl lg:scroll-mt-20 ${
         floatStar ? "relative" : ""
-      } ${leaving ? "pointer-events-none" : ""}`}
+      }`}
     >
       {question.caseId && (
         <div className="mb-4 rounded-2xl bg-[var(--chip-blue-soft)] p-4">
@@ -474,15 +424,15 @@ const Quiz = ({
       </div>
 
       {question.scenario && (
-        <p className="mb-4 rounded-2xl bg-[var(--body-color)] p-5 text-[var(--muted-color)]">
+        <p className="mb-4 rounded-2xl bg-[var(--body-color)] px-4 py-[6px] text-[var(--muted-color)]">
           {question.scenario}
         </p>
       )}
 
       {question.nursesNote && (
-        <div className="mb-4 rounded-2xl p-5">
+        <div className="mb-4 rounded-2xl bg-[var(--body-color)] px-4 pb-[6px] pt-[4px]">
           <span className="text-xs font-bold uppercase tracking-wide text-[var(--muted-color)]">
-            Nurses note
+            Nurse&apos;s note
           </span>
           <p className="mt-1 whitespace-pre-line text-[var(--muted-color)]">
             {question.nursesNote}
@@ -491,7 +441,7 @@ const Quiz = ({
       )}
 
       {question.baseline && (
-        <div className="mb-4 rounded-2xl bg-[var(--body-color)] p-5">
+        <div className="mb-4 rounded-2xl bg-[var(--body-color)] px-4 pb-[6px] pt-[4px]">
           <span className="text-xs font-bold uppercase tracking-wide text-[var(--muted-color)]">
             Baseline
           </span>
@@ -535,18 +485,20 @@ const Quiz = ({
         </div>
       )}
 
-      <p className={`mb-6 text-lg sm:text-base ${floatStar ? "pr-8" : ""}`}>
+      <p className={`mb-4 text-lg sm:text-base ${floatStar ? "pr-8" : ""}`}>
         <Temps>{question.stem}</Temps>
       </p>
 
-      <div ref={answerRef} className="scroll-mt-4">
+      <div
+        ref={answerRef}
+        className={`scroll-mt-4 ${built && !answered ? "[&>*]:mb-0" : ""}`}
+      >
         {bowtie ? (
           <Bowtie
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : marker ? (
@@ -554,8 +506,7 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : grid ? (
@@ -563,8 +514,7 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : ranked ? (
@@ -572,8 +522,7 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : gapped ? (
@@ -581,8 +530,7 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : paired ? (
@@ -590,8 +538,7 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={finish}
-            saved={recall?.value}
+            onSettle={settleBuilt}
             onClear={() => setAnswered(false)}
           />
         ) : (
@@ -640,11 +587,7 @@ const Quiz = ({
 
           <div className="mb-5 grid gap-y-4 rounded-2xl bg-[var(--body-color)] p-5">
             {question.takeaway ? (
-              <Aside
-                label="Takeaway"
-                body={question.takeaway}
-                note={question.coverage}
-              />
+              <Aside label="Takeaway" body={question.takeaway} />
             ) : (
               question.coverage && (
                 <Aside label="Client need" body={question.coverage} />
@@ -658,7 +601,7 @@ const Quiz = ({
           <div className="flex flex-wrap items-center gap-4">
             <button
               type="button"
-              disabled={!study && staged && !correct}
+              disabled={staged && !correct}
               onClick={next}
               className={button}
             >
@@ -670,7 +613,7 @@ const Quiz = ({
               </button>
             )}
 
-            {!study && staged && !correct && (
+            {staged && !correct && (
               <span className="text-sm text-[var(--muted-color)]">
                 Each step feeds the next, so get this one right before moving
                 on.

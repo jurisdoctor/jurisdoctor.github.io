@@ -130,11 +130,23 @@ html.no-bg-motion .bg-motion {
   display: none;
 }
 
+@font-face {
+  font-family: "Digits";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/inconsolata/v37/QlddNThLqRwH-OJ1UHjlKENVzkWGVkL3GZQmAwLyya15IDhunA.woff2")
+    format("woff2");
+  unicode-range: U+0030-0039;
+  size-adjust: 108%;
+}
+
 body {
   background-color: var(--body-color);
   color: var(--text-color);
   line-height: 1.7;
   font-family:
+    "Digits",
     "Google Sans",
     Roboto,
     -apple-system,
@@ -644,7 +656,7 @@ button {
     justify-content: center;
     background: #fff;
     color: #1d1b26;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Digits", Georgia, "Times New Roman", serif;
     text-align: center;
   }
 
@@ -676,7 +688,8 @@ button {
 
   .cert-kicker {
     margin: 0;
-    font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+    font-family:
+      "Digits", "Google Sans", Roboto, Helvetica, Arial, sans-serif;
     font-size: 12pt;
     font-weight: 700;
     letter-spacing: 0.3em;
@@ -742,7 +755,8 @@ button {
 
   .cert-label {
     margin: 0.03in 0 0;
-    font-family: "Google Sans", Roboto, Helvetica, Arial, sans-serif;
+    font-family:
+      "Digits", "Google Sans", Roboto, Helvetica, Arial, sans-serif;
     font-size: 8pt;
     letter-spacing: 0.2em;
     text-transform: uppercase;
@@ -1290,20 +1304,20 @@ button {
 
 @media (prefers-reduced-motion: no-preference) {
   .puppy-flip {
-    animation: puppyJump 1.6s 0.35s infinite;
+    animation: puppyJump 1s 0.15s infinite;
   }
   .puppy-spin {
-    animation: puppySpin 1.6s 0.35s infinite;
+    animation: puppySpin 1s 0.15s infinite;
   }
   .puppy-flip .dog-fore-up {
-    animation: puppyTuckFore 1.6s 0.35s ease-in-out infinite !important;
+    animation: puppyTuckFore 1s 0.15s ease-in-out infinite !important;
   }
   .puppy-flip .dog-hind-up {
-    animation: puppyTuckHind 1.6s 0.35s ease-in-out infinite !important;
+    animation: puppyTuckHind 1s 0.15s ease-in-out infinite !important;
   }
   .puppy-flip .dog-fore-low,
   .puppy-flip .dog-hind-low {
-    animation: puppyTuckPaw 1.6s 0.35s ease-in-out infinite !important;
+    animation: puppyTuckPaw 1s 0.15s ease-in-out infinite !important;
   }
   .puppy-flip .dog-body,
   .puppy-flip .dog-head,
@@ -1320,15 +1334,15 @@ button {
 }
 
 .shake-head {
-  transform-origin: 32px 40px;
+  transform-origin: 32px 42px;
 }
 
 .shake-ear-left {
-  transform-origin: 21px 10px;
+  transform-origin: 17px 23px;
 }
 
 .shake-ear-right {
-  transform-origin: 43px 10px;
+  transform-origin: 47px 23px;
 }
 
 @keyframes shakeHead {

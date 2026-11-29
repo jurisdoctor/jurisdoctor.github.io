@@ -54,29 +54,6 @@ const seedOf = (text: string) => {
   return hash >>> 0 || 1;
 };
 
-// Fingerprints the choices a question offers, so a remembered answer is only
-// replayed while it still points at the same options.
-export const answerStamp = (question: QuestionType) => {
-  const ids = (items?: { id: string | number; text?: string }[]) =>
-    items?.map((item) => [item.id, item.text]);
-  return seedOf(
-    JSON.stringify([
-      question.type,
-      question.answer,
-      ids(question.options),
-      ids(question.rows),
-      ids(question.segments),
-      question.blanks?.map((blank) => ids(blank.options)),
-      Object.values(question.pools ?? {}).map((pool) => ids(pool.options)),
-    ]),
-  ).toString(36);
-};
-
-export interface PickedType {
-  stamp: string;
-  value: unknown;
-}
-
 export const shuffled = <T>(items: T[], seed: string) => {
   let state = seedOf(seed);
   const order = [...items];

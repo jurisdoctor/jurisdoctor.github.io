@@ -782,7 +782,7 @@ const Medications = () => {
               </div>
             )}
           </div>
-          <p className="mb-3 ml-3.5 text-[var(--text-color)] lg:ml-0 lg:text-center">
+          <p className="mb-[14px] ml-3.5 text-[var(--text-color)] lg:ml-0 lg:text-center">
             {guide
               ? nclexOnly && scope
                 ? `${scope.meds.length} NCLEX drugs in ${scope.groups.length} categories, and the one reason to reach for each.`
@@ -835,7 +835,7 @@ const Medications = () => {
               )}
 
               {!med && !route.compare && !route.study && (
-                <div className="mb-4 flex items-center gap-3">
+                <div className="mb-6 flex items-center gap-3">
                   <div className="relative min-w-0 flex-1">
                     <PiMagnifyingGlass
                       aria-hidden

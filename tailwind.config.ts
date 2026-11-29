@@ -35,6 +35,9 @@ const config: Config = {
       xs: { max: "350px" },
     },
     extend: {
+      fontFamily: {
+        mono: ["Digits", ...defaultTheme.fontFamily.mono],
+      },
       padding: tighter,
       margin: tighter,
       gap: tighter,

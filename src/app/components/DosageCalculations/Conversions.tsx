@@ -9,7 +9,7 @@ import {
   RowType,
 } from "./Data";
 const card =
-  "rounded-xl bg-[var(--container-color)] p-7 lg:p-5 sm:p-7 shadow-xl animate-fadeIn mb-7 md:mb-4 break-inside-avoid";
+  "rounded-xl bg-[var(--container-color)] p-7 lg:p-5 sm:p-7 shadow-xl animate-fadeIn mb-6 break-inside-avoid";
 const rowClass =
   "grid grid-cols-[1fr_auto_1fr] items-center gap-x-4 border-b border-solid border-[var(--track-color)] py-2 last:border-none sm:border-none lg:gap-x-2 lg:text-sm md:gap-x-1 md:text-xs sm:flex sm:flex-wrap sm:items-baseline sm:justify-center sm:gap-x-2 sm:text-sm xs:gap-x-1 xs:text-xs";
 const tableCard =
@@ -23,8 +23,8 @@ const Table = ({
   rows: RowType[];
   headers?: [string, string];
 }) => (
-  <div className="mb-10 break-inside-avoid md:mb-7">
-    <h3 className="mb-4 ml-3.5 text-xl lg:ml-0 lg:text-center">{title}</h3>
+  <div className="mb-[16px] break-inside-avoid">
+    <h3 className="mb-[15px] ml-3.5 text-xl lg:ml-0 lg:text-center">{title}</h3>
 
     <div className={tableCard} data-tilt>
       {headers && (
@@ -55,16 +55,16 @@ const Table = ({
 );
 const Conversions = () => {
   return (
-    <section className="mb-16" id="conversions">
-      <h2 className="relative mb-8 ml-3.5 text-3xl font-bold lg:ml-0 lg:text-center">
+    <section className="mb-[15px]" id="conversions">
+      <h2 className="relative mb-[7px] ml-3.5 text-3xl font-bold lg:ml-0 lg:text-center">
         Conversions
       </h2>
 
-      <h3 className="mb-4 ml-3.5 text-xl lg:ml-0 lg:text-center">
+      <h3 className="mb-[15px] ml-3.5 text-xl lg:ml-0 lg:text-center">
         Metric System Prefixes
       </h3>
 
-      <Reflow className="mb-4 columns-[26rem] gap-7 md:gap-4">
+      <Reflow className="columns-[26rem] gap-6">
         {Prefixes.map((prefix) => (
           <div key={prefix.name} className={card} data-tilt>
             <h3 className="text-xl">{prefix.name}</h3>
@@ -113,11 +113,11 @@ const Conversions = () => {
         ))}
       </Reflow>
 
-      <p className="mb-14 ml-3.5 text-xs italic text-[var(--muted-color)] lg:ml-0 lg:text-center">
+      <p className="mb-[11px] ml-3.5 mt-[19px] text-xs italic text-[var(--muted-color)] lg:ml-0 lg:text-center">
         *Use abbreviation &quot;mcg&quot; for medical documentation.
       </p>
 
-      <Reflow className="columns-[26rem] gap-7 md:gap-4">
+      <Reflow className="columns-[26rem] gap-6">
         <Table title="Metric System Conversions" rows={MetricConversions} />
         <Table title="Household System Conversions" rows={Household} />
         <Table

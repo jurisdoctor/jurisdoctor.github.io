@@ -1,3 +1,19 @@
+import Fluff, { CREAM, DEEP, INK, Puff } from "./Fluff";
+
+const HEAD: Puff[] = [
+  [32, 28, 17],
+  [32, 12, 6.2],
+  [41.7, 15.06, 6.2],
+  [47.69, 23.06, 6.2],
+  [47.69, 32.94, 6.2],
+  [41.7, 40.94, 6.2],
+  [32, 44, 6.2],
+  [22.3, 40.94, 6.2],
+  [16.31, 32.94, 6.2],
+  [16.31, 23.06, 6.2],
+  [22.3, 15.06, 6.2],
+];
+
 const NotQuite = () => (
   <div
     role="status"
@@ -6,44 +22,69 @@ const NotQuite = () => (
     <span className="text-xl font-bold leading-7 text-[var(--title-color)]">
       Not quite
     </span>
-    <svg viewBox="0 0 64 56" className="-my-2 h-10 w-12 shrink-0" aria-hidden>
-      <ellipse cx="32" cy="46" rx="14" ry="9.5" fill="#e4b061" />
-      <ellipse cx="32" cy="48" rx="7.5" ry="7" fill="#f3d9a4" />
-      <ellipse cx="24" cy="53" rx="5" ry="2.6" fill="#b9772b" />
-      <ellipse cx="40" cy="53" rx="5" ry="2.6" fill="#b9772b" />
+    <svg
+      viewBox="0 0 64 68"
+      className="-my-2 h-10 w-10 shrink-0 overflow-visible"
+      aria-hidden
+    >
+      <Fluff
+        line={3}
+        puffs={[
+          [32, 55, 10],
+          [24, 58, 6.5],
+          [40, 58, 6.5],
+        ]}
+      />
+      <ellipse cx="32" cy="57" rx="6.5" ry="6" fill={CREAM} />
+      <Fluff
+        line={2.6}
+        puffs={[
+          [23.5, 64, 4.4],
+          [40.5, 64, 4.4],
+        ]}
+      />
       <g className="shake-head">
-        <circle cx="32" cy="23" r="17" fill="#e4b061" />
-        <path
-          className="shake-ear-left"
-          d="M21 9 C10 7 4 20 7 31 C8 36 14 35 16 30 C18 24 20 17 24 12 Z"
-          fill="#b9772b"
-        />
-        <path
-          className="shake-ear-right"
-          d="M43 9 C54 7 60 20 57 31 C56 36 50 35 48 30 C46 24 44 17 40 12 Z"
-          fill="#b9772b"
-        />
+        {[13.5, 50.5].map((x) => (
+          <g key={x} className={x < 32 ? "shake-ear-left" : "shake-ear-right"}>
+            <ellipse
+              cx={x}
+              cy="33"
+              rx="7.5"
+              ry="12"
+              transform={`rotate(${x < 32 ? 22 : -22} ${x} 33)`}
+              fill={DEEP}
+              stroke={INK}
+              strokeWidth="2.6"
+            />
+          </g>
+        ))}
+        <Fluff line={3.2} puffs={HEAD} />
         <g className="shake-face">
-          <ellipse cx="32" cy="30.5" rx="9.5" ry="7.2" fill="#f3d9a4" />
-          <circle cx="25" cy="21.5" r="2.6" fill="#2a1d14" />
-          <circle cx="39" cy="21.5" r="2.6" fill="#2a1d14" />
-          <circle cx="25.9" cy="20.6" r="0.9" fill="#ffffff" />
-          <circle cx="39.9" cy="20.6" r="0.9" fill="#ffffff" />
+          <ellipse cx="32" cy="35" rx="10.5" ry="8" fill={CREAM} />
+          <circle cx="24.5" cy="25" r="2.8" fill={INK} />
+          <circle cx="25.4" cy="24" r="0.9" fill="#ffffff" />
+          <circle cx="39.5" cy="25" r="2.8" fill={INK} />
+          <circle cx="40.4" cy="24" r="0.9" fill="#ffffff" />
           <path
-            d="M21.5 18 C23.5 17.2 26 16 27.5 14.5 M42.5 18 C40.5 17.2 38 16 36.5 14.5"
+            d="M20.5 20.5q4-0.8 7-3.6M43.5 20.5q-4-0.8-7-3.6"
             fill="none"
-            stroke="#8a5a24"
-            strokeWidth="1.3"
+            stroke={INK}
+            strokeWidth="1.5"
             strokeLinecap="round"
           />
-          <ellipse cx="32" cy="27.5" rx="3.6" ry="2.6" fill="#2b1f17" />
           <path
-            d="M32 30 L32 32.2 M27.8 35.2 C29.6 31.8 34.4 31.8 36.2 35.2"
+            d="M27.6 30.2h8.8q0.8 0 0.5 1.1-1.6 3.4-4.9 3.4t-4.9-3.4q-0.3-1.1 0.5-1.1z"
+            fill={INK}
+          />
+          <path
+            d="M32 34.6v2.6M27.4 40.4q4.6-4.4 9.2 0"
             fill="none"
-            stroke="#8a5a24"
-            strokeWidth="1.2"
+            stroke={INK}
+            strokeWidth="1.5"
             strokeLinecap="round"
           />
+          <circle cx="19.5" cy="33" r="2.4" fill="#F4A58A" opacity="0.55" />
+          <circle cx="44.5" cy="33" r="2.4" fill="#F4A58A" opacity="0.55" />
         </g>
       </g>
     </svg>

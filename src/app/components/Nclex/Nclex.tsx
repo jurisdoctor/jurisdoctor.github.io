@@ -16,6 +16,8 @@ import {
   loadKaplanExams,
 } from "./Bank";
 import ChapterSet, {
+  Count,
+  usePulse,
   firstToDo,
   LensType,
   PickType,
@@ -28,7 +30,6 @@ import {
   filterBank,
   hasTag,
   isStory,
-  PickedType,
   labelOf,
   QuestionType,
 } from "./Questions";
@@ -53,6 +54,34 @@ interface StartType {
 
 const tab =
   "shrink-0 rounded-md px-6 py-2 text-sm font-bold duration-300 lg:px-5 sm:px-2.5 sm:text-xs xs:px-1.5";
+
+const Tab = ({
+  on,
+  onPick,
+  children,
+}: {
+  on: boolean;
+  onPick: () => void;
+  children: ReactNode;
+}) => {
+  const ref = usePulse(on);
+
+  return (
+    <button
+      ref={ref}
+      type="button"
+      onClick={onPick}
+      aria-pressed={on}
+      className={`${tab} ${
+        on
+          ? "bg-[var(--chip-blue)] text-[var(--title-color)] shadow-lg"
+          : "text-[var(--muted-color)] hover:text-[var(--title-color)]"
+      }`}
+    >
+      {children}
+    </button>
+  );
+};
 
 interface ViewType {
   section: SectionType;
@@ -82,18 +111,6 @@ const validAttempts = (saved: Record<string, AttemptType>) =>
       typeof entry.tries === "number" &&
       typeof entry.wrong === "number",
   );
-
-const freshPicks = (): Record<string, PickedType> => ({});
-
-const validPicks = (saved: Record<string, PickedType>) =>
-  !!saved &&
-  typeof saved === "object" &&
-  !Array.isArray(saved) &&
-  Object.values(saved).every((entry) => typeof entry?.stamp === "string");
-
-const freshStudy = () => false;
-
-const validStudy = (saved: boolean) => typeof saved === "boolean";
 
 const freshHashes = (): Record<string, string> => ({});
 
@@ -304,21 +321,6 @@ const ExamView = ({
     freshAttempts,
     validAttempts,
   );
-  const [picks, setPicks] = useSaved<Record<string, PickedType>>(
-    `${set.scope}:picks:v1:${exam}`,
-    freshPicks,
-    validPicks,
-  );
-  const [study, setStudy] = useSaved<boolean>(
-    `${set.scope}:study:v1`,
-    freshStudy,
-    validStudy,
-  );
-  const keep = useCallback(
-    (id: string, picked: PickedType) =>
-      setPicks((prev) => ({ ...prev, [id]: picked })),
-    [setPicks],
-  );
   const [hashes, setHashes, hashesReady] = useSaved<Record<string, string>>(
     `${set.scope}:hashes:v5:${exam}`,
     freshHashes,
@@ -493,7 +495,7 @@ const ExamView = ({
           story.findIndex((step) => step.id === target?.id),
         )
       : index;
-    const startAt = sequential && !study && resume !== -1 ? resume : fallback;
+    const startAt = sequential && resume !== -1 ? resume : fallback;
 
     setDeck(run);
     setAt(startAt);
@@ -581,7 +583,6 @@ const ExamView = ({
   const reset = () => {
     setResults({});
     setAttempts({});
-    setPicks({});
     setAt(started?.at ?? 0);
     setPass((prev) => prev + 1);
   };
@@ -613,26 +614,20 @@ const ExamView = ({
   return (
     <>
       {(available.length > 1 || toolbar) && (
-        <div className="mb-6 flex flex-wrap items-center gap-3 lg:justify-center">
+        <div className="mb-[16.5px] flex flex-wrap items-center gap-x-3 gap-y-6 lg:justify-center">
           {available.length > 1 && (
             <div className="inline-flex max-w-full gap-x-1 overflow-x-auto rounded-md bg-[var(--container-color)] p-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {available.map((entry) => (
-                <button
+                <Tab
                   key={entry}
-                  type="button"
-                  onClick={() => swap(entry)}
-                  aria-pressed={section === entry}
-                  className={`${tab} ${
-                    section === entry
-                      ? "bg-[var(--chip-blue)] text-[var(--title-color)] shadow-lg"
-                      : "text-[var(--muted-color)] hover:text-[var(--title-color)]"
-                  }`}
+                  on={section === entry}
+                  onPick={() => swap(entry)}
                 >
                   {names[entry]}
                   {entry === "favorites" && starsReady && starCount > 0
                     ? ` (${starCount})`
                     : ""}
-                </button>
+                </Tab>
               ))}
             </div>
           )}
@@ -640,7 +635,7 @@ const ExamView = ({
         </div>
       )}
 
-      <h2 className="relative mb-4 text-3xl font-bold lg:text-center">
+      <h2 className="relative mb-[13px] text-3xl font-bold lg:text-center">
         <TypedText text={names[section]} reserve={Object.values(names)} />
       </h2>
 
@@ -719,8 +714,6 @@ const ExamView = ({
               : words.picks.skills) ?? "a skill"
           }…`}
           starred={stars}
-          study={study}
-          onStudy={setStudy}
         />
       )}
 
@@ -742,10 +735,6 @@ const ExamView = ({
               onMove={setAt}
               starred={stars}
               onStar={toggleStar}
-              study={study}
-              recallable={lens === "all" && !drill}
-              picks={picks}
-              onPicks={keep}
             />
           </>
         )}
@@ -844,7 +833,7 @@ const Nclex = ({ kind = "nclex" }: { kind?: SetKind }) => {
             </div>
           </div>
 
-          <p className="mb-6 lg:text-center">{bank ? bank.Course : ` `}</p>
+          <p className="mb-[14px] lg:text-center">{bank ? bank.Course : ` `}</p>
 
           {shownBank ? (
             <ExamView
@@ -873,26 +862,24 @@ const Nclex = ({ kind = "nclex" }: { kind?: SetKind }) => {
                       return (
                         <div className="ml-auto inline-flex max-w-full gap-x-1 overflow-x-auto rounded-md bg-[var(--container-color)] p-1 [scrollbar-width:none] lg:ml-0 [&::-webkit-scrollbar]:hidden">
                           {FINAL_KINDS.map((entry) => (
-                            <button
+                            <Tab
                               key={entry.id}
-                              type="button"
-                              onClick={() => setFinalKind(entry.id)}
-                              aria-pressed={finalKind === entry.id}
-                              className={`${tab} ${
-                                finalKind === entry.id
-                                  ? "bg-[var(--chip-blue)] text-[var(--title-color)] shadow-lg"
-                                  : "text-[var(--muted-color)] hover:text-[var(--title-color)]"
-                              }`}
+                              on={finalKind === entry.id}
+                              onPick={() => setFinalKind(entry.id)}
                             >
                               {entry.label}
-                              <span className="ml-2 text-xs font-normal opacity-70">
-                                {
-                                  pool.filter((question) =>
-                                    ofKind(question, entry.id),
-                                  ).length
-                                }
-                              </span>
-                            </button>
+                              {finalKind === entry.id && (
+                                <span className="ml-2">
+                                  <Count>
+                                    {
+                                      pool.filter((question) =>
+                                        ofKind(question, entry.id),
+                                      ).length
+                                    }
+                                  </Count>
+                                </span>
+                              )}
+                            </Tab>
                           ))}
                         </div>
                       );

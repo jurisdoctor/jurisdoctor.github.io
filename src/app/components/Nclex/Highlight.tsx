@@ -59,17 +59,15 @@ const Highlight = ({
   question,
   answered,
   onSettle,
-  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean, value: unknown) => void;
-  saved?: unknown;
+  onSettle: (correct: boolean) => void;
   onClear: () => void;
 }) => {
   const segments = question.segments ?? [];
-  const [picked, setPicked] = useState<string[]>((saved as string[]) ?? []);
+  const [picked, setPicked] = useState<string[]>([]);
   const frameRef = useRef<HTMLDivElement>(null);
 
   const keys = segments.filter((segment) => segment.correct).map((s) => s.id);
@@ -99,7 +97,7 @@ const Highlight = ({
         easing: "ease-out",
       });
     }
-    onSettle(perfect, picked);
+    onSettle(perfect);
   };
 
   const reset = () => {

@@ -590,8 +590,8 @@ const ScenarioPractice = () => {
   const ghost =
     "inline-block rounded-md border-[1px] border-solid border-transparent bg-[color-mix(in_srgb,var(--primary-color)_16%,transparent)] px-8 py-3 font-bold leading-4 text-[var(--primary-color)]";
   return (
-    <section className="mb-16" id="scenarios">
-      <h2 className="relative mb-2 ml-3.5 text-3xl font-bold lg:ml-0 lg:text-center">
+    <section className="mb-[14px]" id="scenarios">
+      <h2 className="relative mb-[13px] ml-3.5 text-3xl font-bold lg:ml-0 lg:text-center">
         Nursing Dosages
       </h2>
 

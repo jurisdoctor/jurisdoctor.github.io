@@ -81,17 +81,16 @@ const TypedText = ({
       ...all.map((one) => ({ ...one, shown: false })),
       { id, segments: targetRef.current, shown: false },
     ]);
-    later(
-      () =>
-        setLayers((all) =>
-          all.map((one) => (one.id === id ? { ...one, shown: true } : one)),
-        ),
-      30,
-    );
-    later(
-      () => setLayers((all) => all.filter((one) => one.shown)),
-      FADE_MS + 300,
-    );
+    later(() => {
+      if (id !== lastId.current) return;
+      setLayers((all) =>
+        all.map((one) => (one.id === id ? { ...one, shown: true } : one)),
+      );
+    }, 30);
+    later(() => {
+      if (id !== lastId.current) return;
+      setLayers((all) => all.filter((one) => one.id === id));
+    }, FADE_MS + 300);
   }, [full]);
 
   const wrap = nowrap ? "whitespace-nowrap" : "";

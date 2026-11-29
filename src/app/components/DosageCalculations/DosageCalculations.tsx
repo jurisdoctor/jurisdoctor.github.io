@@ -14,7 +14,7 @@ const DosageCalculations = () => {
         <h1 className="relative mb-2 ml-3.5 text-4xl font-bold lg:ml-0 lg:text-center">
           <TypedText text="Dosage Calculations" typeOnMount />
         </h1>
-        <p className="mb-14 ml-3.5 lg:ml-0 lg:text-center">
+        <p className="mb-[8px] ml-3.5 lg:ml-0 lg:text-center">
           The conversions I keep having to look up, and drills until I stop.
         </p>
 

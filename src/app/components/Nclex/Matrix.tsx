@@ -67,21 +67,17 @@ const Matrix = ({
   question,
   answered,
   onSettle,
-  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean, value: unknown) => void;
-  saved?: unknown;
+  onSettle: (correct: boolean) => void;
   onClear: () => void;
 }) => {
   const columns = question.columns ?? [];
   const rows = question.rows ?? [];
   const multi = question.type === "matrix_multiple_response";
-  const [marks, setMarks] = useState<Record<string, string[]>>(
-    (saved as Record<string, string[]>) ?? {},
-  );
+  const [marks, setMarks] = useState<Record<string, string[]>>({});
   const frameRef = useRef<HTMLDivElement>(null);
 
   const on = (row: RowType, column: string) =>
@@ -134,7 +130,7 @@ const Matrix = ({
         easing: "ease-out",
       });
     }
-    onSettle(perfect, marks);
+    onSettle(perfect);
   };
 
   const reset = () => {
