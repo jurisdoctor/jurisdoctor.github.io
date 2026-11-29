@@ -180,15 +180,19 @@ const Cloze = ({
   question,
   answered,
   onSettle,
+  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean) => void;
+  onSettle: (correct: boolean, value: unknown) => void;
+  saved?: unknown;
   onClear: () => void;
 }) => {
   const blanks = question.blanks ?? [];
-  const [picks, setPicks] = useState<Record<number, string>>({});
+  const [picks, setPicks] = useState<Record<number, string>>(
+    (saved as Record<number, string>) ?? {},
+  );
   const frameRef = useRef<HTMLDivElement>(null);
 
   const blankOf = (id: number) => blanks.find((blank) => blank.id === id);
@@ -212,7 +216,7 @@ const Cloze = ({
         easing: "ease-out",
       });
     }
-    onSettle(perfect);
+    onSettle(perfect, picks);
   };
 
   const reset = () => {

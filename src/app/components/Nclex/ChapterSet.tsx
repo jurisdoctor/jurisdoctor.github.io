@@ -70,6 +70,42 @@ const Reset = ({ onReset }: { onReset: () => void }) => {
   );
 };
 
+const StudySwitch = ({
+  on,
+  onChange,
+}: {
+  on: boolean;
+  onChange: (next: boolean) => void;
+}) => (
+  <button
+    type="button"
+    role="switch"
+    aria-checked={on}
+    onClick={() => onChange(!on)}
+    className={`flex items-center gap-x-2 text-xs font-bold uppercase tracking-wide duration-300 ${
+      on
+        ? "text-[var(--title-color)]"
+        : "text-[var(--muted-color)] hover:text-[var(--title-color)]"
+    }`}
+  >
+    Study mode
+    <span
+      aria-hidden
+      className={`flex h-[20px] w-[36px] items-center rounded-[999px] p-[3px] duration-300 ${
+        on ? "bg-[var(--primary-color)]" : "bg-[var(--body-color)]"
+      }`}
+    >
+      <span
+        className={`h-[14px] w-[14px] rounded-[999px] duration-300 ${
+          on
+            ? "translate-x-[16px] bg-[var(--on-primary)]"
+            : "bg-[var(--muted-color)]"
+        }`}
+      />
+    </span>
+  </button>
+);
+
 const chip =
   "flex items-center gap-x-2 rounded-md px-3 py-1 text-xs font-bold uppercase tracking-wide duration-300";
 
@@ -441,6 +477,8 @@ const ChapterSet = ({
   left,
   onStart,
   onReset,
+  study,
+  onStudy,
 }: {
   chapters: ChapterType[];
   active: PickType | null;
@@ -458,6 +496,8 @@ const ChapterSet = ({
   left: number;
   onStart: (pick: PickType, at: number) => void;
   onReset: () => void;
+  study: boolean;
+  onStudy: (next: boolean) => void;
 }) => {
   const [open, setOpen] = useState<string | null>(null);
   const [arrow, setArrow] = useState(0);
@@ -613,7 +653,8 @@ const ChapterSet = ({
           )}
         </span>
 
-        <span className="ml-auto pl-3">
+        <span className="ml-auto flex flex-wrap items-center justify-end gap-x-5 gap-y-2 pl-3">
+          <StudySwitch on={study} onChange={onStudy} />
           <Reset onReset={onReset} />
         </span>
       </div>

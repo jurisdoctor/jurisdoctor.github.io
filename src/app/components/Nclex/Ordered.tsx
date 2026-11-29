@@ -21,11 +21,13 @@ const Ordered = ({
   question,
   answered,
   onSettle,
+  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean) => void;
+  onSettle: (correct: boolean, value: unknown) => void;
+  saved?: unknown;
   onClear: () => void;
 }) => {
   const order = Array.isArray(question.answer) ? question.answer : [];
@@ -33,7 +35,7 @@ const Ordered = ({
     () => shuffled(question.options, question.id),
     [question.id, question.options],
   );
-  const [placed, setPlaced] = useState<string[]>([]);
+  const [placed, setPlaced] = useState<string[]>((saved as string[]) ?? []);
   const [held, setHeld] = useState<string | null>(null);
   const frameRef = useRef<HTMLDivElement>(null);
 
@@ -69,7 +71,7 @@ const Ordered = ({
         easing: "ease-out",
       });
     }
-    onSettle(perfect);
+    onSettle(perfect, placed);
   };
 
   const reset = () => {

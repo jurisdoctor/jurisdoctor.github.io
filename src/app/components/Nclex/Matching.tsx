@@ -21,11 +21,13 @@ const Matching = ({
   question,
   answered,
   onSettle,
+  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean) => void;
+  onSettle: (correct: boolean, value: unknown) => void;
+  saved?: unknown;
   onClear: () => void;
 }) => {
   const items = question.items ?? [];
@@ -35,7 +37,9 @@ const Matching = ({
     () => shuffled(terms, question.id),
     [question.id, terms],
   );
-  const [picks, setPicks] = useState<Record<string, string>>({});
+  const [picks, setPicks] = useState<Record<string, string>>(
+    (saved as Record<string, string>) ?? {},
+  );
   const frameRef = useRef<HTMLDivElement>(null);
 
   const termOf = (id?: string) => terms.find((term) => term.id === id);
@@ -68,7 +72,7 @@ const Matching = ({
         easing: "ease-out",
       });
     }
-    onSettle(perfect);
+    onSettle(perfect, picks);
   };
 
   const reset = () => {

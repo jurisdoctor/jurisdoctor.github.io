@@ -28,6 +28,7 @@ import {
   filterBank,
   hasTag,
   isStory,
+  PickedType,
   labelOf,
   QuestionType,
 } from "./Questions";
@@ -81,6 +82,18 @@ const validAttempts = (saved: Record<string, AttemptType>) =>
       typeof entry.tries === "number" &&
       typeof entry.wrong === "number",
   );
+
+const freshPicks = (): Record<string, PickedType> => ({});
+
+const validPicks = (saved: Record<string, PickedType>) =>
+  !!saved &&
+  typeof saved === "object" &&
+  !Array.isArray(saved) &&
+  Object.values(saved).every((entry) => typeof entry?.stamp === "string");
+
+const freshStudy = () => false;
+
+const validStudy = (saved: boolean) => typeof saved === "boolean";
 
 const freshHashes = (): Record<string, string> => ({});
 
@@ -291,6 +304,21 @@ const ExamView = ({
     freshAttempts,
     validAttempts,
   );
+  const [picks, setPicks] = useSaved<Record<string, PickedType>>(
+    `${set.scope}:picks:v1:${exam}`,
+    freshPicks,
+    validPicks,
+  );
+  const [study, setStudy] = useSaved<boolean>(
+    `${set.scope}:study:v1`,
+    freshStudy,
+    validStudy,
+  );
+  const keep = useCallback(
+    (id: string, picked: PickedType) =>
+      setPicks((prev) => ({ ...prev, [id]: picked })),
+    [setPicks],
+  );
   const [hashes, setHashes, hashesReady] = useSaved<Record<string, string>>(
     `${set.scope}:hashes:v5:${exam}`,
     freshHashes,
@@ -465,7 +493,7 @@ const ExamView = ({
           story.findIndex((step) => step.id === target?.id),
         )
       : index;
-    const startAt = sequential && resume !== -1 ? resume : fallback;
+    const startAt = sequential && !study && resume !== -1 ? resume : fallback;
 
     setDeck(run);
     setAt(startAt);
@@ -553,6 +581,7 @@ const ExamView = ({
   const reset = () => {
     setResults({});
     setAttempts({});
+    setPicks({});
     setAt(started?.at ?? 0);
     setPass((prev) => prev + 1);
   };
@@ -611,7 +640,7 @@ const ExamView = ({
         </div>
       )}
 
-      <h2 className="relative mb-1 text-3xl font-bold lg:text-center">
+      <h2 className="relative mb-4 text-3xl font-bold lg:text-center">
         <TypedText text={names[section]} reserve={Object.values(names)} />
       </h2>
 
@@ -690,6 +719,8 @@ const ExamView = ({
               : words.picks.skills) ?? "a skill"
           }…`}
           starred={stars}
+          study={study}
+          onStudy={setStudy}
         />
       )}
 
@@ -711,6 +742,10 @@ const ExamView = ({
               onMove={setAt}
               starred={stars}
               onStar={toggleStar}
+              study={study}
+              recallable={lens === "all" && !drill}
+              picks={picks}
+              onPicks={keep}
             />
           </>
         )}
@@ -809,7 +844,7 @@ const Nclex = ({ kind = "nclex" }: { kind?: SetKind }) => {
             </div>
           </div>
 
-          <p className="mb-10 lg:text-center">{bank ? bank.Course : ` `}</p>
+          <p className="mb-6 lg:text-center">{bank ? bank.Course : ` `}</p>
 
           {shownBank ? (
             <ExamView

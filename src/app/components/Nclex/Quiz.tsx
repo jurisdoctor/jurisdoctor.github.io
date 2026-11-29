@@ -18,6 +18,8 @@ import {
   isHighlight,
   isMatching,
   isMulti,
+  answerStamp,
+  PickedType,
   isOrdered,
   keysOf,
   OptionType,
@@ -38,6 +40,8 @@ const POP = [
   { transform: "scale(0.995)" },
   { transform: "scale(1)" },
 ];
+
+const STUDY_PAUSE = 450;
 
 const Option = ({
   option,
@@ -177,6 +181,10 @@ const Quiz = ({
   onStar,
   finalRedoOnly = false,
   jumpToAnswer = true,
+  study = false,
+  recallable = false,
+  picks,
+  onPicks,
 }: {
   label: string;
   questions: QuestionType[];
@@ -191,10 +199,25 @@ const Quiz = ({
   onStar?: (id: string) => void;
   finalRedoOnly?: boolean;
   jumpToAnswer?: boolean;
+  study?: boolean;
+  recallable?: boolean;
+  picks?: Record<string, PickedType>;
+  onPicks?: (id: string, picked: PickedType) => void;
 }) => {
+  const recallAt = (index: number) => {
+    const entry = questions[index];
+    if (!study || !recallable || !entry || !results[entry.id]) return undefined;
+    const kept = picks?.[entry.id];
+    return kept && kept.stamp === answerStamp(entry) ? kept : undefined;
+  };
   const [at, setAt] = useState(start);
-  const [chosen, setChosen] = useState<string[]>([]);
-  const [answered, setAnswered] = useState(false);
+  const [recall, setRecall] = useState(() => recallAt(start));
+  const [chosen, setChosen] = useState<string[]>(() =>
+    Array.isArray(recall?.value) ? (recall.value as string[]) : [],
+  );
+  const [answered, setAnswered] = useState(!!recall);
+  const [reveal, setReveal] = useState(false);
+  const [leaving, setLeaving] = useState(false);
   const [redo, setRedo] = useState(0);
   const [done, setDone] = useState(false);
   const topRef = useRef<HTMLDivElement>(null);
@@ -205,12 +228,12 @@ const Quiz = ({
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   useEffect(() => {
-    if (!answered || !jumpToAnswer) return;
+    if (!answered || !reveal || !jumpToAnswer) return;
     answerRef.current?.scrollIntoView({
       behavior: calm() ? "auto" : "smooth",
       block: "start",
     });
-  }, [answered, jumpToAnswer]);
+  }, [answered, reveal, jumpToAnswer]);
 
   const right = questions.filter(
     (entry) => results[entry.id] === "solved",
@@ -222,9 +245,18 @@ const Quiz = ({
   }, [at, onMove]);
 
   useEffect(() => {
-    if (redo === 0) return;
-    topRef.current?.scrollIntoView({ behavior: "auto", block: "start" });
-  }, [redo]);
+    const node = topRef.current;
+    if (redo === 0 || !node) return;
+    if (study && node.getBoundingClientRect().top >= 0) return;
+    node.scrollIntoView({ behavior: "auto", block: "start" });
+  }, [redo, study]);
+
+  const advance = useRef(() => {});
+  useEffect(() => {
+    if (!leaving) return;
+    const timer = window.setTimeout(() => advance.current(), STUDY_PAUSE);
+    return () => window.clearTimeout(timer);
+  }, [leaving]);
 
   const question = questions[at];
   if (!question) return null;
@@ -247,20 +279,26 @@ const Quiz = ({
     ? results[question.id] === "solved"
     : chosen.length === keys.length && keys.every((id) => chosen.includes(id));
 
-  const settleBuilt = (hit: boolean) => {
-    setAnswered(true);
+  const finish = (hit: boolean, value: unknown) => {
+    if (leaving) return;
     onResult(question.id, hit);
+    onPicks?.(question.id, { stamp: answerStamp(question), value });
+    if (study) {
+      setLeaving(true);
+      return;
+    }
+    setReveal(true);
+    setAnswered(true);
   };
 
-  const settle = (picks: string[]) => {
-    setAnswered(true);
+  const settle = (picked: string[]) => {
     const hit =
-      picks.length === keys.length && keys.every((id) => picks.includes(id));
-    onResult(question.id, hit);
+      picked.length === keys.length && keys.every((id) => picked.includes(id));
+    finish(hit, picked);
   };
 
   const toggle = (id: string) => {
-    if (answered) return;
+    if (answered || leaving) return;
     if (!multi) {
       setChosen([id]);
       settle([id]);
@@ -271,20 +309,25 @@ const Quiz = ({
     );
   };
 
-  const clear = () => {
-    setChosen([]);
-    setAnswered(false);
+  const clear = (kept?: PickedType) => {
+    setRecall(kept);
+    setChosen(Array.isArray(kept?.value) ? (kept.value as string[]) : []);
+    setAnswered(!!kept);
+    setReveal(false);
+    setLeaving(false);
     setRedo((prev) => prev + 1);
   };
 
   const next = () => {
     if (at + 1 >= questions.length) {
+      setLeaving(false);
       setDone(true);
       return;
     }
     setAt(at + 1);
-    clear();
+    clear(recallAt(at + 1));
   };
+  advance.current = next;
 
   const redoQuestion = () => {
     clear();
@@ -325,7 +368,7 @@ const Quiz = ({
       data-shapes-safe
       className={`animate-fadeIn scroll-mt-4 rounded-xl bg-[var(--container-color)] p-7 shadow-xl ${
         floatStar ? "relative" : ""
-      }`}
+      } ${leaving ? "pointer-events-none" : ""}`}
     >
       {question.caseId && (
         <div className="mb-4 rounded-2xl bg-[var(--chip-blue-soft)] p-4">
@@ -502,7 +545,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : marker ? (
@@ -510,7 +554,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : grid ? (
@@ -518,7 +563,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : ranked ? (
@@ -526,7 +572,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : gapped ? (
@@ -534,7 +581,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : paired ? (
@@ -542,7 +590,8 @@ const Quiz = ({
             key={`${question.id}-${redo}`}
             question={question}
             answered={answered}
-            onSettle={settleBuilt}
+            onSettle={finish}
+            saved={recall?.value}
             onClear={() => setAnswered(false)}
           />
         ) : (
@@ -609,7 +658,7 @@ const Quiz = ({
           <div className="flex flex-wrap items-center gap-4">
             <button
               type="button"
-              disabled={staged && !correct}
+              disabled={!study && staged && !correct}
               onClick={next}
               className={button}
             >
@@ -621,7 +670,7 @@ const Quiz = ({
               </button>
             )}
 
-            {staged && !correct && (
+            {!study && staged && !correct && (
               <span className="text-sm text-[var(--muted-color)]">
                 Each step feeds the next, so get this one right before moving
                 on.

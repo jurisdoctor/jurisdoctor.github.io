@@ -122,15 +122,19 @@ const Bowtie = ({
   question,
   answered,
   onSettle,
+  saved,
   onClear,
 }: {
   question: QuestionType;
   answered: boolean;
-  onSettle: (correct: boolean) => void;
+  onSettle: (correct: boolean, value: unknown) => void;
+  saved?: unknown;
   onClear: () => void;
 }) => {
   const pools = sortPools(poolsOf(question));
-  const [placed, setPlaced] = useState<Record<string, string[]>>({});
+  const [placed, setPlaced] = useState<Record<string, string[]>>(
+    (saved as Record<string, string[]>) ?? {},
+  );
   const [held, setHeld] = useState<string | null>(null);
   const frameRef = useRef<HTMLDivElement>(null);
 
@@ -192,7 +196,7 @@ const Bowtie = ({
       });
     }
 
-    onSettle(hit);
+    onSettle(hit, placed);
   };
 
   const reset = () => {
