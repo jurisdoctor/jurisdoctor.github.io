@@ -19,13 +19,13 @@
               "id": "A",
               "text": "Alpha blocker",
               "correct": false,
-              "rationale": "Near miss concept Alpha blockers end in zosin (prazosin, doxazosin), not olol."
+              "rationale": "Alpha blockers end in zosin (prazosin, doxazosin), not olol."
             },
             {
               "id": "B",
               "text": "Loop diuretic",
               "correct": false,
-              "rationale": "Near miss concept Loop diuretics include furosemide and bumetanide; they have no olol ending."
+              "rationale": "Loop diuretics include furosemide and bumetanide; they have no olol ending."
             },
             {
               "id": "C",
@@ -37,7 +37,7 @@
               "id": "D",
               "text": "Calcium channel blocker",
               "correct": false,
-              "rationale": "Near miss concept Calcium channel blockers end in dipine (amlodipine) or are diltiazem and verapamil."
+              "rationale": "Calcium channel blockers end in dipine (amlodipine) or are diltiazem and verapamil."
             }
           ],
           "answer": "C",
@@ -58,7 +58,7 @@
               "id": "A",
               "text": "Proton pump inhibitor",
               "correct": false,
-              "rationale": "Near miss concept Proton pump inhibitors end in prazole."
+              "rationale": "Proton pump inhibitors end in prazole."
             },
             {
               "id": "B",
@@ -70,13 +70,13 @@
               "id": "C",
               "text": "Penicillin antibiotic",
               "correct": false,
-              "rationale": "Near miss concept Penicillins end in cillin."
+              "rationale": "Penicillins end in cillin."
             },
             {
               "id": "D",
               "text": "Angiotensin II receptor blocker",
               "correct": false,
-              "rationale": "Near miss concept Angiotensin II receptor blockers end in sartan. Both act on the same hormone chain, so the two are easy to swap."
+              "rationale": "Angiotensin II receptor blockers end in sartan. Both act on the same hormone chain, so the two are easy to swap."
             }
           ],
           "answer": "B",
@@ -103,19 +103,19 @@
               "id": "B",
               "text": "Angiotensin converting enzyme inhibitor",
               "correct": false,
-              "rationale": "Near miss concept ACE inhibitors end in pril. ARBs block the receptor further down the same chain."
+              "rationale": "ACE inhibitors end in pril. ARBs block the receptor further down the same chain."
             },
             {
               "id": "C",
               "text": "Statin",
               "correct": false,
-              "rationale": "Near miss concept Statins end in statin and lower cholesterol."
+              "rationale": "Statins end in statin and lower cholesterol."
             },
             {
               "id": "D",
               "text": "Thiazide diuretic",
               "correct": false,
-              "rationale": "Near miss concept Thiazides contain thiazide in the name, such as hydrochlorothiazide."
+              "rationale": "Thiazides contain thiazide in the name, such as hydrochlorothiazide."
             }
           ],
           "answer": "A",
@@ -136,7 +136,7 @@
               "id": "A",
               "text": "Beta blocker",
               "correct": false,
-              "rationale": "Near miss concept Beta blockers end in olol."
+              "rationale": "Beta blockers end in olol."
             },
             {
               "id": "B",
@@ -148,13 +148,13 @@
               "id": "C",
               "text": "Potassium sparing diuretic",
               "correct": false,
-              "rationale": "Near miss concept Spironolactone is the potassium sparing diuretic in this content."
+              "rationale": "Spironolactone is the potassium sparing diuretic in this content."
             },
             {
               "id": "D",
               "text": "Nitrate",
               "correct": false,
-              "rationale": "Near miss concept Nitrates include nitroglycerin and isosorbide; they relax veins more than arteries."
+              "rationale": "Nitrates include nitroglycerin and isosorbide; they relax veins more than arteries."
             }
           ],
           "answer": "B",
@@ -175,19 +175,19 @@
               "id": "A",
               "text": "Loop diuretic",
               "correct": false,
-              "rationale": "Near miss concept Loop diuretics are furosemide and bumetanide and are stronger."
+              "rationale": "Loop diuretics are furosemide and bumetanide and are stronger."
             },
             {
               "id": "B",
               "text": "Potassium sparing diuretic",
               "correct": false,
-              "rationale": "Near miss concept Potassium sparing diuretics, such as spironolactone, raise potassium; thiazides lower it."
+              "rationale": "Potassium sparing diuretics, such as spironolactone, raise potassium; thiazides lower it."
             },
             {
               "id": "C",
               "text": "Osmotic diuretic",
               "correct": false,
-              "rationale": "Near miss concept Mannitol is the osmotic diuretic; it is used for brain swelling, not long term blood pressure."
+              "rationale": "Mannitol is the osmotic diuretic; it is used for brain swelling, not long term blood pressure."
             },
             {
               "id": "D",
@@ -220,19 +220,19 @@
               "id": "B",
               "text": "The drug dissolves existing clots",
               "correct": false,
-              "rationale": "Near miss concept Clot dissolving drugs are thrombolytics such as alteplase."
+              "rationale": "Clot dissolving drugs are thrombolytics such as alteplase."
             },
             {
               "id": "C",
               "text": "The drug lowers the heart rate",
               "correct": false,
-              "rationale": "Near miss concept Heart rate is lowered by beta blockers, diltiazem and verapamil."
+              "rationale": "Heart rate is lowered by beta blockers, diltiazem and verapamil."
             },
             {
               "id": "D",
               "text": "The drug prevents platelets from clumping",
               "correct": false,
-              "rationale": "Near miss concept That describes antiplatelets such as aspirin and clopidogrel."
+              "rationale": "That describes antiplatelets such as aspirin and clopidogrel."
             }
           ],
           "answer": "A",
@@ -253,13 +253,13 @@
               "id": "A",
               "text": "Thrombolytic",
               "correct": false,
-              "rationale": "Near miss concept Thrombolytics dissolve a clot that has already formed."
+              "rationale": "Thrombolytics dissolve a clot that has already formed."
             },
             {
               "id": "B",
               "text": "Antihypertensive",
               "correct": false,
-              "rationale": "Near miss concept Parins do not lower blood pressure."
+              "rationale": "Parins do not lower blood pressure."
             },
             {
               "id": "C",
@@ -271,7 +271,7 @@
               "id": "D",
               "text": "Antiplatelet",
               "correct": false,
-              "rationale": "Near miss concept Antiplatelets (aspirin, clopidogrel) stop platelets sticking; parins block clotting factors."
+              "rationale": "Antiplatelets (aspirin, clopidogrel) stop platelets sticking; parins block clotting factors."
             }
           ],
           "answer": "C",
@@ -298,19 +298,19 @@
               "id": "B",
               "text": "Antiemetic",
               "correct": false,
-              "rationale": "Near miss concept Antiemetics such as ondansetron treat nausea."
+              "rationale": "Antiemetics such as ondansetron treat nausea."
             },
             {
               "id": "C",
               "text": "Histamine 2 blocker",
               "correct": false,
-              "rationale": "Near miss concept Histamine 2 blockers end in tidine, such as famotidine."
+              "rationale": "Histamine 2 blockers end in tidine, such as famotidine."
             },
             {
               "id": "D",
               "text": "Antacid",
               "correct": false,
-              "rationale": "Near miss concept Antacids such as calcium carbonate neutralize acid already made."
+              "rationale": "Antacids such as calcium carbonate neutralize acid already made."
             }
           ],
           "answer": "A",
@@ -337,19 +337,19 @@
               "id": "B",
               "text": "Antihistamine for allergy",
               "correct": false,
-              "rationale": "Near miss concept Allergy antihistamines such as diphenhydramine block histamine 1, not histamine 2 in the stomach."
+              "rationale": "Allergy antihistamines such as diphenhydramine block histamine 1, not histamine 2 in the stomach."
             },
             {
               "id": "C",
               "text": "Calcium channel blocker",
               "correct": false,
-              "rationale": "Near miss concept Calcium channel blockers end in dipine or are diltiazem and verapamil."
+              "rationale": "Calcium channel blockers end in dipine or are diltiazem and verapamil."
             },
             {
               "id": "D",
               "text": "Proton pump inhibitor",
               "correct": false,
-              "rationale": "Near miss concept Proton pump inhibitors end in prazole."
+              "rationale": "Proton pump inhibitors end in prazole."
             }
           ],
           "answer": "A",
@@ -370,19 +370,19 @@
               "id": "A",
               "text": "Have you had a recent blood pressure check?",
               "correct": false,
-              "rationale": "Accurate but inert data True to ask in general, but nothing about a penicillin makes blood pressure the priority."
+              "rationale": "Nothing about a penicillin makes blood pressure the priority question."
             },
             {
               "id": "B",
               "text": "Do you take a daily aspirin?",
               "correct": false,
-              "rationale": "Accurate but inert data Aspirin does not change how a penicillin is chosen or given."
+              "rationale": "Aspirin does not change how a penicillin is chosen or given."
             },
             {
               "id": "C",
               "text": "Have you had your cholesterol checked?",
               "correct": false,
-              "rationale": "Accurate but inert data Cholesterol has no link to an antibiotic."
+              "rationale": "Cholesterol has no link to an antibiotic."
             },
             {
               "id": "D",
@@ -415,19 +415,19 @@
               "id": "B",
               "text": "Antifungal",
               "correct": false,
-              "rationale": "Near miss concept Antifungals end in azole or fungin."
+              "rationale": "Antifungals end in azole or fungin."
             },
             {
               "id": "C",
               "text": "Antiviral",
               "correct": false,
-              "rationale": "Near miss concept Antivirals often end in vir."
+              "rationale": "Antivirals often end in vir."
             },
             {
               "id": "D",
               "text": "Penicillin antibiotic",
               "correct": false,
-              "rationale": "Near miss concept Penicillins end in cillin."
+              "rationale": "Penicillins end in cillin."
             }
           ],
           "answer": "A",
@@ -448,7 +448,7 @@
               "id": "A",
               "text": "Antibiotic",
               "correct": false,
-              "rationale": "Near miss concept Prednisone treats inflammation, not infection."
+              "rationale": "Prednisone treats inflammation, not infection."
             },
             {
               "id": "B",
@@ -460,13 +460,13 @@
               "id": "C",
               "text": "Diuretic",
               "correct": false,
-              "rationale": "Near miss concept Prednisone causes fluid retention rather than removing fluid."
+              "rationale": "Prednisone causes fluid retention rather than removing fluid."
             },
             {
               "id": "D",
               "text": "Anticoagulant",
               "correct": false,
-              "rationale": "Near miss concept Anticoagulants end in parin."
+              "rationale": "Anticoagulants end in parin."
             }
           ],
           "answer": "B",
@@ -609,7 +609,7 @@
               "id": "A",
               "text": "Famotidine",
               "correct": false,
-              "rationale": "Near miss concept An H2 blocker lowers stomach acid, not blood pressure."
+              "rationale": "An H2 blocker lowers stomach acid, not blood pressure."
             },
             {
               "id": "B",
@@ -621,7 +621,7 @@
               "id": "C",
               "text": "Rosuvastatin",
               "correct": false,
-              "rationale": "Near miss concept A statin lowers cholesterol, not blood pressure."
+              "rationale": "A statin lowers cholesterol, not blood pressure."
             },
             {
               "id": "D",
@@ -639,7 +639,7 @@
               "id": "F",
               "text": "Prednisone",
               "correct": false,
-              "rationale": "Near miss concept A corticosteroid tends to raise blood pressure through fluid retention."
+              "rationale": "A corticosteroid tends to raise blood pressure through fluid retention."
             }
           ],
           "answer": [
@@ -671,7 +671,7 @@
               "id": "A",
               "text": "Right provider",
               "correct": false,
-              "rationale": "Near miss concept The prescriber matters to a valid order, but it is not one of the rights you check at the bedside."
+              "rationale": "The prescriber is checked on the order itself, not as one of the rights at the bedside."
             },
             {
               "id": "B",
@@ -695,7 +695,7 @@
               "id": "E",
               "text": "Right room",
               "correct": false,
-              "rationale": "Near miss concept A room number is not a right and is never an identifier."
+              "rationale": "A room number is not a right and is never an identifier."
             },
             {
               "id": "F",
@@ -727,13 +727,13 @@
               "id": "A",
               "text": "Before the first dose, after the first dose, and at discharge",
               "correct": false,
-              "rationale": "Near miss concept These are monitoring points, not the three label checks."
+              "rationale": "These are monitoring points, not the three label checks."
             },
             {
               "id": "B",
               "text": "At the start of the shift, at midday and at the end of the shift",
               "correct": false,
-              "rationale": "Near miss concept The checks are tied to handling the drug, not to the clock."
+              "rationale": "The checks are tied to handling the drug, not to the clock."
             },
             {
               "id": "C",
@@ -745,7 +745,7 @@
               "id": "D",
               "text": "When ordered, when dispensed by pharmacy, and when documented",
               "correct": false,
-              "rationale": "Near miss concept Ordering and dispensing are other people's checks; yours happen while you handle the dose."
+              "rationale": "Ordering and dispensing are other people's checks; yours happen while you handle the dose."
             }
           ],
           "answer": "C",
@@ -778,7 +778,7 @@
               "id": "C",
               "text": "Check the room and bed number on the door sign against the record",
               "correct": false,
-              "rationale": "Near miss concept Patients change rooms and beds; a location never identifies a person."
+              "rationale": "Patients change rooms and beds; a location never identifies a person."
             },
             {
               "id": "D",
@@ -790,7 +790,7 @@
               "id": "E",
               "text": "Ask, \"Are you Alex Lopez?\"",
               "correct": false,
-              "rationale": "Near miss concept A yes or no question invites a confused or hard of hearing patient to say yes to the wrong name."
+              "rationale": "A yes or no question invites a confused or hard of hearing patient to say yes to the wrong name."
             },
             {
               "id": "F",
@@ -879,7 +879,7 @@
               "id": "A",
               "text": "Creatinine and blood urea nitrogen",
               "correct": false,
-              "rationale": "Near miss concept Creatinine and BUN track the kidneys, which excrete drugs."
+              "rationale": "Creatinine and BUN track the kidneys, which excrete drugs."
             },
             {
               "id": "B",
@@ -891,13 +891,13 @@
               "id": "C",
               "text": "Hemoglobin and hematocrit",
               "correct": false,
-              "rationale": "Accurate but inert data Blood counts do not reflect how the liver handles a drug."
+              "rationale": "Blood counts do not reflect how the liver handles a drug."
             },
             {
               "id": "D",
               "text": "Sodium and potassium",
               "correct": false,
-              "rationale": "Accurate but inert data Electrolytes do not show liver injury."
+              "rationale": "Electrolytes do not show liver injury."
             }
           ],
           "answer": "B",
@@ -918,19 +918,19 @@
               "id": "A",
               "text": "The drug will need to be given by a different route",
               "correct": false,
-              "rationale": "Near miss concept Changing the route does not fix poor excretion; the dose or drug changes."
+              "rationale": "Changing the route does not fix poor excretion; the dose or drug changes."
             },
             {
               "id": "B",
               "text": "The drug will be absorbed more slowly from the gut",
               "correct": false,
-              "rationale": "Near miss concept Absorption happens in the gut; creatinine reflects excretion."
+              "rationale": "Absorption happens in the gut; creatinine reflects excretion."
             },
             {
               "id": "C",
               "text": "The drug will be metabolized faster by the liver",
               "correct": false,
-              "rationale": "Near miss concept The liver does not speed up to make up for the kidneys."
+              "rationale": "The liver does not speed up to make up for the kidneys."
             },
             {
               "id": "D",
@@ -1096,13 +1096,13 @@
               "id": "A",
               "text": "A side effect is an immune response; an allergy is expected",
               "correct": false,
-              "rationale": "Near miss concept This reverses the two."
+              "rationale": "This reverses the two."
             },
             {
               "id": "B",
               "text": "An allergy always causes anaphylaxis, while a side effect never causes harm",
               "correct": false,
-              "rationale": "Absolute language Allergies range from rash to anaphylaxis, and some side effects are serious."
+              "rationale": "Allergies range from rash to anaphylaxis, and some side effects are serious."
             },
             {
               "id": "C",
@@ -1114,7 +1114,7 @@
               "id": "D",
               "text": "Both are the same and are documented as allergies",
               "correct": false,
-              "rationale": "Near miss concept Charting nausea as an allergy can deny the patient a drug they need later."
+              "rationale": "Charting nausea as an allergy can deny the patient a drug they need later."
             }
           ],
           "answer": "C",
@@ -1141,7 +1141,7 @@
               "id": "B",
               "text": "Acetaminophen",
               "correct": false,
-              "rationale": "Near miss concept Acetaminophen needs a daily maximum but is not on the high alert list in this content."
+              "rationale": "Acetaminophen needs a daily maximum but is not on the high alert list in this content."
             },
             {
               "id": "C",
@@ -1165,7 +1165,7 @@
               "id": "F",
               "text": "Docusate",
               "correct": false,
-              "rationale": "Near miss concept A stool softener carries little risk of serious harm."
+              "rationale": "A stool softener carries little risk of serious harm."
             }
           ],
           "answer": [
@@ -1197,19 +1197,19 @@
               "id": "B",
               "text": "It precipitates in the IV tubing",
               "correct": false,
-              "rationale": "Near miss concept Potassium does not precipitate in tubing."
+              "rationale": "Potassium does not precipitate in tubing."
             },
             {
               "id": "C",
               "text": "It causes immediate hypoglycemia",
               "correct": false,
-              "rationale": "Near miss concept Potassium does not lower glucose."
+              "rationale": "Potassium does not lower glucose."
             },
             {
               "id": "D",
               "text": "It is irritating to veins and causes painful phlebitis",
               "correct": false,
-              "rationale": "Accurate but inert data It does irritate veins, but that is not why push is forbidden."
+              "rationale": "Vein irritation is not why IV push potassium is forbidden; the danger is a fatal dysrhythmia."
             }
           ],
           "answer": "A",
@@ -1248,7 +1248,7 @@
               "id": "D",
               "text": "Furosemide tablet",
               "correct": false,
-              "rationale": "Near miss concept A plain immediate release tablet can usually be crushed."
+              "rationale": "A plain immediate release tablet can usually be crushed."
             },
             {
               "id": "E",
@@ -1260,7 +1260,7 @@
               "id": "F",
               "text": "Lisinopril tablet",
               "correct": false,
-              "rationale": "Near miss concept A plain immediate release tablet can usually be crushed."
+              "rationale": "A plain immediate release tablet can usually be crushed."
             }
           ],
           "answer": [
@@ -1286,13 +1286,13 @@
               "id": "A",
               "text": "The drug stops working completely",
               "correct": false,
-              "rationale": "Near miss concept The drug still works, too much and too fast."
+              "rationale": "The drug still works, too much and too fast."
             },
             {
               "id": "B",
               "text": "The drug cannot be absorbed by the gut",
               "correct": false,
-              "rationale": "Near miss concept Absorption is faster, not blocked."
+              "rationale": "Absorption is faster, not blocked."
             },
             {
               "id": "C",
@@ -1304,7 +1304,7 @@
               "id": "D",
               "text": "The drug becomes an allergen",
               "correct": false,
-              "rationale": "Near miss concept Crushing does not create an allergy."
+              "rationale": "Crushing does not create an allergy."
             }
           ],
           "answer": "C",
@@ -1375,19 +1375,19 @@
               "id": "B",
               "text": "In the nursing care plan as a safety problem",
               "correct": false,
-              "rationale": "Near miss concept The care plan addresses patient problems, not event reports."
+              "rationale": "The care plan addresses patient problems, not event reports."
             },
             {
               "id": "C",
               "text": "In the progress notes, with a copy in the medication record",
               "correct": false,
-              "rationale": "Near miss concept Referencing the report in the chart turns a quality tool into part of the legal record."
+              "rationale": "Referencing the report in the chart turns a quality tool into part of the legal record."
             },
             {
               "id": "D",
               "text": "In the medication record, next to the dose given",
               "correct": false,
-              "rationale": "Near miss concept The chart gets the facts of what was given and the patient's response, not the report."
+              "rationale": "The chart gets the facts of what was given and the patient's response, not the report."
             }
           ],
           "answer": "A",
@@ -1409,7 +1409,7 @@
               "id": "A",
               "text": "Give it whole with extra water and watch the patient swallow closely",
               "correct": false,
-              "rationale": "Correct action, wrong question Swallowing whole avoids dose dumping but ignores the swallowing problem the order was trying to solve."
+              "rationale": "Swallowing whole avoids dose dumping but ignores the swallowing problem the order was trying to solve."
             },
             {
               "id": "B",
@@ -1421,13 +1421,13 @@
               "id": "C",
               "text": "Crush it, since applesauce makes it easier to swallow",
               "correct": false,
-              "rationale": "Institution as rationale The order says crush, but an order does not make crushing an ER tablet safe."
+              "rationale": "The order says crush, but an order does not make crushing an ER tablet safe."
             },
             {
               "id": "D",
               "text": "Cut the tablet in half and give both halves",
               "correct": false,
-              "rationale": "Near miss concept Splitting can also damage the release design unless the tablet is scored for it."
+              "rationale": "Splitting can also damage the release design unless the tablet is scored for it."
             }
           ],
           "answer": "B",
@@ -1449,7 +1449,7 @@
               "id": "A",
               "text": "Recheck the vital signs in 15 minutes",
               "correct": false,
-              "rationale": "Correct but premature A hoarse voice and wheezing are airway changes; waiting is not safe."
+              "rationale": "A hoarse voice and wheezing are airway changes; waiting is not safe."
             },
             {
               "id": "B",
@@ -1461,13 +1461,13 @@
               "id": "C",
               "text": "Give the ordered oral diphenhydramine",
               "correct": false,
-              "rationale": "Correct but premature An antihistamine treats the hives but will not open a closing airway."
+              "rationale": "An antihistamine treats the hives but will not open a closing airway."
             },
             {
               "id": "D",
               "text": "Document the allergy in the record",
               "correct": false,
-              "rationale": "Documenting instead of acting The allergy must be charted, after the patient is safe."
+              "rationale": "The allergy must be charted, after the patient is safe."
             }
           ],
           "answer": "B",
@@ -1489,13 +1489,13 @@
               "id": "A",
               "text": "At 1500, halfway between doses",
               "correct": false,
-              "rationale": "Near miss concept A midpoint level is neither peak nor trough."
+              "rationale": "A midpoint level is neither peak nor trough."
             },
             {
               "id": "B",
               "text": "With the morning labs at 0500",
               "correct": false,
-              "rationale": "Institution as rationale Lab convenience does not change when the trough must be drawn."
+              "rationale": "Lab convenience does not change when the trough must be drawn."
             },
             {
               "id": "C",
@@ -1507,7 +1507,7 @@
               "id": "D",
               "text": "One hour after the 2100 dose ends",
               "correct": false,
-              "rationale": "Near miss concept That timing measures a peak."
+              "rationale": "That timing measures a peak."
             }
           ],
           "answer": "C",
@@ -1535,19 +1535,19 @@
               "id": "B",
               "text": "Document that the wrong dose was given",
               "correct": false,
-              "rationale": "Documenting instead of acting Documentation follows assessment and notification."
+              "rationale": "Documentation follows assessment and notification."
             },
             {
               "id": "C",
               "text": "Complete an incident report while the details are fresh",
               "correct": false,
-              "rationale": "Documenting instead of acting The report matters but comes after the patient."
+              "rationale": "The report matters but comes after the patient."
             },
             {
               "id": "D",
               "text": "Notify the charge nurse about the error",
               "correct": false,
-              "rationale": "Correct but premature Reporting is needed, but the patient may already be bradycardic."
+              "rationale": "The patient may already be bradycardic, so assessment comes before reporting."
             }
           ],
           "answer": "A",
@@ -1575,19 +1575,19 @@
               "id": "B",
               "text": "Ask the roommate to confirm the patient's name",
               "correct": false,
-              "rationale": "Outside the nurse's scope A roommate is not a valid identifier and breaches privacy."
+              "rationale": "A roommate is not a valid identifier and breaches privacy."
             },
             {
               "id": "C",
               "text": "Give them, since the room and bed match",
               "correct": false,
-              "rationale": "Near miss concept Room and bed are locations, not identifiers."
+              "rationale": "Room and bed are locations, not identifiers."
             },
             {
               "id": "D",
               "text": "Ask the patient to confirm the name printed on the medication label",
               "correct": false,
-              "rationale": "Near miss concept Reading a name to the patient invites a yes."
+              "rationale": "Reading a name to the patient invites a yes."
             }
           ],
           "answer": "A",
@@ -1615,13 +1615,13 @@
               "id": "A",
               "text": "Untreated high pressure always causes a stroke within the first year",
               "correct": false,
-              "rationale": "Absolute language Risk rises over years; always and within a year overstate it."
+              "rationale": "Risk rises over years; always and within a year overstate it."
             },
             {
               "id": "B",
               "text": "Treatment relieves the headaches it commonly causes",
               "correct": false,
-              "rationale": "Near miss concept Most patients with hypertension have no headaches; symptoms are not the reason to treat."
+              "rationale": "Most patients with hypertension have no headaches; symptoms are not the reason to treat."
             },
             {
               "id": "C",
@@ -1633,7 +1633,7 @@
               "id": "D",
               "text": "Treatment cures the underlying cause of the high pressure",
               "correct": false,
-              "rationale": "Near miss concept Primary hypertension is managed for life, not cured."
+              "rationale": "Primary hypertension is managed for life, not cured."
             }
           ],
           "answer": "C",
@@ -1654,7 +1654,7 @@
               "id": "A",
               "text": "Beta blocker",
               "correct": false,
-              "rationale": "Near miss concept Beta blockers are added when there is a specific reason: after MI, heart failure or atrial fibrillation."
+              "rationale": "Beta blockers are added when there is a specific reason: after MI, heart failure or atrial fibrillation."
             },
             {
               "id": "B",
@@ -1666,7 +1666,7 @@
               "id": "C",
               "text": "Potassium sparing diuretic",
               "correct": false,
-              "rationale": "Near miss concept Spironolactone is added when pressure stays hard to control."
+              "rationale": "Spironolactone is added when pressure stays hard to control."
             },
             {
               "id": "D",
@@ -1777,13 +1777,13 @@
               "id": "D",
               "text": "Measure right after the patient walks in",
               "correct": false,
-              "rationale": "Near miss concept Activity raises the reading; the patient should rest first."
+              "rationale": "Activity raises the reading; the patient should rest first."
             },
             {
               "id": "E",
               "text": "Let the arm hang at the side",
               "correct": false,
-              "rationale": "Near miss concept An arm below heart level reads falsely high."
+              "rationale": "An arm below heart level reads falsely high."
             },
             {
               "id": "F",
@@ -1815,7 +1815,7 @@
               "id": "A",
               "text": "It will read falsely low",
               "correct": false,
-              "rationale": "Near miss concept A cuff too large reads low; too small reads high."
+              "rationale": "A cuff too large reads low; too small reads high."
             },
             {
               "id": "B",
@@ -1827,13 +1827,13 @@
               "id": "C",
               "text": "It will be accurate if taken twice",
               "correct": false,
-              "rationale": "Near miss concept Repeating with the wrong cuff repeats the error."
+              "rationale": "Repeating with the wrong cuff repeats the error."
             },
             {
               "id": "D",
               "text": "It will show a wide pulse pressure only",
               "correct": false,
-              "rationale": "Accurate but inert data Pulse pressure is not the main effect of cuff size."
+              "rationale": "Pulse pressure is not the main effect of cuff size."
             }
           ],
           "answer": "B",
@@ -2010,19 +2010,19 @@
               "id": "A",
               "text": "It dilates vessels and increases urine",
               "correct": false,
-              "rationale": "Near miss concept Dilation and more urine would lower pressure."
+              "rationale": "Dilation and more urine would lower pressure."
             },
             {
               "id": "B",
               "text": "It blocks sodium reabsorption in the kidney",
               "correct": false,
-              "rationale": "Near miss concept Aldosterone, triggered by angiotensin II, increases sodium reabsorption."
+              "rationale": "Aldosterone, triggered by angiotensin II, increases sodium reabsorption."
             },
             {
               "id": "C",
               "text": "It speeds the heart and releases renin",
               "correct": false,
-              "rationale": "Near miss concept Renin comes before angiotensin II in the chain, not after it."
+              "rationale": "Renin comes before angiotensin II in the chain, not after it."
             },
             {
               "id": "D",
@@ -2106,13 +2106,13 @@
               "id": "A",
               "text": "It works faster than any other antihypertensive",
               "correct": false,
-              "rationale": "Near miss concept Speed is not the reason for the choice."
+              "rationale": "Speed is not the reason for the choice."
             },
             {
               "id": "B",
               "text": "It lowers blood glucose along with blood pressure",
               "correct": false,
-              "rationale": "Near miss concept These drugs do not lower glucose."
+              "rationale": "These drugs do not lower glucose."
             },
             {
               "id": "C",
@@ -2124,7 +2124,7 @@
               "id": "D",
               "text": "It prevents low blood sugar episodes",
               "correct": false,
-              "rationale": "Near miss concept They do not affect hypoglycemia; that is a beta blocker teaching point."
+              "rationale": "They do not affect hypoglycemia; that is a beta blocker teaching point."
             }
           ],
           "answer": "C",
@@ -2151,19 +2151,19 @@
               "id": "B",
               "text": "Take it at bedtime to avoid daytime dizziness",
               "correct": false,
-              "rationale": "Near miss concept Timing depends on the drug; diuretics, for example, go in the morning."
+              "rationale": "Timing depends on the drug; diuretics, for example, go in the morning."
             },
             {
               "id": "C",
               "text": "Skip it if you feel tired that morning",
               "correct": false,
-              "rationale": "Kind but non therapeutic Tiredness alone is not a reason to skip; report it instead."
+              "rationale": "Tiredness alone is not a reason to skip; report it instead."
             },
             {
               "id": "D",
               "text": "Take it only on the days your home pressure reading is high",
               "correct": false,
-              "rationale": "Near miss concept Pressure needs daily control; skipping causes swings."
+              "rationale": "Pressure needs daily control; skipping causes swings."
             }
           ],
           "answer": "A",
@@ -2274,19 +2274,19 @@
               "id": "A",
               "text": "\"You should restart it today at double the dose to catch up.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is the provider's decision and doubling is unsafe."
+              "rationale": "Changing the dose is the provider's decision and doubling is unsafe."
             },
             {
               "id": "B",
               "text": "\"It is your choice, but your provider will probably not be happy about it at all.\"",
               "correct": false,
-              "rationale": "Kind but non therapeutic This shames the patient without teaching anything."
+              "rationale": "This shames the patient without teaching anything."
             },
             {
               "id": "C",
               "text": "\"Then your pressure is probably controlled, so we will just recheck it.\"",
               "correct": false,
-              "rationale": "Near miss concept Feeling fine says nothing about pressure."
+              "rationale": "Feeling fine says nothing about pressure."
             },
             {
               "id": "D",
@@ -2320,19 +2320,19 @@
               "id": "B",
               "text": "Give the next scheduled dose early",
               "correct": false,
-              "rationale": "Outside the nurse's scope Giving a dose early is not a nursing decision and the reading is unreliable."
+              "rationale": "Giving a dose early is not a nursing decision and the reading is unreliable."
             },
             {
               "id": "C",
               "text": "Recheck immediately in the right arm while the patient is standing at the desk",
               "correct": false,
-              "rationale": "Near miss concept Standing adds another error."
+              "rationale": "Standing adds another error."
             },
             {
               "id": "D",
               "text": "Report new uncontrolled hypertension to the provider",
               "correct": false,
-              "rationale": "Correct but premature The reading was taken wrong; reporting it as new is premature."
+              "rationale": "The reading was taken wrong; reporting it as new is premature."
             }
           ],
           "answer": "A",
@@ -2360,19 +2360,19 @@
               "id": "B",
               "text": "Spironolactone",
               "correct": false,
-              "rationale": "Near miss concept The pressure is not resistant; no drug has been tried."
+              "rationale": "The pressure is not resistant; no drug has been tried."
             },
             {
               "id": "C",
               "text": "Furosemide",
               "correct": false,
-              "rationale": "Near miss concept There is no fluid overload, and loops are not for long term pressure."
+              "rationale": "There is no fluid overload, and loops are not for long term pressure."
             },
             {
               "id": "D",
               "text": "Metoprolol",
               "correct": false,
-              "rationale": "Near miss concept There is no MI, heart failure or atrial fibrillation to justify a beta blocker."
+              "rationale": "There is no MI, heart failure or atrial fibrillation to justify a beta blocker."
             }
           ],
           "answer": "A",
@@ -2524,7 +2524,7 @@
               "id": "A",
               "text": "A cough suppressant and continuing the lisinopril",
               "correct": false,
-              "rationale": "Correct action, wrong question Suppressing the cough leaves the cause in place."
+              "rationale": "Suppressing the cough leaves the cause in place."
             },
             {
               "id": "B",
@@ -2536,13 +2536,13 @@
               "id": "C",
               "text": "A chest x ray for pneumonia",
               "correct": false,
-              "rationale": "Most dramatic finding Clear lungs and no fever do not suggest pneumonia."
+              "rationale": "Clear lungs and no fever do not suggest pneumonia."
             },
             {
               "id": "D",
               "text": "Stopping all blood pressure drugs",
               "correct": false,
-              "rationale": "Absolute language The pressure still needs treatment."
+              "rationale": "The pressure still needs treatment."
             }
           ],
           "answer": "B",
@@ -2570,19 +2570,19 @@
               "id": "A",
               "text": "They block calcium entry into arterial smooth muscle, relaxing the arteries",
               "correct": false,
-              "rationale": "Near miss concept That is how dipine calcium channel blockers work."
+              "rationale": "That is how dipine calcium channel blockers work."
             },
             {
               "id": "B",
               "text": "They block the enzyme that forms angiotensin II",
               "correct": false,
-              "rationale": "Near miss concept That is how ACE inhibitors work."
+              "rationale": "That is how ACE inhibitors work."
             },
             {
               "id": "C",
               "text": "They remove sodium and water through the kidneys",
               "correct": false,
-              "rationale": "Near miss concept That is how diuretics work."
+              "rationale": "That is how diuretics work."
             },
             {
               "id": "D",
@@ -2627,13 +2627,13 @@
               "id": "D",
               "text": "Acute asthma attack",
               "correct": false,
-              "rationale": "Near miss concept Blocking beta 2 can tighten the airways; beta blockers are avoided in asthma."
+              "rationale": "Blocking beta 2 can tighten the airways; beta blockers are avoided in asthma."
             },
             {
               "id": "E",
               "text": "Symptomatic bradycardia",
               "correct": false,
-              "rationale": "Near miss concept A beta blocker would slow an already slow heart further."
+              "rationale": "A beta blocker would slow an already slow heart further."
             },
             {
               "id": "F",
@@ -2713,13 +2713,13 @@
               "id": "A",
               "text": "It suppresses the cough reflex and traps mucus",
               "correct": false,
-              "rationale": "Near miss concept Propranolol does not suppress cough."
+              "rationale": "Propranolol does not suppress cough."
             },
             {
               "id": "B",
               "text": "It causes a dry cough by raising bradykinin",
               "correct": false,
-              "rationale": "Near miss concept Bradykinin cough is an ACE inhibitor effect."
+              "rationale": "Bradykinin cough is an ACE inhibitor effect."
             },
             {
               "id": "C",
@@ -2731,7 +2731,7 @@
               "id": "D",
               "text": "It lowers potassium and weakens the muscles used for breathing",
               "correct": false,
-              "rationale": "Near miss concept Beta blockers do not lower potassium."
+              "rationale": "Beta blockers do not lower potassium."
             }
           ],
           "answer": "C",
@@ -2770,7 +2770,7 @@
               "id": "D",
               "text": "Persistent dry cough",
               "correct": false,
-              "rationale": "Near miss concept Dry cough is an ACE inhibitor effect."
+              "rationale": "Dry cough is an ACE inhibitor effect."
             },
             {
               "id": "E",
@@ -2782,7 +2782,7 @@
               "id": "F",
               "text": "Ankle edema",
               "correct": false,
-              "rationale": "Near miss concept Ankle edema is a dipine calcium channel blocker effect."
+              "rationale": "Ankle edema is a dipine calcium channel blocker effect."
             }
           ],
           "answer": [
@@ -2808,13 +2808,13 @@
               "id": "A",
               "text": "Rapid heart rate",
               "correct": false,
-              "rationale": "Near miss concept Beta blockade prevents the heart from speeding up."
+              "rationale": "Beta blockade prevents the heart from speeding up."
             },
             {
               "id": "B",
               "text": "Tremor",
               "correct": false,
-              "rationale": "Near miss concept Tremor is a beta response and is blunted."
+              "rationale": "Tremor is a beta response and is blunted."
             },
             {
               "id": "C",
@@ -2826,7 +2826,7 @@
               "id": "D",
               "text": "Palpitations",
               "correct": false,
-              "rationale": "Near miss concept Palpitations come from the fast rate the drug blocks."
+              "rationale": "Palpitations come from the fast rate the drug blocks."
             }
           ],
           "answer": "C",
@@ -2847,19 +2847,19 @@
               "id": "A",
               "text": "Serum potassium and daily weight",
               "correct": false,
-              "rationale": "Accurate but inert data Potassium and weight matter for diuretics, not this dose."
+              "rationale": "Potassium and weight matter for diuretics, not this dose."
             },
             {
               "id": "B",
               "text": "Respiratory rate and pain level",
               "correct": false,
-              "rationale": "Accurate but inert data These match opioids, not beta blockers."
+              "rationale": "These match opioids, not beta blockers."
             },
             {
               "id": "C",
               "text": "Radial pulse for 15 seconds and an oral temperature",
               "correct": false,
-              "rationale": "Near miss concept A 15 second radial count can miss irregular or slow beats."
+              "rationale": "A 15 second radial count can miss irregular or slow beats."
             },
             {
               "id": "D",
@@ -2886,7 +2886,7 @@
               "id": "A",
               "text": "The drug reference",
               "correct": false,
-              "rationale": "Absolute language Orders often include parameters; never is false."
+              "rationale": "Orders often include parameters; never is false."
             },
             {
               "id": "B",
@@ -2898,13 +2898,13 @@
               "id": "C",
               "text": "The nurse's judgment",
               "correct": false,
-              "rationale": "Near miss concept The common threshold is 60, and even that comes from the order."
+              "rationale": "The common threshold is 60, and even that comes from the order."
             },
             {
               "id": "D",
               "text": "Hospital policy",
               "correct": false,
-              "rationale": "Institution as rationale Parameters can differ by patient; the order governs."
+              "rationale": "Parameters can differ by patient; the order governs."
             }
           ],
           "answer": "B",
@@ -2925,7 +2925,7 @@
               "id": "A",
               "text": "The blood pressure falls sharply when it stops",
               "correct": false,
-              "rationale": "Near miss concept Stopping raises, not lowers, the rate and pressure."
+              "rationale": "Stopping raises, not lowers, the rate and pressure."
             },
             {
               "id": "B",
@@ -2937,13 +2937,13 @@
               "id": "C",
               "text": "Stopping causes an immediate allergic reaction",
               "correct": false,
-              "rationale": "Near miss concept Stopping a drug does not cause an allergy."
+              "rationale": "Stopping a drug does not cause an allergy."
             },
             {
               "id": "D",
               "text": "The drug builds up in the kidneys once it stops",
               "correct": false,
-              "rationale": "Near miss concept A stopped drug clears; it does not build up."
+              "rationale": "A stopped drug clears; it does not build up."
             }
           ],
           "answer": "B",
@@ -2964,19 +2964,19 @@
               "id": "A",
               "text": "It removes fluid like a loop diuretic",
               "correct": false,
-              "rationale": "Near miss concept It does not act as a diuretic."
+              "rationale": "It does not act as a diuretic."
             },
             {
               "id": "B",
               "text": "It raises the heart rate to improve output",
               "correct": false,
-              "rationale": "Near miss concept It slows the heart rate."
+              "rationale": "It slows the heart rate."
             },
             {
               "id": "C",
               "text": "It is cardioselective and safe in asthma",
               "correct": false,
-              "rationale": "Near miss concept Carvedilol is nonselective and is avoided in asthma."
+              "rationale": "Carvedilol is nonselective and is avoided in asthma."
             },
             {
               "id": "D",
@@ -3110,7 +3110,7 @@
               "id": "D",
               "text": "Blood pressure of 142/88",
               "correct": false,
-              "rationale": "Expected finding offered as a problem High pressure is a reason to give it, not to question it."
+              "rationale": "High pressure is a reason to give it, not to question it."
             },
             {
               "id": "E",
@@ -3122,7 +3122,7 @@
               "id": "F",
               "text": "Stable angina",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Angina is an indication."
+              "rationale": "Angina is an indication."
             }
           ],
           "answer": [
@@ -3149,19 +3149,19 @@
               "id": "A",
               "text": "Give half the dose and recheck in an hour",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is outside the nurse's scope."
+              "rationale": "Changing the dose is outside the nurse's scope."
             },
             {
               "id": "B",
               "text": "Give it with food to reduce the dizziness",
               "correct": false,
-              "rationale": "Near miss concept Food does not fix bradycardia and hypotension."
+              "rationale": "Food does not fix bradycardia and hypotension."
             },
             {
               "id": "C",
               "text": "Give the dose, since metoprolol is ordered twice daily on schedule",
               "correct": false,
-              "rationale": "Institution as rationale A scheduled order is not a reason to give a drug that is already acting too strongly."
+              "rationale": "A scheduled order is not a reason to give a drug that is already acting too strongly."
             },
             {
               "id": "D",
@@ -3189,7 +3189,7 @@
               "id": "A",
               "text": "Recheck the pulse in 30 minutes before deciding",
               "correct": false,
-              "rationale": "Correct but premature The findings are stable now; delaying a scheduled dose has no benefit."
+              "rationale": "The findings are stable now; delaying a scheduled dose has no benefit."
             },
             {
               "id": "B",
@@ -3201,13 +3201,13 @@
               "id": "C",
               "text": "Hold the dose, since 62 is close to 60",
               "correct": false,
-              "rationale": "Near miss concept The parameter is under 60; 62 does not meet it and the patient is well."
+              "rationale": "The parameter is under 60; 62 does not meet it and the patient is well."
             },
             {
               "id": "D",
               "text": "Notify the provider before giving it",
               "correct": false,
-              "rationale": "Correct but premature Nothing here needs a provider decision."
+              "rationale": "Nothing here needs a provider decision."
             }
           ],
           "answer": "B",
@@ -3229,19 +3229,19 @@
               "id": "A",
               "text": "Hold the next metoprolol dose",
               "correct": false,
-              "rationale": "Correct action, wrong question The drug may hide symptoms, but holding it does not treat this episode."
+              "rationale": "Holding the next dose does not treat the low glucose happening now."
             },
             {
               "id": "B",
               "text": "Recheck the heart rate in 15 minutes",
               "correct": false,
-              "rationale": "Correct but premature A normal heart rate is expected on a beta blocker and does not rule out a low glucose."
+              "rationale": "A normal heart rate is expected on a beta blocker and does not rule out a low glucose."
             },
             {
               "id": "C",
               "text": "Notify the provider of a possible stroke",
               "correct": false,
-              "rationale": "Most dramatic finding Confusion can mean stroke, but hypoglycemia is quick to check and fix."
+              "rationale": "Hypoglycemia is quick to check and fix, so glucose is checked before assuming a stroke."
             },
             {
               "id": "D",
@@ -3269,19 +3269,19 @@
               "id": "A",
               "text": "Give it and check the peak flow daily",
               "correct": false,
-              "rationale": "Correct action, wrong question Monitoring catches harm after it starts."
+              "rationale": "Monitoring catches harm after it starts."
             },
             {
               "id": "B",
               "text": "Give it and keep albuterol at the bedside",
               "correct": false,
-              "rationale": "Correct action, wrong question Having a rescue inhaler ready does not make a risky drug safe."
+              "rationale": "Having a rescue inhaler ready does not make a risky drug safe."
             },
             {
               "id": "C",
               "text": "Give it, since the asthma is mild",
               "correct": false,
-              "rationale": "Near miss concept Even mild asthma can tighten with beta 2 blockade."
+              "rationale": "Even mild asthma can tighten with beta 2 blockade."
             },
             {
               "id": "D",
@@ -3309,13 +3309,13 @@
               "id": "A",
               "text": "\"That is fine for a short break; just restart it at the usual dose when you get home.\"",
               "correct": false,
-              "rationale": "Near miss concept Stopping suddenly causes rebound tachycardia."
+              "rationale": "Stopping suddenly causes rebound tachycardia."
             },
             {
               "id": "B",
               "text": "\"Take half a tablet while you are away to make it last.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is the provider's decision."
+              "rationale": "Changing the dose is the provider's decision."
             },
             {
               "id": "C",
@@ -3327,7 +3327,7 @@
               "id": "D",
               "text": "\"Check your pulse daily while you are off it.\"",
               "correct": false,
-              "rationale": "Correct action, wrong question Monitoring does not prevent the rebound."
+              "rationale": "Monitoring does not prevent the rebound."
             }
           ],
           "answer": "C",
@@ -3491,19 +3491,19 @@
               "id": "B",
               "text": "It blocks calcium entry into the heart muscle",
               "correct": false,
-              "rationale": "Near miss concept That is how diltiazem and verapamil work."
+              "rationale": "That is how diltiazem and verapamil work."
             },
             {
               "id": "C",
               "text": "It blocks aldosterone in the collecting duct",
               "correct": false,
-              "rationale": "Near miss concept That is how spironolactone works."
+              "rationale": "That is how spironolactone works."
             },
             {
               "id": "D",
               "text": "It blocks the angiotensin II receptor on vessels",
               "correct": false,
-              "rationale": "Near miss concept That is how ARBs such as losartan work."
+              "rationale": "That is how ARBs such as losartan work."
             }
           ],
           "answer": "A",
@@ -3524,7 +3524,7 @@
               "id": "A",
               "text": "They dry the airway lining by removing fluid from it",
               "correct": false,
-              "rationale": "Near miss concept ACE inhibitors are not diuretics."
+              "rationale": "ACE inhibitors are not diuretics."
             },
             {
               "id": "B",
@@ -3536,13 +3536,13 @@
               "id": "C",
               "text": "They block beta 2 receptors in the airways",
               "correct": false,
-              "rationale": "Near miss concept Beta 2 blockade is a nonselective beta blocker effect."
+              "rationale": "Beta 2 blockade is a nonselective beta blocker effect."
             },
             {
               "id": "D",
               "text": "They raise potassium, which irritates the airway",
               "correct": false,
-              "rationale": "Near miss concept High potassium affects muscle and heart, not cough."
+              "rationale": "High potassium affects muscle and heart, not cough."
             }
           ],
           "answer": "B",
@@ -3569,19 +3569,19 @@
               "id": "B",
               "text": "They contain potassium in the tablet",
               "correct": false,
-              "rationale": "Near miss concept The tablets do not supply potassium."
+              "rationale": "The tablets do not supply potassium."
             },
             {
               "id": "C",
               "text": "They damage the kidneys in every patient",
               "correct": false,
-              "rationale": "Absolute language Kidney injury can occur but not in every patient, and it is not the main reason."
+              "rationale": "Kidney injury can occur but not in every patient, and it is not the main reason."
             },
             {
               "id": "D",
               "text": "They cause potassium to shift out of cells",
               "correct": false,
-              "rationale": "Near miss concept The cause is less excretion, not a shift."
+              "rationale": "The cause is less excretion, not a shift."
             }
           ],
           "answer": "A",
@@ -3614,7 +3614,7 @@
               "id": "C",
               "text": "Hypokalemia",
               "correct": false,
-              "rationale": "Near miss concept Lisinopril raises potassium; loops and thiazides lower it."
+              "rationale": "Lisinopril raises potassium; loops and thiazides lower it."
             },
             {
               "id": "D",
@@ -3632,7 +3632,7 @@
               "id": "F",
               "text": "Reflex tachycardia",
               "correct": false,
-              "rationale": "Near miss concept Reflex tachycardia goes with dipine calcium channel blockers."
+              "rationale": "Reflex tachycardia goes with dipine calcium channel blockers."
             }
           ],
           "answer": [
@@ -3658,13 +3658,13 @@
               "id": "A",
               "text": "A cough that worsens at night",
               "correct": false,
-              "rationale": "Near miss concept That describes the bradykinin cough."
+              "rationale": "That describes the bradykinin cough."
             },
             {
               "id": "B",
               "text": "A raised rash on the trunk that fades within a day or two",
               "correct": false,
-              "rationale": "Near miss concept A trunk rash is not angioedema."
+              "rationale": "A trunk rash is not angioedema."
             },
             {
               "id": "C",
@@ -3676,7 +3676,7 @@
               "id": "D",
               "text": "Ankle swelling from fluid retention",
               "correct": false,
-              "rationale": "Near miss concept Ankle edema is a calcium channel blocker effect."
+              "rationale": "Ankle edema is a calcium channel blocker effect."
             }
           ],
           "answer": "C",
@@ -3741,7 +3741,7 @@
               "id": "A",
               "text": "Blood glucose",
               "correct": false,
-              "rationale": "Accurate but inert data These drugs do not change glucose."
+              "rationale": "These drugs do not change glucose."
             },
             {
               "id": "B",
@@ -3753,7 +3753,7 @@
               "id": "C",
               "text": "Apical pulse before each dose",
               "correct": false,
-              "rationale": "Near miss concept They do not slow the heart; the apical pulse check belongs to beta blockers."
+              "rationale": "They do not slow the heart; the apical pulse check belongs to beta blockers."
             },
             {
               "id": "D",
@@ -3771,7 +3771,7 @@
               "id": "F",
               "text": "Platelet count",
               "correct": false,
-              "rationale": "Accurate but inert data They do not affect platelets."
+              "rationale": "They do not affect platelets."
             }
           ],
           "answer": [
@@ -3796,13 +3796,13 @@
               "id": "A",
               "text": "Take potassium supplements to prevent cramps",
               "correct": false,
-              "rationale": "Near miss concept Supplements raise potassium further."
+              "rationale": "Supplements raise potassium further."
             },
             {
               "id": "B",
               "text": "Use a salt substitute to cut down on sodium",
               "correct": false,
-              "rationale": "Near miss concept Most salt substitutes are potassium chloride, which adds to the high potassium risk."
+              "rationale": "Most salt substitutes are potassium chloride, which adds to the high potassium risk."
             },
             {
               "id": "C",
@@ -3814,7 +3814,7 @@
               "id": "D",
               "text": "Eat extra bananas and potatoes every day",
               "correct": false,
-              "rationale": "Near miss concept Extra potassium foods are for loops and thiazides, not ACE inhibitors."
+              "rationale": "Extra potassium foods are for loops and thiazides, not ACE inhibitors."
             }
           ],
           "answer": "C",
@@ -3835,19 +3835,19 @@
               "id": "A",
               "text": "It blocks ACE more strongly, so it works faster",
               "correct": false,
-              "rationale": "Near miss concept Losartan does not block ACE at all."
+              "rationale": "Losartan does not block ACE at all."
             },
             {
               "id": "B",
               "text": "It lowers potassium instead of raising it",
               "correct": false,
-              "rationale": "Near miss concept ARBs also raise potassium."
+              "rationale": "ARBs also raise potassium."
             },
             {
               "id": "C",
               "text": "It acts on the heart rate instead of on the blood vessels themselves",
               "correct": false,
-              "rationale": "Near miss concept ARBs relax vessels; they do not slow the heart."
+              "rationale": "ARBs relax vessels; they do not slow the heart."
             },
             {
               "id": "D",
@@ -3874,19 +3874,19 @@
               "id": "A",
               "text": "Valsartan inactivates lisinopril",
               "correct": false,
-              "rationale": "Near miss concept They do not inactivate each other."
+              "rationale": "They do not inactivate each other."
             },
             {
               "id": "B",
               "text": "The combination causes bradycardia",
               "correct": false,
-              "rationale": "Near miss concept Neither drug slows the heart."
+              "rationale": "Neither drug slows the heart."
             },
             {
               "id": "C",
               "text": "They must be taken at different times of day to avoid an interaction between them",
               "correct": false,
-              "rationale": "Near miss concept Timing does not make the combination safe."
+              "rationale": "Timing does not make the combination safe."
             },
             {
               "id": "D",
@@ -3931,7 +3931,7 @@
               "id": "D",
               "text": "Hyperkalemia",
               "correct": false,
-              "rationale": "Near miss concept These drugs raise potassium."
+              "rationale": "These drugs raise potassium."
             },
             {
               "id": "E",
@@ -3943,7 +3943,7 @@
               "id": "F",
               "text": "Previous angioedema from lisinopril",
               "correct": false,
-              "rationale": "Near miss concept A history of ACE inhibitor angioedema is a reason to avoid this class or use great caution."
+              "rationale": "A history of ACE inhibitor angioedema is a reason to avoid this class or use great caution."
             }
           ],
           "answer": [
@@ -3969,13 +3969,13 @@
               "id": "A",
               "text": "It lowers the blood glucose",
               "correct": false,
-              "rationale": "Near miss concept They do not affect glucose."
+              "rationale": "They do not affect glucose."
             },
             {
               "id": "B",
               "text": "It causes sedation",
               "correct": false,
-              "rationale": "Near miss concept These drugs are not sedating."
+              "rationale": "These drugs are not sedating."
             },
             {
               "id": "C",
@@ -3987,7 +3987,7 @@
               "id": "D",
               "text": "It causes bradycardia within an hour of the first dose",
               "correct": false,
-              "rationale": "Near miss concept They do not slow the heart."
+              "rationale": "They do not slow the heart."
             }
           ],
           "answer": "C",
@@ -4015,19 +4015,19 @@
               "id": "B",
               "text": "Document a new allergy in the record",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting comes after the airway is secure."
+              "rationale": "Documenting comes after the airway is secure."
             },
             {
               "id": "C",
               "text": "Reassure the patient, since the drug has been taken for years",
               "correct": false,
-              "rationale": "Kind but non therapeutic Angioedema can appear after years of use."
+              "rationale": "Angioedema can appear after years of use."
             },
             {
               "id": "D",
               "text": "Give an antihistamine and recheck in an hour",
               "correct": false,
-              "rationale": "Correct but premature Waiting an hour with a changing voice is unsafe."
+              "rationale": "Waiting an hour with a changing voice is unsafe."
             }
           ],
           "answer": "A",
@@ -4055,19 +4055,19 @@
               "id": "B",
               "text": "Give it and encourage more fluids",
               "correct": false,
-              "rationale": "Correct action, wrong question Fluids do not fix hyperkalemia and the drug still raises potassium."
+              "rationale": "Fluids do not fix hyperkalemia and the drug still raises potassium."
             },
             {
               "id": "C",
               "text": "Give it and recheck the labs tomorrow",
               "correct": false,
-              "rationale": "Correct but premature A potassium of 5.9 needs action now."
+              "rationale": "A potassium of 5.9 needs action now."
             },
             {
               "id": "D",
               "text": "Give it, since the blood pressure is well controlled today",
               "correct": false,
-              "rationale": "Accurate but inert data Good pressure control does not cancel a dangerous potassium."
+              "rationale": "Good pressure control does not cancel a dangerous potassium."
             }
           ],
           "answer": "A",
@@ -4095,19 +4095,19 @@
               "id": "B",
               "text": "Suggest using it only at dinner",
               "correct": false,
-              "rationale": "Near miss concept Less of a potassium product is still a potassium product."
+              "rationale": "Less of a potassium product is still a potassium product."
             },
             {
               "id": "C",
               "text": "Tell the patient to drink more water with meals when using it",
               "correct": false,
-              "rationale": "Near miss concept Water does not prevent hyperkalemia."
+              "rationale": "Water does not prevent hyperkalemia."
             },
             {
               "id": "D",
               "text": "Praise the patient for lowering sodium",
               "correct": false,
-              "rationale": "Kind but non therapeutic Praise reinforces a risky habit."
+              "rationale": "Praise reinforces a risky habit."
             }
           ],
           "answer": "A",
@@ -4265,19 +4265,19 @@
               "id": "B",
               "text": "Check the apical pulse before lunch",
               "correct": false,
-              "rationale": "Near miss concept Lisinopril does not slow the heart; the pressure is the concern."
+              "rationale": "Lisinopril does not slow the heart; the pressure is the concern."
             },
             {
               "id": "C",
               "text": "Check the blood glucose at noon",
               "correct": false,
-              "rationale": "Accurate but inert data Glucose is not affected."
+              "rationale": "Glucose is not affected."
             },
             {
               "id": "D",
               "text": "Encourage walking in the hall right after the first dose is given",
               "correct": false,
-              "rationale": "Near miss concept Unassisted walking risks a fall during first dose hypotension."
+              "rationale": "Unassisted walking risks a fall during first dose hypotension."
             }
           ],
           "answer": "A",
@@ -4311,19 +4311,19 @@
               "id": "B",
               "text": "It blocks the angiotensin II receptor",
               "correct": false,
-              "rationale": "Near miss concept That is an ARB."
+              "rationale": "That is an ARB."
             },
             {
               "id": "C",
               "text": "It slows the heart rate and AV conduction",
               "correct": false,
-              "rationale": "Near miss concept That describes diltiazem and verapamil."
+              "rationale": "That describes diltiazem and verapamil."
             },
             {
               "id": "D",
               "text": "It removes sodium and water at the distal tubule",
               "correct": false,
-              "rationale": "Near miss concept That is a thiazide."
+              "rationale": "That is a thiazide."
             }
           ],
           "answer": "A",
@@ -4411,7 +4411,7 @@
               "id": "C",
               "text": "Hyperkalemia",
               "correct": false,
-              "rationale": "Near miss concept High potassium is an effect of ACE inhibitors, ARBs and spironolactone."
+              "rationale": "High potassium is an effect of ACE inhibitors, ARBs and spironolactone."
             },
             {
               "id": "D",
@@ -4429,7 +4429,7 @@
               "id": "F",
               "text": "Dry cough",
               "correct": false,
-              "rationale": "Near miss concept Dry cough is an ACE inhibitor effect."
+              "rationale": "Dry cough is an ACE inhibitor effect."
             }
           ],
           "answer": [
@@ -4455,19 +4455,19 @@
               "id": "A",
               "text": "It weakens the heart and causes heart failure",
               "correct": false,
-              "rationale": "Near miss concept Amlodipine does not weaken the heart."
+              "rationale": "Amlodipine does not weaken the heart."
             },
             {
               "id": "B",
               "text": "It lowers albumin made by the liver",
               "correct": false,
-              "rationale": "Near miss concept It has no effect on albumin."
+              "rationale": "It has no effect on albumin."
             },
             {
               "id": "C",
               "text": "It causes the kidneys to hold sodium and water",
               "correct": false,
-              "rationale": "Near miss concept This is not volume retention, which is why diuretics help little."
+              "rationale": "This is not volume retention, which is why diuretics help little."
             },
             {
               "id": "D",
@@ -4500,19 +4500,19 @@
               "id": "B",
               "text": "Serum potassium and creatinine levels",
               "correct": false,
-              "rationale": "Accurate but inert data These matter for ACE inhibitors, ARBs and spironolactone."
+              "rationale": "These matter for ACE inhibitors, ARBs and spironolactone."
             },
             {
               "id": "C",
               "text": "Blood glucose and weight",
               "correct": false,
-              "rationale": "Accurate but inert data Diltiazem does not affect glucose."
+              "rationale": "Diltiazem does not affect glucose."
             },
             {
               "id": "D",
               "text": "Respiratory rate and sedation",
               "correct": false,
-              "rationale": "Accurate but inert data These match opioids."
+              "rationale": "These match opioids."
             }
           ],
           "answer": "A",
@@ -4533,19 +4533,19 @@
               "id": "A",
               "text": "It prevents clots in the atria",
               "correct": false,
-              "rationale": "Near miss concept Anticoagulants prevent clots."
+              "rationale": "Anticoagulants prevent clots."
             },
             {
               "id": "B",
               "text": "It strengthens each contraction",
               "correct": false,
-              "rationale": "Near miss concept Diltiazem reduces the force of contraction."
+              "rationale": "Diltiazem reduces the force of contraction."
             },
             {
               "id": "C",
               "text": "It converts the rhythm back to normal sinus rhythm within hours",
               "correct": false,
-              "rationale": "Near miss concept Rate control drugs slow the ventricles; they do not restore normal rhythm."
+              "rationale": "Rate control drugs slow the ventricles; they do not restore normal rhythm."
             },
             {
               "id": "D",
@@ -4572,19 +4572,19 @@
               "id": "A",
               "text": "Dry cough",
               "correct": false,
-              "rationale": "Near miss concept Cough is an ACE inhibitor effect."
+              "rationale": "Cough is an ACE inhibitor effect."
             },
             {
               "id": "B",
               "text": "Ankle edema with flushing",
               "correct": false,
-              "rationale": "Near miss concept Edema and flushing are more typical of dipines."
+              "rationale": "Edema and flushing are more typical of dipines."
             },
             {
               "id": "C",
               "text": "High potassium",
               "correct": false,
-              "rationale": "Near miss concept Verapamil does not raise potassium."
+              "rationale": "Verapamil does not raise potassium."
             },
             {
               "id": "D",
@@ -4617,19 +4617,19 @@
               "id": "B",
               "text": "Take it only when blood pressure is high",
               "correct": false,
-              "rationale": "Near miss concept Blood pressure needs daily control."
+              "rationale": "Blood pressure needs daily control."
             },
             {
               "id": "C",
               "text": "Expect a heart rate below 50 as a normal effect",
               "correct": false,
-              "rationale": "Near miss concept Nifedipine tends to raise, not lower, the heart rate."
+              "rationale": "Nifedipine tends to raise, not lower, the heart rate."
             },
             {
               "id": "D",
               "text": "Crush it if it is hard to swallow",
               "correct": false,
-              "rationale": "Near miss concept XL is extended release and must not be crushed."
+              "rationale": "XL is extended release and must not be crushed."
             }
           ],
           "answer": "A",
@@ -4650,13 +4650,13 @@
               "id": "A",
               "text": "Both cause severe ankle edema",
               "correct": false,
-              "rationale": "Near miss concept Edema is a dipine effect."
+              "rationale": "Edema is a dipine effect."
             },
             {
               "id": "B",
               "text": "Both raise potassium",
               "correct": false,
-              "rationale": "Near miss concept Neither raises potassium."
+              "rationale": "Neither raises potassium."
             },
             {
               "id": "C",
@@ -4668,7 +4668,7 @@
               "id": "D",
               "text": "They cancel each other's effects, so neither one lowers the pressure",
               "correct": false,
-              "rationale": "Near miss concept They add together; they do not cancel."
+              "rationale": "They add together; they do not cancel."
             }
           ],
           "answer": "C",
@@ -4690,7 +4690,7 @@
               "id": "A",
               "text": "Request a loop diuretic for the fluid overload",
               "correct": false,
-              "rationale": "Label instead of mechanism Edema here is not overload; weight and lungs are stable, and diuretics help little."
+              "rationale": "Edema here is not overload; weight and lungs are stable, and diuretics help little."
             },
             {
               "id": "B",
@@ -4702,13 +4702,13 @@
               "id": "C",
               "text": "Restrict fluids to 1 liter a day",
               "correct": false,
-              "rationale": "Near miss concept Fluid restriction will not fix leakage from dilated arterioles."
+              "rationale": "Fluid restriction will not fix leakage from dilated arterioles."
             },
             {
               "id": "D",
               "text": "Tell the patient to stop the amlodipine",
               "correct": false,
-              "rationale": "Outside the nurse's scope Stopping the drug is the provider's decision."
+              "rationale": "Stopping the drug is the provider's decision."
             }
           ],
           "answer": "B",
@@ -4736,19 +4736,19 @@
               "id": "B",
               "text": "Give it, since a radial count would read lower",
               "correct": false,
-              "rationale": "Near miss concept An apical count is the accurate one."
+              "rationale": "An apical count is the accurate one."
             },
             {
               "id": "C",
               "text": "Give half and recheck in an hour",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is not the nurse's decision."
+              "rationale": "Changing the dose is not the nurse's decision."
             },
             {
               "id": "D",
               "text": "Give it, since atrial fibrillation needs rate control",
               "correct": false,
-              "rationale": "Institution as rationale The order parameter applies even when the drug is needed."
+              "rationale": "The order parameter applies even when the drug is needed."
             }
           ],
           "answer": "A",
@@ -4770,7 +4770,7 @@
               "id": "A",
               "text": "Give the first diltiazem dose and recheck in an hour",
               "correct": false,
-              "rationale": "Correct but premature Giving a second rate slowing drug to a slow, symptomatic heart risks harm."
+              "rationale": "Giving a second rate slowing drug to a slow, symptomatic heart risks harm."
             },
             {
               "id": "B",
@@ -4782,13 +4782,13 @@
               "id": "C",
               "text": "Hold the metoprolol and give the diltiazem",
               "correct": false,
-              "rationale": "Outside the nurse's scope Choosing which drug to hold is the provider's call."
+              "rationale": "Choosing which drug to hold is the provider's call."
             },
             {
               "id": "D",
               "text": "Give both and keep the patient in bed",
               "correct": false,
-              "rationale": "Correct action, wrong question Bed rest manages a fall risk but not the bradycardia."
+              "rationale": "Bed rest manages a fall risk but not the bradycardia."
             }
           ],
           "answer": "B",
@@ -4810,19 +4810,19 @@
               "id": "A",
               "text": "\"Stop the verapamil until your bowels move.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope The patient should not stop the drug without the provider."
+              "rationale": "The patient should not stop the drug without the provider."
             },
             {
               "id": "B",
               "text": "\"Take a laxative every day from now on.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope Daily laxatives are not a nursing order."
+              "rationale": "Daily laxatives are not a nursing order."
             },
             {
               "id": "C",
               "text": "\"Constipation is a normal part of aging, so there is nothing we need to do about it.\"",
               "correct": false,
-              "rationale": "Kind but non therapeutic It dismisses a treatable drug effect."
+              "rationale": "It dismisses a treatable drug effect."
             },
             {
               "id": "D",
@@ -4919,13 +4919,13 @@
               "id": "A",
               "text": "A patient with hyperkalemia and gout",
               "correct": false,
-              "rationale": "Near miss concept Furosemide can raise uric acid; it is chosen for fluid overload."
+              "rationale": "Furosemide can raise uric acid; it is chosen for fluid overload."
             },
             {
               "id": "B",
               "text": "A patient with new mild hypertension and normal kidneys",
               "correct": false,
-              "rationale": "Near miss concept Mild hypertension starts with a thiazide or another first line drug."
+              "rationale": "Mild hypertension starts with a thiazide or another first line drug."
             },
             {
               "id": "C",
@@ -4937,7 +4937,7 @@
               "id": "D",
               "text": "A patient with hypokalemia who needs a diuretic",
               "correct": false,
-              "rationale": "Near miss concept Furosemide would push potassium lower."
+              "rationale": "Furosemide would push potassium lower."
             }
           ],
           "answer": "C",
@@ -4976,7 +4976,7 @@
               "id": "D",
               "text": "Hyperkalemia",
               "correct": false,
-              "rationale": "Near miss concept Furosemide lowers potassium; spironolactone raises it."
+              "rationale": "Furosemide lowers potassium; spironolactone raises it."
             },
             {
               "id": "E",
@@ -4988,7 +4988,7 @@
               "id": "F",
               "text": "Breast tissue enlargement",
               "correct": false,
-              "rationale": "Near miss concept That is a spironolactone effect."
+              "rationale": "That is a spironolactone effect."
             }
           ],
           "answer": [
@@ -5014,13 +5014,13 @@
               "id": "A",
               "text": "Mix it with potassium chloride",
               "correct": false,
-              "rationale": "Near miss concept Potassium chloride is never mixed in for a push."
+              "rationale": "Potassium chloride is never mixed in for a push."
             },
             {
               "id": "B",
               "text": "Give it with food or milk to protect the ear",
               "correct": false,
-              "rationale": "Near miss concept Food has nothing to do with an IV drug."
+              "rationale": "Food has nothing to do with an IV drug."
             },
             {
               "id": "C",
@@ -5032,7 +5032,7 @@
               "id": "D",
               "text": "Give it only at bedtime",
               "correct": false,
-              "rationale": "Near miss concept Diuretics are given in the morning, and timing does not protect hearing."
+              "rationale": "Diuretics are given in the morning, and timing does not protect hearing."
             }
           ],
           "answer": "C",
@@ -5071,7 +5071,7 @@
               "id": "D",
               "text": "Lowers calcium",
               "correct": false,
-              "rationale": "Near miss concept Thiazides raise calcium, which is the opposite of loops."
+              "rationale": "Thiazides raise calcium, which is the opposite of loops."
             },
             {
               "id": "E",
@@ -5083,7 +5083,7 @@
               "id": "F",
               "text": "Raises magnesium",
               "correct": false,
-              "rationale": "Near miss concept Thiazides lower magnesium."
+              "rationale": "Thiazides lower magnesium."
             }
           ],
           "answer": [
@@ -5109,7 +5109,7 @@
               "id": "A",
               "text": "It becomes toxic to the liver when the kidneys fail",
               "correct": false,
-              "rationale": "Near miss concept Liver toxicity is not the concern."
+              "rationale": "Liver toxicity is not the concern."
             },
             {
               "id": "B",
@@ -5121,13 +5121,13 @@
               "id": "C",
               "text": "It causes hyperkalemia in kidney disease",
               "correct": false,
-              "rationale": "Near miss concept Thiazides lower potassium."
+              "rationale": "Thiazides lower potassium."
             },
             {
               "id": "D",
               "text": "It cannot be absorbed",
               "correct": false,
-              "rationale": "Near miss concept Absorption is not the problem."
+              "rationale": "Absorption is not the problem."
             }
           ],
           "answer": "B",
@@ -5154,19 +5154,19 @@
               "id": "B",
               "text": "It blocks the angiotensin II receptor",
               "correct": false,
-              "rationale": "Near miss concept That is an ARB."
+              "rationale": "That is an ARB."
             },
             {
               "id": "C",
               "text": "It draws water into the tubule by osmosis",
               "correct": false,
-              "rationale": "Near miss concept That is mannitol."
+              "rationale": "That is mannitol."
             },
             {
               "id": "D",
               "text": "It blocks sodium reabsorption in the loop of Henle",
               "correct": false,
-              "rationale": "Near miss concept That is furosemide."
+              "rationale": "That is furosemide."
             }
           ],
           "answer": "A",
@@ -5193,19 +5193,19 @@
               "id": "B",
               "text": "Hearing damage",
               "correct": false,
-              "rationale": "Near miss concept Hearing damage goes with loops."
+              "rationale": "Hearing damage goes with loops."
             },
             {
               "id": "C",
               "text": "High blood glucose",
               "correct": false,
-              "rationale": "Near miss concept High glucose goes with thiazides."
+              "rationale": "High glucose goes with thiazides."
             },
             {
               "id": "D",
               "text": "Hypokalemia",
               "correct": false,
-              "rationale": "Near miss concept Spironolactone raises potassium."
+              "rationale": "Spironolactone raises potassium."
             }
           ],
           "answer": "A",
@@ -5244,7 +5244,7 @@
               "id": "D",
               "text": "Give it at bedtime so it works overnight",
               "correct": false,
-              "rationale": "Near miss concept A bedtime dose causes urination all night and falls."
+              "rationale": "A bedtime dose causes urination all night and falls."
             },
             {
               "id": "E",
@@ -5256,7 +5256,7 @@
               "id": "F",
               "text": "Restrict all oral fluids",
               "correct": false,
-              "rationale": "Absolute language Fluid restriction is a separate order; it is not part of every diuretic."
+              "rationale": "Fluid restriction is a separate order; it is not part of every diuretic."
             }
           ],
           "answer": [
@@ -5460,19 +5460,19 @@
               "id": "A",
               "text": "Expect your potassium to drop",
               "correct": false,
-              "rationale": "Near miss concept Spironolactone raises potassium."
+              "rationale": "Spironolactone raises potassium."
             },
             {
               "id": "B",
               "text": "Take it at bedtime",
               "correct": false,
-              "rationale": "Near miss concept Diuretics go in the morning."
+              "rationale": "Diuretics go in the morning."
             },
             {
               "id": "C",
               "text": "Eat extra bananas and oranges every day with meals",
               "correct": false,
-              "rationale": "Near miss concept Extra potassium foods are for loops and thiazides."
+              "rationale": "Extra potassium foods are for loops and thiazides."
             },
             {
               "id": "D",
@@ -5500,13 +5500,13 @@
               "id": "A",
               "text": "Give half the dose",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is the provider's decision."
+              "rationale": "Changing the dose is the provider's decision."
             },
             {
               "id": "B",
               "text": "Give it, since the patient still needs extra fluid removed",
               "correct": false,
-              "rationale": "Institution as rationale The need for diuresis does not make a low potassium safe."
+              "rationale": "The need for diuresis does not make a low potassium safe."
             },
             {
               "id": "C",
@@ -5518,7 +5518,7 @@
               "id": "D",
               "text": "Give it with a banana",
               "correct": false,
-              "rationale": "Correct action, wrong question Food cannot correct a potassium of 3.1 before an IV loop dose."
+              "rationale": "Food cannot correct a potassium of 3.1 before an IV loop dose."
             }
           ],
           "answer": "C",
@@ -5546,19 +5546,19 @@
               "id": "B",
               "text": "Document the weight gain and recheck it tomorrow morning",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting a sign of worsening failure without acting delays care."
+              "rationale": "Documenting a sign of worsening failure without acting delays care."
             },
             {
               "id": "C",
               "text": "Encourage more oral fluids to help thin the secretions in the lungs",
               "correct": false,
-              "rationale": "Near miss concept More fluid worsens overload."
+              "rationale": "More fluid worsens overload."
             },
             {
               "id": "D",
               "text": "Reweigh after breakfast",
               "correct": false,
-              "rationale": "Near miss concept Weighing after a meal adds food weight and wastes time."
+              "rationale": "Weighing after a meal adds food weight and wastes time."
             }
           ],
           "answer": "A",
@@ -5580,13 +5580,13 @@
               "id": "A",
               "text": "Give it and recheck the blood pressure in 4 hours",
               "correct": false,
-              "rationale": "Correct but premature Waiting 4 hours after more diuresis risks shock and a fall."
+              "rationale": "Waiting 4 hours after more diuresis risks shock and a fall."
             },
             {
               "id": "B",
               "text": "Give it, since the patient has heart failure",
               "correct": false,
-              "rationale": "Institution as rationale The diagnosis does not override signs of dehydration."
+              "rationale": "The diagnosis does not override signs of dehydration."
             },
             {
               "id": "C",
@@ -5598,7 +5598,7 @@
               "id": "D",
               "text": "Give it and encourage fluids",
               "correct": false,
-              "rationale": "Correct action, wrong question Giving the diuretic while replacing fluid makes no sense."
+              "rationale": "Giving the diuretic while replacing fluid makes no sense."
             }
           ],
           "answer": "C",
@@ -5620,13 +5620,13 @@
               "id": "A",
               "text": "Tell the patient to stop the thiazide",
               "correct": false,
-              "rationale": "Outside the nurse's scope Stopping the drug is the provider's decision."
+              "rationale": "Stopping the drug is the provider's decision."
             },
             {
               "id": "B",
               "text": "Recheck the glucose in 6 months",
               "correct": false,
-              "rationale": "Correct but premature A clear rise needs reporting now."
+              "rationale": "A clear rise needs reporting now."
             },
             {
               "id": "C",
@@ -5638,7 +5638,7 @@
               "id": "D",
               "text": "Teach the patient to cut carbohydrates further at each meal",
               "correct": false,
-              "rationale": "Correct action, wrong question Diet teaching may help, but it misses the likely cause."
+              "rationale": "Cutting carbohydrates misses the likely cause of the problem."
             }
           ],
           "answer": "C",
@@ -5660,7 +5660,7 @@
               "id": "A",
               "text": "Give it, since it protects the heart",
               "correct": false,
-              "rationale": "Institution as rationale Long term benefit does not outweigh an unsafe potassium now."
+              "rationale": "Long term benefit does not outweigh an unsafe potassium now."
             },
             {
               "id": "B",
@@ -5672,13 +5672,13 @@
               "id": "C",
               "text": "Give it and recheck the potassium tomorrow",
               "correct": false,
-              "rationale": "Correct but premature Waiting a day with a potassium of 5.7 is unsafe."
+              "rationale": "Waiting a day with a potassium of 5.7 is unsafe."
             },
             {
               "id": "D",
               "text": "Give it with extra fluids",
               "correct": false,
-              "rationale": "Near miss concept Fluids do not correct hyperkalemia."
+              "rationale": "Fluids do not correct hyperkalemia."
             }
           ],
           "answer": "B",
@@ -5836,7 +5836,7 @@
               "id": "A",
               "text": "Inflammation of the sac around the heart",
               "correct": false,
-              "rationale": "Near miss concept That is pericarditis."
+              "rationale": "That is pericarditis."
             },
             {
               "id": "B",
@@ -5848,13 +5848,13 @@
               "id": "C",
               "text": "A clot that has fully blocked a coronary artery and killed muscle",
               "correct": false,
-              "rationale": "Near miss concept Full blockage with muscle death is a myocardial infarction, not angina."
+              "rationale": "Full blockage with muscle death is a myocardial infarction, not angina."
             },
             {
               "id": "D",
               "text": "Spasm of the esophagus that mimics heart pain in most patients",
               "correct": false,
-              "rationale": "Near miss concept Esophageal spasm can mimic angina but is not its cause."
+              "rationale": "Esophageal spasm can mimic angina but is not its cause."
             }
           ],
           "answer": "B",
@@ -5938,19 +5938,19 @@
               "id": "B",
               "text": "It slows the heart rate so the heart needs less oxygen",
               "correct": false,
-              "rationale": "Near miss concept That is how beta blockers help; nitrates can raise the heart rate."
+              "rationale": "That is how beta blockers help; nitrates can raise the heart rate."
             },
             {
               "id": "C",
               "text": "It thins the blood so it flows more easily through the plaque",
               "correct": false,
-              "rationale": "Near miss concept Nitrates have no effect on clotting."
+              "rationale": "Nitrates have no effect on clotting."
             },
             {
               "id": "D",
               "text": "It dissolves the clot in the coronary artery",
               "correct": false,
-              "rationale": "Near miss concept Thrombolytics dissolve clots; nitrates do not."
+              "rationale": "Thrombolytics dissolve clots; nitrates do not."
             }
           ],
           "answer": "A",
@@ -6027,7 +6027,7 @@
               "id": "C",
               "text": "Bradycardia",
               "correct": false,
-              "rationale": "Near miss concept Nitrates often raise the heart rate by reflex."
+              "rationale": "Nitrates often raise the heart rate by reflex."
             },
             {
               "id": "D",
@@ -6045,7 +6045,7 @@
               "id": "F",
               "text": "Hyperkalemia",
               "correct": false,
-              "rationale": "Near miss concept Nitrates do not affect potassium."
+              "rationale": "Nitrates do not affect potassium."
             }
           ],
           "answer": [
@@ -6071,19 +6071,19 @@
               "id": "A",
               "text": "When the heart rate is over 90",
               "correct": false,
-              "rationale": "Near miss concept A fast rate is not the hold rule for nitrates."
+              "rationale": "A fast rate is not the hold rule for nitrates."
             },
             {
               "id": "B",
               "text": "When the chest pain is rated under 5 of 10",
               "correct": false,
-              "rationale": "Near miss concept Any ischemic chest pain is treated."
+              "rationale": "Any ischemic chest pain is treated."
             },
             {
               "id": "C",
               "text": "When the patient reports a headache",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Headache is expected and not a reason to hold."
+              "rationale": "Headache is expected and not a reason to hold."
             },
             {
               "id": "D",
@@ -6116,19 +6116,19 @@
               "id": "B",
               "text": "Sildenafil causes bradycardia with nitrates",
               "correct": false,
-              "rationale": "Near miss concept The danger is low pressure, not a slow rate."
+              "rationale": "The danger is low pressure, not a slow rate."
             },
             {
               "id": "C",
               "text": "It does not matter if more than 6 hours have passed",
               "correct": false,
-              "rationale": "Near miss concept The interaction lasts at least 24 hours, longer with tadalafil."
+              "rationale": "The interaction lasts at least 24 hours, longer with tadalafil."
             },
             {
               "id": "D",
               "text": "Sildenafil blocks the effect of nitroglycerin",
               "correct": false,
-              "rationale": "Near miss concept The problem is too much effect, not too little."
+              "rationale": "The problem is too much effect, not too little."
             }
           ],
           "answer": "A",
@@ -6161,7 +6161,7 @@
               "id": "C",
               "text": "Apply the new patch to the same spot each time",
               "correct": false,
-              "rationale": "Near miss concept Rotate sites to prevent skin irritation."
+              "rationale": "Rotate sites to prevent skin irritation."
             },
             {
               "id": "D",
@@ -6173,7 +6173,7 @@
               "id": "E",
               "text": "Swallow the sublingual tablet with water",
               "correct": false,
-              "rationale": "Near miss concept Sublingual tablets dissolve under the tongue and are not swallowed."
+              "rationale": "Sublingual tablets dissolve under the tongue and are not swallowed."
             },
             {
               "id": "F",
@@ -6211,19 +6211,19 @@
               "id": "B",
               "text": "It blocks clotting factors made by the liver",
               "correct": false,
-              "rationale": "Near miss concept That describes warfarin and similar anticoagulants."
+              "rationale": "That describes warfarin and similar anticoagulants."
             },
             {
               "id": "C",
               "text": "It lowers LDL cholesterol",
               "correct": false,
-              "rationale": "Near miss concept Statins lower LDL."
+              "rationale": "Statins lower LDL."
             },
             {
               "id": "D",
               "text": "It dissolves existing clots in the coronary arteries",
               "correct": false,
-              "rationale": "Near miss concept Thrombolytics dissolve clots."
+              "rationale": "Thrombolytics dissolve clots."
             }
           ],
           "answer": "A",
@@ -6333,7 +6333,7 @@
               "id": "A",
               "text": "It raises the blood pressure when stopped",
               "correct": false,
-              "rationale": "Near miss concept Rebound pressure is a beta blocker problem."
+              "rationale": "Rebound pressure is a beta blocker problem."
             },
             {
               "id": "B",
@@ -6345,13 +6345,13 @@
               "id": "C",
               "text": "It causes withdrawal seizures",
               "correct": false,
-              "rationale": "Near miss concept Clopidogrel does not cause seizures."
+              "rationale": "Clopidogrel does not cause seizures."
             },
             {
               "id": "D",
               "text": "It is the only drug that lowers cholesterol",
               "correct": false,
-              "rationale": "Near miss concept Statins lower cholesterol."
+              "rationale": "Statins lower cholesterol."
             }
           ],
           "answer": "B",
@@ -6372,13 +6372,13 @@
               "id": "A",
               "text": "It slows the heart rate",
               "correct": false,
-              "rationale": "Near miss concept That is a beta blocker."
+              "rationale": "That is a beta blocker."
             },
             {
               "id": "B",
               "text": "It dilates the coronary arteries during an episode of angina",
               "correct": false,
-              "rationale": "Near miss concept That is a nitrate."
+              "rationale": "That is a nitrate."
             },
             {
               "id": "C",
@@ -6390,7 +6390,7 @@
               "id": "D",
               "text": "It keeps platelets from clumping",
               "correct": false,
-              "rationale": "Near miss concept That is aspirin or clopidogrel."
+              "rationale": "That is aspirin or clopidogrel."
             }
           ],
           "answer": "C",
@@ -6429,7 +6429,7 @@
               "id": "D",
               "text": "Mild headache on the first day",
               "correct": false,
-              "rationale": "Expected finding offered as a problem A mild headache early on is not a statin warning sign."
+              "rationale": "A mild headache early on is not a statin warning sign."
             },
             {
               "id": "E",
@@ -6441,7 +6441,7 @@
               "id": "F",
               "text": "Dry cough",
               "correct": false,
-              "rationale": "Near miss concept Dry cough is an ACE inhibitor effect."
+              "rationale": "Dry cough is an ACE inhibitor effect."
             }
           ],
           "answer": [
@@ -6517,19 +6517,19 @@
               "id": "B",
               "text": "Only after nitroglycerin has failed to relieve the pain",
               "correct": false,
-              "rationale": "Near miss concept Oxygen depends on saturation, not on the nitrate response."
+              "rationale": "Oxygen depends on saturation, not on the nitrate response."
             },
             {
               "id": "C",
               "text": "Only when the patient asks for it",
               "correct": false,
-              "rationale": "Near miss concept The decision is based on saturation, not request."
+              "rationale": "The decision is based on saturation, not request."
             },
             {
               "id": "D",
               "text": "To every patient with chest pain",
               "correct": false,
-              "rationale": "Absolute language Routine oxygen in a patient with a normal saturation does not help and may harm."
+              "rationale": "Routine oxygen in a patient with a normal saturation does not help and may harm."
             }
           ],
           "answer": "A",
@@ -6551,13 +6551,13 @@
               "id": "A",
               "text": "Give it with the patient standing",
               "correct": false,
-              "rationale": "Near miss concept Standing makes hypotension worse."
+              "rationale": "Standing makes hypotension worse."
             },
             {
               "id": "B",
               "text": "Give it, since the pain is severe",
               "correct": false,
-              "rationale": "Institution as rationale Severe pain does not make the drug safe at this pressure."
+              "rationale": "Severe pain does not make the drug safe at this pressure."
             },
             {
               "id": "C",
@@ -6569,7 +6569,7 @@
               "id": "D",
               "text": "Give half a tablet",
               "correct": false,
-              "rationale": "Outside the nurse's scope Splitting the dose is not a nursing decision."
+              "rationale": "Splitting the dose is not a nursing decision."
             }
           ],
           "answer": "C",
@@ -6591,13 +6591,13 @@
               "id": "A",
               "text": "Give half the usual dose",
               "correct": false,
-              "rationale": "Outside the nurse's scope Dose changes are not the nurse's decision."
+              "rationale": "Dose changes are not the nurse's decision."
             },
             {
               "id": "B",
               "text": "Give the nitroglycerin, since the pressure is normal",
               "correct": false,
-              "rationale": "Accurate but inert data A normal pressure now does not prevent the severe drop the combination causes."
+              "rationale": "A normal pressure now does not prevent the severe drop the combination causes."
             },
             {
               "id": "C",
@@ -6609,7 +6609,7 @@
               "id": "D",
               "text": "Give it and recheck the pressure in 15 minutes",
               "correct": false,
-              "rationale": "Correct but premature Checking after the drop is too late."
+              "rationale": "Checking after the drop is too late."
             }
           ],
           "answer": "C",
@@ -6631,7 +6631,7 @@
               "id": "A",
               "text": "Tell the patient this is expected and to take the dose at night",
               "correct": false,
-              "rationale": "Expected finding offered as a problem This is not expected; it may be muscle breakdown."
+              "rationale": "This is not expected; it may be muscle breakdown."
             },
             {
               "id": "B",
@@ -6643,13 +6643,13 @@
               "id": "C",
               "text": "Suggest more exercise to stretch the muscles",
               "correct": false,
-              "rationale": "Near miss concept Exercise adds muscle injury."
+              "rationale": "Exercise adds muscle injury."
             },
             {
               "id": "D",
               "text": "Advise ibuprofen for the aches",
               "correct": false,
-              "rationale": "Correct action, wrong question Pain relief hides the problem and NSAIDs can stress the kidneys."
+              "rationale": "Pain relief hides the problem and NSAIDs can stress the kidneys."
             }
           ],
           "answer": "B",
@@ -6671,7 +6671,7 @@
               "id": "A",
               "text": "\"Stop it 5 days before the extraction as the dentist says.\"",
               "correct": false,
-              "rationale": "Institution as rationale The dentist's request does not account for the stent risk."
+              "rationale": "The dentist's request does not account for the stent risk."
             },
             {
               "id": "B",
@@ -6683,13 +6683,13 @@
               "id": "C",
               "text": "\"Keep taking it and do not mention it to the dentist.\"",
               "correct": false,
-              "rationale": "Near miss concept Hiding it from the dentist is unsafe; they need to plan for bleeding."
+              "rationale": "Hiding it from the dentist is unsafe; they need to plan for bleeding."
             },
             {
               "id": "D",
               "text": "\"Switch to aspirin alone the week of the procedure.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the regimen is not a nursing decision."
+              "rationale": "Changing the regimen is not a nursing decision."
             }
           ],
           "answer": "B",
@@ -6711,19 +6711,19 @@
               "id": "A",
               "text": "\"I will keep the tablets in my weekly pill organizer so I always have them handy.\"",
               "correct": false,
-              "rationale": "Near miss concept Light and air weaken the tablets; they belong in the dark glass bottle."
+              "rationale": "Light and air weaken the tablets; they belong in the dark glass bottle."
             },
             {
               "id": "B",
               "text": "\"I will stand up and walk it off after the tablet.\"",
               "correct": false,
-              "rationale": "Near miss concept Sitting prevents a fall; activity raises demand."
+              "rationale": "Sitting prevents a fall; activity raises demand."
             },
             {
               "id": "C",
               "text": "\"I will take all 3 tablets before calling 911.\"",
               "correct": false,
-              "rationale": "Near miss concept Waiting for 3 tablets delays care for a possible MI by 15 minutes."
+              "rationale": "Waiting for 3 tablets delays care for a possible MI by 15 minutes."
             },
             {
               "id": "D",
@@ -6757,19 +6757,19 @@
               "id": "B",
               "text": "Two chewable 81 mg tablets, since less is safer",
               "correct": false,
-              "rationale": "Near miss concept 162 mg is less than the 324 mg ordered."
+              "rationale": "162 mg is less than the 324 mg ordered."
             },
             {
               "id": "C",
               "text": "One enteric coated tablet, crushed in water",
               "correct": false,
-              "rationale": "Near miss concept Enteric coated tablets are not crushed."
+              "rationale": "Enteric coated tablets are not crushed."
             },
             {
               "id": "D",
               "text": "One enteric coated 325 mg tablet, swallowed",
               "correct": false,
-              "rationale": "Near miss concept Enteric coating delays absorption when speed matters."
+              "rationale": "Enteric coating delays absorption when speed matters."
             }
           ],
           "answer": "A",
@@ -6927,19 +6927,19 @@
               "id": "A",
               "text": "The coronary arteries close, so heart muscle dies",
               "correct": false,
-              "rationale": "Near miss concept That describes an MI, which can cause heart failure."
+              "rationale": "That describes an MI, which can cause heart failure."
             },
             {
               "id": "B",
               "text": "The kidneys stop making any urine at all, so fluid builds up throughout the body",
               "correct": false,
-              "rationale": "Near miss concept The kidneys hold fluid in heart failure because of low flow, but they have not stopped."
+              "rationale": "The kidneys hold fluid in heart failure because of low flow, but they have not stopped."
             },
             {
               "id": "C",
               "text": "The heart beats too fast to fill, so blood pools in the arms",
               "correct": false,
-              "rationale": "Near miss concept A fast rate can worsen failure, but pooling in the arms is not the mechanism."
+              "rationale": "Pooling in the arms is not the mechanism of heart failure."
             },
             {
               "id": "D",
@@ -7021,7 +7021,7 @@
               "id": "A",
               "text": "Loop diuretic",
               "correct": false,
-              "rationale": "Near miss concept Loops relieve symptoms but do not lengthen life."
+              "rationale": "Loops relieve symptoms but do not lengthen life."
             },
             {
               "id": "B",
@@ -7039,7 +7039,7 @@
               "id": "D",
               "text": "Diltiazem",
               "correct": false,
-              "rationale": "Near miss concept Diltiazem weakens contraction and is avoided in reduced ejection fraction."
+              "rationale": "Diltiazem weakens contraction and is avoided in reduced ejection fraction."
             },
             {
               "id": "E",
@@ -7077,7 +7077,7 @@
               "id": "A",
               "text": "An ACE inhibitor combined with a loop diuretic in a single tablet",
               "correct": false,
-              "rationale": "Near miss concept It contains no ACE inhibitor or diuretic."
+              "rationale": "It contains no ACE inhibitor or diuretic."
             },
             {
               "id": "B",
@@ -7089,13 +7089,13 @@
               "id": "C",
               "text": "A beta blocker that also relaxes vessels",
               "correct": false,
-              "rationale": "Near miss concept That describes carvedilol."
+              "rationale": "That describes carvedilol."
             },
             {
               "id": "D",
               "text": "A calcium channel blocker for the failing heart",
               "correct": false,
-              "rationale": "Near miss concept Calcium channel blockers are not part of this drug."
+              "rationale": "Calcium channel blockers are not part of this drug."
             }
           ],
           "answer": "B",
@@ -7122,19 +7122,19 @@
               "id": "B",
               "text": "Lisinopril blocks the absorption of sacubitril",
               "correct": false,
-              "rationale": "Near miss concept The problem is not absorption."
+              "rationale": "The problem is not absorption."
             },
             {
               "id": "C",
               "text": "The combination causes severe hypokalemia",
               "correct": false,
-              "rationale": "Near miss concept Both raise, not lower, potassium."
+              "rationale": "Both raise, not lower, potassium."
             },
             {
               "id": "D",
               "text": "It does not matter as long as doses are spaced",
               "correct": false,
-              "rationale": "Near miss concept Spacing does not make it safe; a 36 hour washout is needed."
+              "rationale": "Spacing does not make it safe; a 36 hour washout is needed."
             }
           ],
           "answer": "A",
@@ -7155,7 +7155,7 @@
               "id": "A",
               "text": "Hypoglycemia",
               "correct": false,
-              "rationale": "Near miss concept It does not affect glucose."
+              "rationale": "It does not affect glucose."
             },
             {
               "id": "B",
@@ -7173,7 +7173,7 @@
               "id": "D",
               "text": "Bradycardia",
               "correct": false,
-              "rationale": "Near miss concept It does not slow the heart."
+              "rationale": "It does not slow the heart."
             },
             {
               "id": "E",
@@ -7211,19 +7211,19 @@
               "id": "A",
               "text": "Metoprolol succinate 12.5 mg PO daily",
               "correct": false,
-              "rationale": "Near miss concept Metoprolol succinate is the proven form for heart failure."
+              "rationale": "Metoprolol succinate is the proven form for heart failure."
             },
             {
               "id": "B",
               "text": "Carvedilol 3.125 mg PO BID",
               "correct": false,
-              "rationale": "Near miss concept Carvedilol is a proven heart failure beta blocker."
+              "rationale": "Carvedilol is a proven heart failure beta blocker."
             },
             {
               "id": "C",
               "text": "Bisoprolol 1.25 mg PO daily",
               "correct": false,
-              "rationale": "Near miss concept Bisoprolol is a proven heart failure beta blocker."
+              "rationale": "Bisoprolol is a proven heart failure beta blocker."
             },
             {
               "id": "D",
@@ -7250,7 +7250,7 @@
               "id": "A",
               "text": "At a full dose from the first day to protect the heart quickly",
               "correct": false,
-              "rationale": "Near miss concept A full dose can worsen failure by reducing the force of the heart."
+              "rationale": "A full dose can worsen failure by reducing the force of the heart."
             },
             {
               "id": "B",
@@ -7262,13 +7262,13 @@
               "id": "C",
               "text": "Only during an acute episode of fluid overload",
               "correct": false,
-              "rationale": "Near miss concept They are not started during acute decompensation."
+              "rationale": "They are not started during acute decompensation."
             },
             {
               "id": "D",
               "text": "As needed when the heart rate is high",
               "correct": false,
-              "rationale": "Near miss concept They are scheduled daily drugs."
+              "rationale": "They are scheduled daily drugs."
             }
           ],
           "answer": "B",
@@ -7289,7 +7289,7 @@
               "id": "A",
               "text": "It raises insulin release from the pancreas",
               "correct": false,
-              "rationale": "Near miss concept SGLT2 inhibitors do not work through insulin."
+              "rationale": "SGLT2 inhibitors do not work through insulin."
             },
             {
               "id": "B",
@@ -7301,13 +7301,13 @@
               "id": "C",
               "text": "It blocks the angiotensin II receptor in the walls of the vessels",
               "correct": false,
-              "rationale": "Near miss concept That is an ARB."
+              "rationale": "That is an ARB."
             },
             {
               "id": "D",
               "text": "It slows the heart rate and lowers oxygen demand",
               "correct": false,
-              "rationale": "Near miss concept That is a beta blocker."
+              "rationale": "That is a beta blocker."
             }
           ],
           "answer": "B",
@@ -7346,7 +7346,7 @@
               "id": "D",
               "text": "Weight gain from fluid retention",
               "correct": false,
-              "rationale": "Near miss concept These drugs cause fluid loss, not retention."
+              "rationale": "These drugs cause fluid loss, not retention."
             },
             {
               "id": "E",
@@ -7358,7 +7358,7 @@
               "id": "F",
               "text": "Dry cough",
               "correct": false,
-              "rationale": "Near miss concept Cough is an ACE inhibitor effect."
+              "rationale": "Cough is an ACE inhibitor effect."
             }
           ],
           "answer": [
@@ -7474,13 +7474,13 @@
               "id": "A",
               "text": "Give half the dose tonight and the full dose tomorrow",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is not the nurse's decision."
+              "rationale": "Changing the dose is not the nurse's decision."
             },
             {
               "id": "B",
               "text": "Give the first dose at 2000 as ordered",
               "correct": false,
-              "rationale": "Institution as rationale Following the time on the order ignores a dangerous interaction."
+              "rationale": "Following the time on the order ignores a dangerous interaction."
             },
             {
               "id": "C",
@@ -7492,7 +7492,7 @@
               "id": "D",
               "text": "Give it, then watch the lips and tongue all night",
               "correct": false,
-              "rationale": "Correct action, wrong question Watching for angioedema does not prevent it."
+              "rationale": "Watching for angioedema does not prevent it."
             }
           ],
           "answer": "C",
@@ -7514,19 +7514,19 @@
               "id": "A",
               "text": "\"Take it every other day to cut the tiredness.\"",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the schedule is the provider's decision."
+              "rationale": "Changing the schedule is the provider's decision."
             },
             {
               "id": "B",
               "text": "\"Feeling this tired means your heart failure is getting worse again.\"",
               "correct": false,
-              "rationale": "Near miss concept Stable weight and lungs argue against worsening failure."
+              "rationale": "Stable weight and lungs argue against worsening failure."
             },
             {
               "id": "C",
               "text": "\"Yes, stop it until you feel better.\"",
               "correct": false,
-              "rationale": "Near miss concept Stopping a beta blocker suddenly can cause rebound."
+              "rationale": "Stopping a beta blocker suddenly can cause rebound."
             },
             {
               "id": "D",
@@ -7554,7 +7554,7 @@
               "id": "A",
               "text": "Tell the patient to stop the drug",
               "correct": false,
-              "rationale": "Outside the nurse's scope Stopping it is the provider's decision; the infection is usually treated and the drug continued."
+              "rationale": "Stopping it is the provider's decision; the infection is usually treated and the drug continued."
             },
             {
               "id": "B",
@@ -7566,13 +7566,13 @@
               "id": "C",
               "text": "Tell the patient it is unrelated to the medicine",
               "correct": false,
-              "rationale": "Near miss concept Glucose in the urine makes yeast infections common."
+              "rationale": "Glucose in the urine makes yeast infections common."
             },
             {
               "id": "D",
               "text": "Advise drinking less water so the patient urinates less often",
               "correct": false,
-              "rationale": "Near miss concept Less water worsens dehydration and infection risk."
+              "rationale": "Less water worsens dehydration and infection risk."
             }
           ],
           "answer": "B",
@@ -7594,13 +7594,13 @@
               "id": "A",
               "text": "Give it and recheck the pressure in 1 hour",
               "correct": false,
-              "rationale": "Correct but premature Checking after the dose is too late if the failure worsens."
+              "rationale": "Checking after the dose is too late if the failure worsens."
             },
             {
               "id": "B",
               "text": "Give it, since carvedilol protects the heart",
               "correct": false,
-              "rationale": "Accurate but inert data True long term, but not during acute decompensation."
+              "rationale": "Carvedilol is not given during acute decompensation, because it lowers the heart's pumping force."
             },
             {
               "id": "C",
@@ -7612,7 +7612,7 @@
               "id": "D",
               "text": "Give it with the IV furosemide",
               "correct": false,
-              "rationale": "Correct action, wrong question Treating congestion does not make starting a beta blocker now safe."
+              "rationale": "Treating congestion does not make starting a beta blocker now safe."
             }
           ],
           "answer": "C",
@@ -7923,7 +7923,7 @@
               "id": "A",
               "text": "Propranolol",
               "correct": false,
-              "rationale": "Near miss concept Propranolol is nonselective and can trigger bronchospasm in asthma."
+              "rationale": "Propranolol is nonselective and can trigger bronchospasm in asthma."
             },
             {
               "id": "B",
@@ -7935,13 +7935,13 @@
               "id": "C",
               "text": "Carvedilol",
               "correct": false,
-              "rationale": "Near miss concept Carvedilol is also nonselective."
+              "rationale": "Carvedilol is also nonselective."
             },
             {
               "id": "D",
               "text": "Nitroglycerin",
               "correct": false,
-              "rationale": "Near miss concept Nitroglycerin does not control the rate."
+              "rationale": "Nitroglycerin does not control the rate."
             }
           ],
           "answer": "B",
@@ -7969,19 +7969,19 @@
               "id": "B",
               "text": "None of them",
               "correct": false,
-              "rationale": "Accurate but inert data A normal pressure does not cancel a high potassium."
+              "rationale": "A normal pressure does not cancel a high potassium."
             },
             {
               "id": "C",
               "text": "Sacubitril/valsartan",
               "correct": false,
-              "rationale": "Near miss concept The pressure is fine; the potassium is the problem."
+              "rationale": "The pressure is fine; the potassium is the problem."
             },
             {
               "id": "D",
               "text": "Furosemide",
               "correct": false,
-              "rationale": "Near miss concept Furosemide lowers potassium, so it does not add to the problem."
+              "rationale": "Furosemide lowers potassium, so it does not add to the problem."
             }
           ],
           "answer": "A",
@@ -8105,13 +8105,13 @@
               "id": "C",
               "text": "\"I will report any new muscle pain or dark urine to my provider right away.\"",
               "correct": false,
-              "rationale": "Strength read as deficit This is correct statin teaching."
+              "rationale": "This is correct statin teaching."
             },
             {
               "id": "D",
               "text": "\"I will sit down before I take a nitroglycerin.\"",
               "correct": false,
-              "rationale": "Strength read as deficit This is correct nitroglycerin teaching."
+              "rationale": "This is correct nitroglycerin teaching."
             },
             {
               "id": "E",
@@ -8123,7 +8123,7 @@
               "id": "F",
               "text": "\"I will tell my dentist I take two blood thinners.\"",
               "correct": false,
-              "rationale": "Strength read as deficit This is correct antiplatelet teaching."
+              "rationale": "This is correct antiplatelet teaching."
             }
           ],
           "answer": [
@@ -8149,19 +8149,19 @@
               "id": "A",
               "text": "Call pharmacy to ask about the form",
               "correct": false,
-              "rationale": "Correct but premature Pharmacy input is useful later; the patient may already be bradycardic."
+              "rationale": "Pharmacy input is useful later; the patient may already be bradycardic."
             },
             {
               "id": "B",
               "text": "Document that the tablet was crushed",
               "correct": false,
-              "rationale": "Documenting instead of acting Documentation follows assessment."
+              "rationale": "Documentation follows assessment."
             },
             {
               "id": "C",
               "text": "File an incident report",
               "correct": false,
-              "rationale": "Documenting instead of acting The report comes after the patient is safe."
+              "rationale": "The report comes after the patient is safe."
             },
             {
               "id": "D",

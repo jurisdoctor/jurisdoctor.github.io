@@ -25,19 +25,19 @@
               "id": "B",
               "text": "How quickly the kidneys clear a drug from the bloodstream after a dose",
               "correct": false,
-              "rationale": "Near miss concept Excretion is one part of pharmacokinetics."
+              "rationale": "Excretion is one part of pharmacokinetics."
             },
             {
               "id": "C",
               "text": "How the liver changes a drug into an inactive form",
               "correct": false,
-              "rationale": "Near miss concept Metabolism is one part of pharmacokinetics."
+              "rationale": "Metabolism is one part of pharmacokinetics."
             },
             {
               "id": "D",
               "text": "How the body absorbs, distributes, metabolizes and excretes a drug over time after each dose",
               "correct": false,
-              "rationale": "Near miss concept That is pharmacokinetics (ADME), what the body does to the drug."
+              "rationale": "That is pharmacokinetics (ADME), what the body does to the drug."
             }
           ],
           "answer": "A",
@@ -218,7 +218,7 @@
               "id": "D",
               "text": "The patient's family agrees with the order",
               "correct": false,
-              "rationale": "Near miss concept The patient, not the family, consents to care unless the patient lacks capacity."
+              "rationale": "The patient, not the family, consents to care unless the patient lacks capacity."
             },
             {
               "id": "E",
@@ -230,7 +230,7 @@
               "id": "F",
               "text": "The pharmacy has already approved it, so no further check is needed",
               "correct": false,
-              "rationale": "Institution as rationale Pharmacy review does not replace the nurse's own check."
+              "rationale": "Pharmacy review does not replace the nurse's own check."
             }
           ],
           "answer": [
@@ -360,7 +360,7 @@
               "id": "B",
               "text": "Correct the count later if the shift is busy",
               "correct": false,
-              "rationale": "Correct but premature Discrepancies are reported and corrected immediately."
+              "rationale": "Discrepancies are reported and corrected immediately."
             },
             {
               "id": "C",
@@ -378,7 +378,7 @@
               "id": "E",
               "text": "Place wasted opioid in the sharps container",
               "correct": false,
-              "rationale": "Near miss concept Wasted drug is disposed of per policy, not in the sharps container."
+              "rationale": "Wasted drug is disposed of per policy, not in the sharps container."
             },
             {
               "id": "F",
@@ -410,7 +410,7 @@
               "id": "A",
               "text": "Faster gastric emptying",
               "correct": false,
-              "rationale": "Near miss concept Gastric emptying slows with age."
+              "rationale": "Gastric emptying slows with age."
             },
             {
               "id": "B",
@@ -434,7 +434,7 @@
               "id": "E",
               "text": "Immature organs",
               "correct": false,
-              "rationale": "Near miss concept Immature organs describe children."
+              "rationale": "Immature organs describe children."
             },
             {
               "id": "F",
@@ -478,13 +478,13 @@
               "id": "C",
               "text": "Mix it into applesauce without telling the patient",
               "correct": false,
-              "rationale": "Near miss concept Hiding a drug in food without consent violates the right to refuse."
+              "rationale": "Hiding a drug in food without consent violates the right to refuse."
             },
             {
               "id": "D",
               "text": "Chart the patient as noncompliant",
               "correct": false,
-              "rationale": "Kind but non therapeutic Labeling the patient replaces understanding the reason."
+              "rationale": "Labeling the patient replaces understanding the reason."
             },
             {
               "id": "E",
@@ -522,7 +522,7 @@
               "id": "A",
               "text": "\"Do you understand how to take this medicine?\"",
               "correct": false,
-              "rationale": "Near miss concept A yes or no question does not show understanding."
+              "rationale": "A yes or no question does not show understanding."
             },
             {
               "id": "B",
@@ -534,13 +534,13 @@
               "id": "C",
               "text": "\"Do you have any questions about this medicine for me before I go?\"",
               "correct": false,
-              "rationale": "Near miss concept Patients often say no even when they do not understand."
+              "rationale": "Patients often say no even when they do not understand."
             },
             {
               "id": "D",
               "text": "\"Did you read the medication handout I gave you this morning?\"",
               "correct": false,
-              "rationale": "Task completion as outcome Reading a handout is not evidence of understanding."
+              "rationale": "Reading a handout is not evidence of understanding."
             }
           ],
           "answer": "B",
@@ -613,7 +613,7 @@
               "id": "A",
               "text": "Only the medications listed in the electronic record from the last admission",
               "correct": false,
-              "rationale": "Near miss concept A record is a starting point, not the reconciliation."
+              "rationale": "A record is a starting point, not the reconciliation."
             },
             {
               "id": "B",
@@ -625,7 +625,7 @@
               "id": "C",
               "text": "Only the medications prescribed by the primary provider",
               "correct": false,
-              "rationale": "Near miss concept Omits specialists, over the counter drugs and supplements, which is where the interactions live."
+              "rationale": "Omits specialists, over the counter drugs and supplements, which is where the interactions live."
             },
             {
               "id": "D",
@@ -675,7 +675,7 @@
               "id": "B",
               "text": "Whether the medication is on the facility formulary",
               "correct": false,
-              "rationale": "Institution as rationale A pharmacy and procurement question, not a patient safety right."
+              "rationale": "A pharmacy and procurement question, not a patient safety right."
             },
             {
               "id": "C",
@@ -687,7 +687,7 @@
               "id": "D",
               "text": "Whether the patient has taken this drug before at another facility",
               "correct": false,
-              "rationale": "Accurate but inert data Useful history, collected at reconciliation rather than at each dose."
+              "rationale": "Useful history, collected at reconciliation rather than at each dose."
             },
             {
               "id": "E",
@@ -726,19 +726,19 @@
               "id": "A",
               "text": "The second nurse confirms the first nurse's calculation after seeing it",
               "correct": false,
-              "rationale": "Near miss concept Being shown the answer defeats independence."
+              "rationale": "Being shown the answer defeats independence."
             },
             {
               "id": "B",
               "text": "The second nurse watches the first nurse program the pump and agrees",
               "correct": false,
-              "rationale": "Near miss concept Observation, not independent verification."
+              "rationale": "Watching the first nurse is not an independent check."
             },
             {
               "id": "C",
               "text": "The second nurse signs the record once the infusion has been started",
               "correct": false,
-              "rationale": "Documenting instead of acting A signature after the fact checks nothing."
+              "rationale": "A signature after the fact checks nothing."
             },
             {
               "id": "D",
@@ -765,7 +765,7 @@
               "id": "A",
               "text": "Oral acetaminophen",
               "correct": false,
-              "rationale": "Accurate but inert data Common, and not high alert at ordinary doses."
+              "rationale": "Common, and not high alert at ordinary doses."
             },
             {
               "id": "B",
@@ -789,7 +789,7 @@
               "id": "E",
               "text": "Oral docusate",
               "correct": false,
-              "rationale": "Accurate but inert data A stool softener. Wrong dose, soft stool."
+              "rationale": "A stool softener. Wrong dose, soft stool."
             },
             {
               "id": "F",
@@ -828,19 +828,19 @@
               "id": "B",
               "text": "Give half the dose and recheck in an hour",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is not a nursing decision."
+              "rationale": "Changing the dose is not a nursing decision."
             },
             {
               "id": "C",
               "text": "Give it with food to slow the absorption",
               "correct": false,
-              "rationale": "Near miss concept Food does not fix bradycardia or hypotension."
+              "rationale": "Food does not fix bradycardia or hypotension."
             },
             {
               "id": "D",
               "text": "Give the dose, since it is ordered once daily",
               "correct": false,
-              "rationale": "Institution as rationale A scheduled order does not override unsafe vital signs."
+              "rationale": "A scheduled order does not override unsafe vital signs."
             }
           ],
           "answer": "A",
@@ -862,7 +862,7 @@
               "id": "A",
               "text": "Give it, since all 10 rights have been verified",
               "correct": false,
-              "rationale": "Institution as rationale The rights confirm the order matches; they do not show the patient is safe."
+              "rationale": "The rights confirm the order matches; they do not show the patient is safe."
             },
             {
               "id": "B",
@@ -874,13 +874,13 @@
               "id": "C",
               "text": "Give it and recheck the vital signs in 30 minutes",
               "correct": false,
-              "rationale": "Correct but premature Rechecking after the dose is too late."
+              "rationale": "Rechecking after the dose is too late."
             },
             {
               "id": "D",
               "text": "Ask the patient whether to give it today",
               "correct": false,
-              "rationale": "Near miss concept A newly confused patient cannot make this decision safely."
+              "rationale": "A newly confused patient cannot make this decision safely."
             }
           ],
           "answer": "B",
@@ -908,19 +908,19 @@
               "id": "B",
               "text": "Discard it in the sharps container right away",
               "correct": false,
-              "rationale": "Near miss concept Wasted drug does not go in the sharps container."
+              "rationale": "Wasted drug does not go in the sharps container."
             },
             {
               "id": "C",
               "text": "Give the full 1 mg, since the patient is in pain",
               "correct": false,
-              "rationale": "Outside the nurse's scope Giving more than ordered is a medication error."
+              "rationale": "Giving more than ordered is a medication error."
             },
             {
               "id": "D",
               "text": "Save it in the labeled syringe for the next dose",
               "correct": false,
-              "rationale": "Near miss concept Unused opioid is never saved for later."
+              "rationale": "Unused opioid is never saved for later."
             }
           ],
           "answer": "A",
@@ -948,19 +948,19 @@
               "id": "B",
               "text": "Label it now and then give it",
               "correct": false,
-              "rationale": "Near miss concept Labeling afterward cannot confirm what is inside."
+              "rationale": "Labeling afterward cannot confirm what is inside."
             },
             {
               "id": "C",
               "text": "Ask a coworker to confirm what it is",
               "correct": false,
-              "rationale": "Near miss concept A coworker cannot identify an unlabeled drug."
+              "rationale": "A coworker cannot identify an unlabeled drug."
             },
             {
               "id": "D",
               "text": "Give it, since the nurse remembers preparing it",
               "correct": false,
-              "rationale": "Near miss concept Memory is not verification; an unattended, unlabeled syringe is unsafe."
+              "rationale": "Memory is not verification; an unattended, unlabeled syringe is unsafe."
             }
           ],
           "answer": "A",
@@ -981,13 +981,13 @@
               "id": "A",
               "text": "Explain that the pharmacy may have changed the manufacturer and administer the dose",
               "correct": false,
-              "rationale": "Near miss concept Usually true, and it is an assumption rather than a verification."
+              "rationale": "Usually true, and it is an assumption rather than a verification."
             },
             {
               "id": "B",
               "text": "Document that the patient refused the medication",
               "correct": false,
-              "rationale": "Documenting instead of acting Mischaracterizes a question as a refusal."
+              "rationale": "Mischaracterizes a question as a refusal."
             },
             {
               "id": "C",
@@ -999,7 +999,7 @@
               "id": "D",
               "text": "Administer the dose and ask the pharmacist about it afterward",
               "correct": false,
-              "rationale": "Near miss concept Reverses the order of verification and administration."
+              "rationale": "Reverses the order of verification and administration."
             }
           ],
           "answer": "C",
@@ -1033,19 +1033,19 @@
               "id": "B",
               "text": "1.9",
               "correct": false,
-              "rationale": "Near miss concept That is the nearest tenth, and it rounds the wrong digit."
+              "rationale": "That is the nearest tenth, and it rounds the wrong digit."
             },
             {
               "id": "C",
               "text": "1.8",
               "correct": false,
-              "rationale": "Near miss concept That is the nearest tenth."
+              "rationale": "That is the nearest tenth."
             },
             {
               "id": "D",
               "text": "1.84",
               "correct": false,
-              "rationale": "Near miss concept The digit after the hundredths place is 7, so round up."
+              "rationale": "The digit after the hundredths place is 7, so round up."
             }
           ],
           "answer": "A",
@@ -1253,13 +1253,13 @@
               "id": "A",
               "text": "Metric devices make the liquid taste better",
               "correct": false,
-              "rationale": "Near miss concept The device does not change the taste."
+              "rationale": "The device does not change the taste."
             },
             {
               "id": "B",
               "text": "Kitchen spoons cannot hold more than 5 mL of liquid",
               "correct": false,
-              "rationale": "Near miss concept Spoon capacity is not the issue; inconsistency is."
+              "rationale": "Spoon capacity is not the issue; inconsistency is."
             },
             {
               "id": "C",
@@ -1271,7 +1271,7 @@
               "id": "D",
               "text": "Kitchen spoons react with most liquid medications",
               "correct": false,
-              "rationale": "Near miss concept Spoons do not react with medications."
+              "rationale": "Spoons do not react with medications."
             }
           ],
           "answer": "C",
@@ -1334,19 +1334,19 @@
               "id": "A",
               "text": "Rounding increases the infusion accuracy",
               "correct": false,
-              "rationale": "Near miss concept Rounding does not increase accuracy; it makes the rate countable."
+              "rationale": "Rounding does not increase accuracy; it makes the rate countable."
             },
             {
               "id": "B",
               "text": "Policy requires whole numbers for all doses",
               "correct": false,
-              "rationale": "Institution as rationale Many doses are given in decimals; the drop is what cannot be split."
+              "rationale": "Many doses are given in decimals; the drop is what cannot be split."
             },
             {
               "id": "C",
               "text": "IV pumps cannot accept decimals in the rate",
               "correct": false,
-              "rationale": "Near miss concept Gravity drips do not use a pump."
+              "rationale": "Gravity drips do not use a pump."
             },
             {
               "id": "D",
@@ -1420,19 +1420,19 @@
               "id": "B",
               "text": "A quarter of a tablet",
               "correct": false,
-              "rationale": "Near miss concept 0.0625 mg, half the order, and most tablets cannot be quartered accurately."
+              "rationale": "0.0625 mg, half the order, and most tablets cannot be quartered accurately."
             },
             {
               "id": "C",
               "text": "One tablet",
               "correct": false,
-              "rationale": "Near miss concept That would be 0.25 mg, twice the ordered dose."
+              "rationale": "That would be 0.25 mg, twice the ordered dose."
             },
             {
               "id": "D",
               "text": "Two tablets",
               "correct": false,
-              "rationale": "Near miss concept 0.5 mg, four times the order."
+              "rationale": "0.5 mg, four times the order."
             }
           ],
           "answer": "A",
@@ -1459,19 +1459,19 @@
               "id": "B",
               "text": "4 tablets",
               "correct": false,
-              "rationale": "Near miss concept Four tablets give 100 mg."
+              "rationale": "Four tablets give 100 mg."
             },
             {
               "id": "C",
               "text": "0.5 tablet",
               "correct": false,
-              "rationale": "Near miss concept That inverts the formula."
+              "rationale": "That inverts the formula."
             },
             {
               "id": "D",
               "text": "1 tablet",
               "correct": false,
-              "rationale": "Near miss concept One tablet gives only 25 mg."
+              "rationale": "One tablet gives only 25 mg."
             }
           ],
           "answer": "A",
@@ -1492,7 +1492,7 @@
               "id": "A",
               "text": "7.5 mL",
               "correct": false,
-              "rationale": "Near miss concept That would be 187.5 mg."
+              "rationale": "That would be 187.5 mg."
             },
             {
               "id": "B",
@@ -1504,13 +1504,13 @@
               "id": "C",
               "text": "25 mL",
               "correct": false,
-              "rationale": "Near miss concept That would be 625 mg."
+              "rationale": "That would be 625 mg."
             },
             {
               "id": "D",
               "text": "3 mL",
               "correct": false,
-              "rationale": "Near miss concept That is 375 / 125 without multiplying by 5 mL."
+              "rationale": "That is 375 / 125 without multiplying by 5 mL."
             }
           ],
           "answer": "B",
@@ -1532,13 +1532,13 @@
               "id": "A",
               "text": "8 mL",
               "correct": false,
-              "rationale": "Near miss concept That treats the kilogram weight as the mL volume."
+              "rationale": "That treats the kilogram weight as the mL volume."
             },
             {
               "id": "B",
               "text": "1.6 mL",
               "correct": false,
-              "rationale": "Near miss concept That gives 80 mg, using the weight in kg as the dose."
+              "rationale": "That gives 80 mg, using the weight in kg as the dose."
             },
             {
               "id": "C",
@@ -1550,7 +1550,7 @@
               "id": "D",
               "text": "7 mL",
               "correct": false,
-              "rationale": "Near miss concept That uses the weight in pounds instead of kilograms."
+              "rationale": "That uses the weight in pounds instead of kilograms."
             }
           ],
           "answer": "C",
@@ -1577,19 +1577,19 @@
               "id": "B",
               "text": "20 tablets",
               "correct": false,
-              "rationale": "Near miss concept That mixes milligrams and micrograms without converting."
+              "rationale": "That mixes milligrams and micrograms without converting."
             },
             {
               "id": "C",
               "text": "0.5 tablet",
               "correct": false,
-              "rationale": "Near miss concept That divides the wrong way after converting."
+              "rationale": "That divides the wrong way after converting."
             },
             {
               "id": "D",
               "text": "1 tablet",
               "correct": false,
-              "rationale": "Near miss concept One tablet gives only 50 mcg."
+              "rationale": "One tablet gives only 50 mcg."
             }
           ],
           "answer": "A",
@@ -1610,13 +1610,13 @@
               "id": "A",
               "text": "200 mL/hr",
               "correct": false,
-              "rationale": "Near miss concept That would finish in 5 hours."
+              "rationale": "That would finish in 5 hours."
             },
             {
               "id": "B",
               "text": "100 mL/hr",
               "correct": false,
-              "rationale": "Near miss concept That would run over 10 hours."
+              "rationale": "That would run over 10 hours."
             },
             {
               "id": "C",
@@ -1628,7 +1628,7 @@
               "id": "D",
               "text": "150 mL/hr",
               "correct": false,
-              "rationale": "Near miss concept That would finish in less than 7 hours."
+              "rationale": "That would finish in less than 7 hours."
             }
           ],
           "answer": "C",
@@ -1656,19 +1656,19 @@
               "id": "B",
               "text": "42 gtt/min",
               "correct": false,
-              "rationale": "Near miss concept That uses a drop factor of 20."
+              "rationale": "That uses a drop factor of 20."
             },
             {
               "id": "C",
               "text": "125 gtt/min",
               "correct": false,
-              "rationale": "Near miss concept That is the mL/hr rate, not drops per minute."
+              "rationale": "That is the mL/hr rate, not drops per minute."
             },
             {
               "id": "D",
               "text": "21 gtt/min",
               "correct": false,
-              "rationale": "Near miss concept That uses a drop factor of 10."
+              "rationale": "That uses a drop factor of 10."
             }
           ],
           "answer": "A",
@@ -1695,19 +1695,19 @@
               "id": "B",
               "text": "37.5 hours",
               "correct": false,
-              "rationale": "Near miss concept That multiplies instead of dividing."
+              "rationale": "That multiplies instead of dividing."
             },
             {
               "id": "C",
               "text": "7.5 hours",
               "correct": false,
-              "rationale": "Near miss concept That divides by 100."
+              "rationale": "That divides by 100."
             },
             {
               "id": "D",
               "text": "12 hours",
               "correct": false,
-              "rationale": "Near miss concept That would hold only 600 mL."
+              "rationale": "That would hold only 600 mL."
             }
           ],
           "answer": "A",
@@ -1728,7 +1728,7 @@
               "id": "A",
               "text": "625 mL",
               "correct": false,
-              "rationale": "Near miss concept That is 5 hours."
+              "rationale": "That is 5 hours."
             },
             {
               "id": "B",
@@ -1740,13 +1740,13 @@
               "id": "C",
               "text": "800 mL",
               "correct": false,
-              "rationale": "Near miss concept That does not match 125 x 6."
+              "rationale": "That does not match 125 x 6."
             },
             {
               "id": "D",
               "text": "1,000 mL",
               "correct": false,
-              "rationale": "Near miss concept That would take 8 hours."
+              "rationale": "That would take 8 hours."
             }
           ],
           "answer": "B",
@@ -1768,19 +1768,19 @@
               "id": "A",
               "text": "Give 6 tablets now and 6 tablets in an hour",
               "correct": false,
-              "rationale": "Outside the nurse's scope Splitting the dose changes the order."
+              "rationale": "Splitting the dose changes the order."
             },
             {
               "id": "B",
               "text": "Ask the patient how many tablets are usually taken",
               "correct": false,
-              "rationale": "Near miss concept The patient is not the source for verifying a calculation."
+              "rationale": "The patient is not the source for verifying a calculation."
             },
             {
               "id": "C",
               "text": "Give the 12 tablets, since the math was checked once",
               "correct": false,
-              "rationale": "Near miss concept An unreasonable answer needs a second check."
+              "rationale": "An unreasonable answer needs a second check."
             },
             {
               "id": "D",
@@ -1820,19 +1820,19 @@
               "id": "B",
               "text": "A film coated tablet",
               "correct": false,
-              "rationale": "Near miss concept A tablet must dissolve first, so it is slower than a liquid."
+              "rationale": "A tablet must dissolve first, so it is slower than a liquid."
             },
             {
               "id": "C",
               "text": "An enteric coated tablet",
               "correct": false,
-              "rationale": "Near miss concept Enteric coating delays absorption until the intestine."
+              "rationale": "Enteric coating delays absorption until the intestine."
             },
             {
               "id": "D",
               "text": "An extended release capsule",
               "correct": false,
-              "rationale": "Near miss concept Extended release forms absorb slowly by design."
+              "rationale": "Extended release forms absorb slowly by design."
             }
           ],
           "answer": "A",
@@ -1853,13 +1853,13 @@
               "id": "A",
               "text": "The coating makes the tablet easier to swallow",
               "correct": false,
-              "rationale": "Near miss concept Easier swallowing is not the coating's purpose."
+              "rationale": "Easier swallowing is not the coating's purpose."
             },
             {
               "id": "B",
               "text": "Splitting it changes the drug into a different form",
               "correct": false,
-              "rationale": "Near miss concept The drug stays the same; it is released in the wrong place."
+              "rationale": "The drug stays the same; it is released in the wrong place."
             },
             {
               "id": "C",
@@ -1871,7 +1871,7 @@
               "id": "D",
               "text": "Crushing it makes the drug taste bitter",
               "correct": false,
-              "rationale": "Near miss concept Taste is not the reason for the rule."
+              "rationale": "Taste is not the reason for the rule."
             }
           ],
           "answer": "C",
@@ -1892,7 +1892,7 @@
               "id": "A",
               "text": "Crush any tablet the patient cannot swallow",
               "correct": false,
-              "rationale": "Outside the nurse's scope Preparing medications is not delegated."
+              "rationale": "Preparing medications is not delegated."
             },
             {
               "id": "B",
@@ -1904,7 +1904,7 @@
               "id": "C",
               "text": "Hand the patient the pills left at the bedside",
               "correct": false,
-              "rationale": "Outside the nurse's scope Medications are never left at the bedside for AP to give."
+              "rationale": "Medications are never left at the bedside for AP to give."
             },
             {
               "id": "D",
@@ -1916,7 +1916,7 @@
               "id": "E",
               "text": "Give the next dose if the patient asks",
               "correct": false,
-              "rationale": "Outside the nurse's scope AP cannot administer medications."
+              "rationale": "AP cannot administer medications."
             },
             {
               "id": "F",
@@ -1984,7 +1984,7 @@
               "id": "A",
               "text": "Mix all medications together to save time",
               "correct": false,
-              "rationale": "Near miss concept Each medication is given separately with flushes between."
+              "rationale": "Each medication is given separately with flushes between."
             },
             {
               "id": "B",
@@ -2008,7 +2008,7 @@
               "id": "E",
               "text": "Give enteric coated tablets crushed in water",
               "correct": false,
-              "rationale": "Near miss concept Enteric coated tablets are not crushed."
+              "rationale": "Enteric coated tablets are not crushed."
             },
             {
               "id": "F",
@@ -2129,19 +2129,19 @@
               "id": "A",
               "text": "Cover the old dose with a dressing first",
               "correct": false,
-              "rationale": "Near miss concept AP and nurses do not cover topical drugs unless ordered."
+              "rationale": "AP and nurses do not cover topical drugs unless ordered."
             },
             {
               "id": "B",
               "text": "Warm the cream in the microwave",
               "correct": false,
-              "rationale": "Near miss concept Heating changes the drug and can burn the skin."
+              "rationale": "Heating changes the drug and can burn the skin."
             },
             {
               "id": "C",
               "text": "Apply it over the previous dose",
               "correct": false,
-              "rationale": "Near miss concept New medication is never layered over the old dose."
+              "rationale": "New medication is never layered over the old dose."
             },
             {
               "id": "D",
@@ -2168,7 +2168,7 @@
               "id": "A",
               "text": "Ringing in the ears",
               "correct": false,
-              "rationale": "Near miss concept Ringing in the ears is not an eye drop effect."
+              "rationale": "Ringing in the ears is not an eye drop effect."
             },
             {
               "id": "B",
@@ -2180,13 +2180,13 @@
               "id": "C",
               "text": "Permanent changes in vision",
               "correct": false,
-              "rationale": "Near miss concept Expected effects are temporary."
+              "rationale": "Expected effects are temporary."
             },
             {
               "id": "D",
               "text": "A drop in blood glucose",
               "correct": false,
-              "rationale": "Near miss concept Eye drops do not affect glucose."
+              "rationale": "Eye drops do not affect glucose."
             }
           ],
           "answer": "B",
@@ -2207,13 +2207,13 @@
               "id": "A",
               "text": "Insert the dropper tip into the ear canal to seal it",
               "correct": false,
-              "rationale": "Near miss concept The dropper should not occlude the ear canal."
+              "rationale": "The dropper should not occlude the ear canal."
             },
             {
               "id": "B",
               "text": "Use any drops left over from another patient",
               "correct": false,
-              "rationale": "Near miss concept Medications are never shared between patients."
+              "rationale": "Medications are never shared between patients."
             },
             {
               "id": "C",
@@ -2225,7 +2225,7 @@
               "id": "D",
               "text": "Give cold drops to reduce swelling",
               "correct": false,
-              "rationale": "Near miss concept Cold drops can cause dizziness and discomfort."
+              "rationale": "Cold drops can cause dizziness and discomfort."
             },
             {
               "id": "E",
@@ -2262,7 +2262,7 @@
               "id": "A",
               "text": "Holding the inhaler upside down",
               "correct": false,
-              "rationale": "Near miss concept Turning the inhaler upside down does not improve delivery."
+              "rationale": "Turning the inhaler upside down does not improve delivery."
             },
             {
               "id": "B",
@@ -2274,13 +2274,13 @@
               "id": "C",
               "text": "A larger number of puffs per dose",
               "correct": false,
-              "rationale": "Near miss concept More puffs do not fix poor technique."
+              "rationale": "More puffs do not fix poor technique."
             },
             {
               "id": "D",
               "text": "Switching to oral tablets only",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the route is the provider's decision and not needed."
+              "rationale": "Changing the route is the provider's decision and not needed."
             }
           ],
           "answer": "B",
@@ -2349,13 +2349,13 @@
               "id": "A",
               "text": "Give all teaching only in writing",
               "correct": false,
-              "rationale": "Near miss concept Teaching is adapted to the patient's needs, including vision, hearing or cognition."
+              "rationale": "Teaching is adapted to the patient's needs, including vision, hearing or cognition."
             },
             {
               "id": "B",
               "text": "Avoid discussing cultural health beliefs",
               "correct": false,
-              "rationale": "Near miss concept Health beliefs influence how patients use medications and must be explored."
+              "rationale": "Health beliefs influence how patients use medications and must be explored."
             },
             {
               "id": "C",
@@ -2411,19 +2411,19 @@
               "id": "B",
               "text": "The drugs are always given in large volumes",
               "correct": false,
-              "rationale": "Near miss concept The volumes are small."
+              "rationale": "The volumes are small."
             },
             {
               "id": "C",
               "text": "These routes bypass all of the blood vessels",
               "correct": false,
-              "rationale": "Near miss concept The opposite is true; blood flow is what absorbs them."
+              "rationale": "The opposite is true; blood flow is what absorbs them."
             },
             {
               "id": "D",
               "text": "The drugs are designed to be toxic in small amounts",
               "correct": false,
-              "rationale": "Near miss concept They are not designed to be toxic."
+              "rationale": "They are not designed to be toxic."
             }
           ],
           "answer": "A",
@@ -2444,7 +2444,7 @@
               "id": "A",
               "text": "Withhold the feeding permanently once medications are started",
               "correct": false,
-              "rationale": "Near miss concept Some drugs require holding the feed briefly; permanent is wrong."
+              "rationale": "Some drugs require holding the feed briefly; permanent is wrong."
             },
             {
               "id": "B",
@@ -2456,13 +2456,13 @@
               "id": "C",
               "text": "Crush the enteric coated tablet to fit through the tube",
               "correct": false,
-              "rationale": "Near miss concept Destroys the coating and delivers the full dose at once."
+              "rationale": "Destroys the coating and delivers the full dose at once."
             },
             {
               "id": "D",
               "text": "Mix all the medications together and give them in one syringe",
               "correct": false,
-              "rationale": "Near miss concept Interactions and clogging; the time saved costs a tube."
+              "rationale": "Interactions and clogging; the time saved costs a tube."
             }
           ],
           "answer": "B",
@@ -2483,7 +2483,7 @@
               "id": "A",
               "text": "Apply the new patch over the old one to keep drug levels steady",
               "correct": false,
-              "rationale": "Near miss concept Doubles the dose, and this is a documented cause of death."
+              "rationale": "Doubles the dose, and this is a documented cause of death."
             },
             {
               "id": "B",
@@ -2495,13 +2495,13 @@
               "id": "C",
               "text": "Cut the patch in half when a lower dose has been prescribed",
               "correct": false,
-              "rationale": "Near miss concept Destroys the delivery system in most formulations."
+              "rationale": "Destroys the delivery system in most formulations."
             },
             {
               "id": "D",
               "text": "Apply the patch to the same site each time for even absorption",
               "correct": false,
-              "rationale": "Near miss concept Irritates the skin and changes absorption unpredictably."
+              "rationale": "Irritates the skin and changes absorption unpredictably."
             }
           ],
           "answer": "B",
@@ -2529,19 +2529,19 @@
               "id": "B",
               "text": "Flush the tube with 30 mL of water",
               "correct": false,
-              "rationale": "Near miss concept More water worsens aspiration."
+              "rationale": "More water worsens aspiration."
             },
             {
               "id": "C",
               "text": "Lower the head of the bed to ease breathing",
               "correct": false,
-              "rationale": "Near miss concept Lowering the head increases aspiration."
+              "rationale": "Lowering the head increases aspiration."
             },
             {
               "id": "D",
               "text": "Finish the remaining medications quickly",
               "correct": false,
-              "rationale": "Near miss concept Continuing adds more fluid to the airway."
+              "rationale": "Continuing adds more fluid to the airway."
             }
           ],
           "answer": "A",
@@ -2563,19 +2563,19 @@
               "id": "A",
               "text": "Give the next dose with food",
               "correct": false,
-              "rationale": "Near miss concept Food does not prevent an allergic reaction."
+              "rationale": "Food does not prevent an allergic reaction."
             },
             {
               "id": "B",
               "text": "Reassure the patient that hives are expected",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Hives and wheezing are not expected."
+              "rationale": "Hives and wheezing are not expected."
             },
             {
               "id": "C",
               "text": "Document the allergy in the record",
               "correct": false,
-              "rationale": "Documenting instead of acting The allergy is documented after the patient is assessed and safe."
+              "rationale": "The allergy is documented after the patient is assessed and safe."
             },
             {
               "id": "D",
@@ -2603,13 +2603,13 @@
               "id": "A",
               "text": "Rinse the eye with water and continue the schedule",
               "correct": false,
-              "rationale": "Correct action, wrong question Rinsing does not address a systemic effect."
+              "rationale": "Rinsing does not address a systemic effect."
             },
             {
               "id": "B",
               "text": "Dim the lights and recheck the heart rate again in an hour",
               "correct": false,
-              "rationale": "Near miss concept Dimming lights helps local burning, not systemic effects."
+              "rationale": "Dimming lights helps local burning, not systemic effects."
             },
             {
               "id": "C",
@@ -2621,7 +2621,7 @@
               "id": "D",
               "text": "Give the next dose early to stabilize the effect",
               "correct": false,
-              "rationale": "Near miss concept More drug worsens the effect."
+              "rationale": "More drug worsens the effect."
             }
           ],
           "answer": "C",
@@ -2643,7 +2643,7 @@
               "id": "A",
               "text": "Give another puff to open the airway further",
               "correct": false,
-              "rationale": "Near miss concept More drug worsens the dysrhythmia."
+              "rationale": "More drug worsens the dysrhythmia."
             },
             {
               "id": "B",
@@ -2655,13 +2655,13 @@
               "id": "C",
               "text": "Encourage the patient to walk to improve circulation",
               "correct": false,
-              "rationale": "Near miss concept Activity increases cardiac demand."
+              "rationale": "Activity increases cardiac demand."
             },
             {
               "id": "D",
               "text": "Switch to the spacer and give the next dose",
               "correct": false,
-              "rationale": "Correct action, wrong question A spacer does not prevent cardiac effects."
+              "rationale": "A spacer does not prevent cardiac effects."
             }
           ],
           "answer": "B",
@@ -2689,19 +2689,19 @@
               "id": "B",
               "text": "An expected need on the first day of use",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Needing a rescue inhaler more than every 4 hours is not expected."
+              "rationale": "Needing a rescue inhaler more than every 4 hours is not expected."
             },
             {
               "id": "C",
               "text": "The patient prefers the inhaler to oral drugs",
               "correct": false,
-              "rationale": "Kind but non therapeutic Preference does not explain frequent use."
+              "rationale": "Preference does not explain frequent use."
             },
             {
               "id": "D",
               "text": "The inhaler technique is perfect",
               "correct": false,
-              "rationale": "Near miss concept Good technique would reduce the need, not increase it."
+              "rationale": "Good technique would reduce the need, not increase it."
             }
           ],
           "answer": "A",
@@ -2729,19 +2729,19 @@
               "id": "B",
               "text": "Tell the patient hearing loss is permanent",
               "correct": false,
-              "rationale": "Near miss concept No evidence supports permanence."
+              "rationale": "No evidence supports permanence."
             },
             {
               "id": "C",
               "text": "Insert a cotton swab to clear the canal",
               "correct": false,
-              "rationale": "Near miss concept Cotton swabs push cerumen deeper."
+              "rationale": "Cotton swabs push cerumen deeper."
             },
             {
               "id": "D",
               "text": "Increase the number of drops per dose",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is not a nursing decision."
+              "rationale": "Changing the dose is not a nursing decision."
             }
           ],
           "answer": "A",
@@ -2763,19 +2763,19 @@
               "id": "A",
               "text": "Tell the patient to skip doses that are difficult",
               "correct": false,
-              "rationale": "Near miss concept Skipping doses is unsafe."
+              "rationale": "Skipping doses is unsafe."
             },
             {
               "id": "B",
               "text": "Give a printed handout with pictures of each step and end the teaching session",
               "correct": false,
-              "rationale": "Task completion as outcome A handout does not show the patient can do the skill."
+              "rationale": "A handout does not show the patient can do the skill."
             },
             {
               "id": "C",
               "text": "Document that teaching was completed",
               "correct": false,
-              "rationale": "Task completion as outcome Teaching is not complete if the patient cannot do it."
+              "rationale": "Teaching is not complete if the patient cannot do it."
             },
             {
               "id": "D",
@@ -2907,13 +2907,13 @@
               "id": "A",
               "text": "20 gauge",
               "correct": false,
-              "rationale": "Near miss concept 20 gauge is larger than 25."
+              "rationale": "20 gauge is larger than 25."
             },
             {
               "id": "B",
               "text": "22 gauge",
               "correct": false,
-              "rationale": "Near miss concept 22 gauge is larger than 25."
+              "rationale": "22 gauge is larger than 25."
             },
             {
               "id": "C",
@@ -2925,7 +2925,7 @@
               "id": "D",
               "text": "18 gauge",
               "correct": false,
-              "rationale": "Near miss concept 18 gauge is the largest of these."
+              "rationale": "18 gauge is the largest of these."
             }
           ],
           "answer": "C",
@@ -3047,7 +3047,7 @@
               "id": "C",
               "text": "Over a bruised area",
               "correct": false,
-              "rationale": "Near miss concept Bruised, scarred or inflamed areas are avoided."
+              "rationale": "Bruised, scarred or inflamed areas are avoided."
             },
             {
               "id": "D",
@@ -3059,13 +3059,13 @@
               "id": "E",
               "text": "Deltoid center for a deep injection",
               "correct": false,
-              "rationale": "Near miss concept The deltoid muscle is an intramuscular site."
+              "rationale": "The deltoid muscle is an intramuscular site."
             },
             {
               "id": "F",
               "text": "Ventrogluteal site",
               "correct": false,
-              "rationale": "Near miss concept The ventrogluteal site is for intramuscular injections."
+              "rationale": "The ventrogluteal site is for intramuscular injections."
             }
           ],
           "answer": [
@@ -3090,7 +3090,7 @@
               "id": "A",
               "text": "When the patient is receiving insulin",
               "correct": false,
-              "rationale": "Near miss concept Insulin is commonly given subcutaneously."
+              "rationale": "Insulin is commonly given subcutaneously."
             },
             {
               "id": "B",
@@ -3102,13 +3102,13 @@
               "id": "C",
               "text": "When the medication volume is less than 1 mL",
               "correct": false,
-              "rationale": "Near miss concept Small volumes are ideal for this route."
+              "rationale": "Small volumes are ideal for this route."
             },
             {
               "id": "D",
               "text": "When the patient has adequate fatty tissue",
               "correct": false,
-              "rationale": "Near miss concept Adequate tissue supports the route."
+              "rationale": "Adequate tissue supports the route."
             }
           ],
           "answer": "B",
@@ -3129,7 +3129,7 @@
               "id": "A",
               "text": "Back of the upper arm fat",
               "correct": false,
-              "rationale": "Near miss concept The fatty back of the arm is a subcutaneous site."
+              "rationale": "The fatty back of the arm is a subcutaneous site."
             },
             {
               "id": "B",
@@ -3147,13 +3147,13 @@
               "id": "D",
               "text": "Abdomen around the umbilicus",
               "correct": false,
-              "rationale": "Near miss concept The abdomen is a subcutaneous site."
+              "rationale": "The abdomen is a subcutaneous site."
             },
             {
               "id": "E",
               "text": "Inner forearm",
               "correct": false,
-              "rationale": "Near miss concept The inner forearm is used for intradermal tests."
+              "rationale": "The inner forearm is used for intradermal tests."
             },
             {
               "id": "F",
@@ -3184,13 +3184,13 @@
               "id": "A",
               "text": "At the elbow crease on the inner arm",
               "correct": false,
-              "rationale": "Near miss concept The inner arm is not an IM site."
+              "rationale": "The inner arm is not an IM site."
             },
             {
               "id": "B",
               "text": "Over the greater trochanter of the hip",
               "correct": false,
-              "rationale": "Near miss concept The greater trochanter is a landmark for the ventrogluteal site."
+              "rationale": "The greater trochanter is a landmark for the ventrogluteal site."
             },
             {
               "id": "C",
@@ -3202,7 +3202,7 @@
               "id": "D",
               "text": "Halfway between the elbow and the shoulder on the back",
               "correct": false,
-              "rationale": "Near miss concept The back of the arm is a subcutaneous site."
+              "rationale": "The back of the arm is a subcutaneous site."
             }
           ],
           "answer": "C",
@@ -3223,7 +3223,7 @@
               "id": "A",
               "text": "To make the injection less painful by numbing the skin",
               "correct": false,
-              "rationale": "Near miss concept Z track does not numb the skin."
+              "rationale": "Z track does not numb the skin."
             },
             {
               "id": "B",
@@ -3235,13 +3235,13 @@
               "id": "C",
               "text": "To allow a larger volume to be given in the deltoid",
               "correct": false,
-              "rationale": "Near miss concept It does not increase the safe volume."
+              "rationale": "It does not increase the safe volume."
             },
             {
               "id": "D",
               "text": "To let the nurse avoid aspirating before injecting",
               "correct": false,
-              "rationale": "Near miss concept It is not a substitute for any other step."
+              "rationale": "It is not a substitute for any other step."
             }
           ],
           "answer": "B",
@@ -3274,13 +3274,13 @@
               "id": "C",
               "text": "Keep the same filter needle in place to inject the patient",
               "correct": false,
-              "rationale": "Near miss concept The filter needle is replaced with the injection needle."
+              "rationale": "The filter needle is replaced with the injection needle."
             },
             {
               "id": "D",
               "text": "Shake a two chamber vial hard to mix it",
               "correct": false,
-              "rationale": "Near miss concept Two chamber vials are rolled, not shaken."
+              "rationale": "Two chamber vials are rolled, not shaken."
             },
             {
               "id": "E",
@@ -3318,19 +3318,19 @@
               "id": "A",
               "text": "Use a different body area for every injection",
               "correct": false,
-              "rationale": "Near miss concept Changing areas each time changes absorption speed."
+              "rationale": "Changing areas each time changes absorption speed."
             },
             {
               "id": "B",
               "text": "Use the same exact spot each time",
               "correct": false,
-              "rationale": "Near miss concept Using one spot causes tissue hypertrophy."
+              "rationale": "Using one spot causes tissue hypertrophy."
             },
             {
               "id": "C",
               "text": "Rotate only when bruising appears",
               "correct": false,
-              "rationale": "Correct but premature Rotation is routine, not a response to bruising."
+              "rationale": "Rotation is routine, not a response to bruising."
             },
             {
               "id": "D",
@@ -3357,7 +3357,7 @@
               "id": "A",
               "text": "Massage the site afterward for about one minute to spread the drug",
               "correct": false,
-              "rationale": "Near miss concept Massaging an anticoagulant site causes bruising."
+              "rationale": "Massaging an anticoagulant site causes bruising."
             },
             {
               "id": "B",
@@ -3369,7 +3369,7 @@
               "id": "C",
               "text": "Aspirate before injecting",
               "correct": false,
-              "rationale": "Near miss concept Aspiration is not done with anticoagulant injections."
+              "rationale": "Aspiration is not done with anticoagulant injections."
             },
             {
               "id": "D",
@@ -3413,13 +3413,13 @@
               "id": "A",
               "text": "Insert the needle slowly to warn the patient",
               "correct": false,
-              "rationale": "Near miss concept The needle is inserted smoothly and quickly."
+              "rationale": "The needle is inserted smoothly and quickly."
             },
             {
               "id": "B",
               "text": "Use the longest, largest needle available",
               "correct": false,
-              "rationale": "Near miss concept The shortest length and smallest gauge that work are used."
+              "rationale": "The shortest length and smallest gauge that work are used."
             },
             {
               "id": "C",
@@ -3431,7 +3431,7 @@
               "id": "D",
               "text": "Tense the limb before inserting the needle",
               "correct": false,
-              "rationale": "Near miss concept Relaxing and flexing the limb reduces muscle tension."
+              "rationale": "Relaxing and flexing the limb reduces muscle tension."
             }
           ],
           "answer": "C",
@@ -3452,19 +3452,19 @@
               "id": "A",
               "text": "Leave the needle on the tray to dispose of later",
               "correct": false,
-              "rationale": "Near miss concept Leaving needles out is a common cause of injury."
+              "rationale": "Leaving needles out is a common cause of injury."
             },
             {
               "id": "B",
               "text": "Recap the needle with two hands",
               "correct": false,
-              "rationale": "Near miss concept Recapping is a leading cause of needlesticks."
+              "rationale": "Recapping is a leading cause of needlesticks."
             },
             {
               "id": "C",
               "text": "Fill the sharps container to the top",
               "correct": false,
-              "rationale": "Near miss concept Sharps containers are never overfilled."
+              "rationale": "Sharps containers are never overfilled."
             },
             {
               "id": "D",
@@ -3507,7 +3507,7 @@
               "id": "A",
               "text": "Insert at 10 to 15 degrees with the bevel up",
               "correct": false,
-              "rationale": "Near miss concept Intradermal technique."
+              "rationale": "A 10 to 15 degree angle with the bevel up is intradermal technique."
             },
             {
               "id": "B",
@@ -3519,13 +3519,13 @@
               "id": "C",
               "text": "Insert at 45 degrees and massage the site after withdrawal",
               "correct": false,
-              "rationale": "Near miss concept Correct angle, and massage increases bruising with heparin."
+              "rationale": "Correct angle, and massage increases bruising with heparin."
             },
             {
               "id": "D",
               "text": "Insert at 90 degrees and aspirate before injecting",
               "correct": false,
-              "rationale": "Near miss concept A correct angle paired with an action that does not belong."
+              "rationale": "A correct angle paired with an action that does not belong."
             }
           ],
           "answer": "B",
@@ -3552,19 +3552,19 @@
               "id": "B",
               "text": "Inject at 90 degrees into the dorsogluteal site, then massage the site",
               "correct": false,
-              "rationale": "Near miss concept An abandoned site, plus massage, which defeats the seal."
+              "rationale": "An abandoned site, plus massage, which defeats the seal."
             },
             {
               "id": "C",
               "text": "Pinch the tissue, inject at 90 degrees, and withdraw right away",
               "correct": false,
-              "rationale": "Near miss concept Pinching is subcutaneous technique and the pause is missing."
+              "rationale": "Pinching is subcutaneous technique and the pause is missing."
             },
             {
               "id": "D",
               "text": "Inject at 45 degrees into the ventrogluteal site with firm pressure after",
               "correct": false,
-              "rationale": "Near miss concept Correct site, and 45 degrees is subcutaneous."
+              "rationale": "Correct site, and 45 degrees is subcutaneous."
             }
           ],
           "answer": "A",
@@ -3591,7 +3591,7 @@
               "id": "B",
               "text": "Recap the needle using two hands before disposal",
               "correct": false,
-              "rationale": "Near miss concept The classic needlestick mechanism; use the safety device instead."
+              "rationale": "The classic needlestick mechanism; use the safety device instead."
             },
             {
               "id": "C",
@@ -3609,7 +3609,7 @@
               "id": "E",
               "text": "Use one multi dose vial for several patients, changing the needle but reusing the syringe",
               "correct": false,
-              "rationale": "Near miss concept The reused syringe is the documented outbreak mechanism; every entry needs a new needle and a new syringe."
+              "rationale": "The reused syringe is the documented outbreak mechanism; every entry needs a new needle and a new syringe."
             },
             {
               "id": "F",
@@ -3692,13 +3692,13 @@
               "id": "A",
               "text": "Apply a warm compress and recheck tomorrow",
               "correct": false,
-              "rationale": "Correct but premature The result needs reporting now."
+              "rationale": "The result needs reporting now."
             },
             {
               "id": "B",
               "text": "Massage the area to reduce the swelling",
               "correct": false,
-              "rationale": "Near miss concept Massage does not change the result and irritates the site."
+              "rationale": "Massage does not change the result and irritates the site."
             },
             {
               "id": "C",
@@ -3710,7 +3710,7 @@
               "id": "D",
               "text": "Repeat the test on the other arm",
               "correct": false,
-              "rationale": "Outside the nurse's scope Repeating the test is not the nurse's decision."
+              "rationale": "Repeating the test is not the nurse's decision."
             }
           ],
           "answer": "C",
@@ -3732,7 +3732,7 @@
               "id": "A",
               "text": "Inject slowly, since a little blood is expected",
               "correct": false,
-              "rationale": "Near miss concept Blood means the needle may be in a vessel."
+              "rationale": "Blood means the needle may be in a vessel."
             },
             {
               "id": "B",
@@ -3744,13 +3744,13 @@
               "id": "C",
               "text": "Move the needle slightly deeper and then inject the dose",
               "correct": false,
-              "rationale": "Near miss concept The syringe is now contaminated with blood."
+              "rationale": "The syringe is now contaminated with blood."
             },
             {
               "id": "D",
               "text": "Inject the medication and apply pressure",
               "correct": false,
-              "rationale": "Near miss concept Injecting may deliver the drug into a vessel."
+              "rationale": "Injecting may deliver the drug into a vessel."
             }
           ],
           "answer": "B",
@@ -3772,7 +3772,7 @@
               "id": "A",
               "text": "Massage the site to spread the medication",
               "correct": false,
-              "rationale": "Near miss concept Massage can worsen tissue injury."
+              "rationale": "Massage can worsen tissue injury."
             },
             {
               "id": "B",
@@ -3784,13 +3784,13 @@
               "id": "C",
               "text": "Apply a heating pad to the site and reassess it again tomorrow",
               "correct": false,
-              "rationale": "Correct but premature Possible nerve injury needs reporting now."
+              "rationale": "Possible nerve injury needs reporting now."
             },
             {
               "id": "D",
               "text": "Reassure the patient that this is expected",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Persistent numbness and burning are not expected."
+              "rationale": "Persistent numbness and burning are not expected."
             }
           ],
           "answer": "B",
@@ -3812,19 +3812,19 @@
               "id": "A",
               "text": "Massage the thickened area before each injection",
               "correct": false,
-              "rationale": "Near miss concept Massage does not resolve hypertrophy."
+              "rationale": "Massage does not resolve hypertrophy."
             },
             {
               "id": "B",
               "text": "Switch to intramuscular insulin injections",
               "correct": false,
-              "rationale": "Outside the nurse's scope Insulin is not given intramuscularly for routine use."
+              "rationale": "Insulin is not given intramuscularly for routine use."
             },
             {
               "id": "C",
               "text": "Keep injecting into the thickened area, since it is less painful there",
               "correct": false,
-              "rationale": "Near miss concept Absorption from hypertrophied tissue is unreliable."
+              "rationale": "Absorption from hypertrophied tissue is unreliable."
             },
             {
               "id": "D",
@@ -3858,19 +3858,19 @@
               "id": "B",
               "text": "Squirt the extra back into the vial",
               "correct": false,
-              "rationale": "Near miss concept Returning drug to a vial contaminates it."
+              "rationale": "Returning drug to a vial contaminates it."
             },
             {
               "id": "C",
               "text": "Give it and document the difference in the medication record",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting an error does not prevent it."
+              "rationale": "Documenting an error does not prevent it."
             },
             {
               "id": "D",
               "text": "Give it, since the extra is small",
               "correct": false,
-              "rationale": "Near miss concept Any extra is a dosing error."
+              "rationale": "Any extra is a dosing error."
             }
           ],
           "answer": "A",
@@ -4048,13 +4048,13 @@
               "id": "C",
               "text": "Fruity breath",
               "correct": false,
-              "rationale": "Near miss concept Fruity breath suggests ketones in DKA."
+              "rationale": "Fruity breath suggests ketones in DKA."
             },
             {
               "id": "D",
               "text": "Increased urination",
               "correct": false,
-              "rationale": "Near miss concept Increased urination goes with hyperglycemia."
+              "rationale": "Increased urination goes with hyperglycemia."
             },
             {
               "id": "E",
@@ -4136,13 +4136,13 @@
               "id": "A",
               "text": "Squeeze the finger hard to get a large drop",
               "correct": false,
-              "rationale": "Near miss concept Hard squeezing pushes tissue fluid into the sample and dilutes it."
+              "rationale": "Hard squeezing pushes tissue fluid into the sample and dilutes it."
             },
             {
               "id": "B",
               "text": "Use a cold, pale finger if it is closest",
               "correct": false,
-              "rationale": "Near miss concept Cold or poorly perfused sites give unreliable samples."
+              "rationale": "Cold or poorly perfused sites give unreliable samples."
             },
             {
               "id": "C",
@@ -4291,19 +4291,19 @@
               "id": "A",
               "text": "Glargine",
               "correct": false,
-              "rationale": "Near miss concept Glargine is clear but is never mixed."
+              "rationale": "Glargine is clear but is never mixed."
             },
             {
               "id": "B",
               "text": "Regular",
               "correct": false,
-              "rationale": "Near miss concept Regular is clear."
+              "rationale": "Regular is clear."
             },
             {
               "id": "C",
               "text": "Lispro",
               "correct": false,
-              "rationale": "Near miss concept Lispro is clear."
+              "rationale": "Lispro is clear."
             },
             {
               "id": "D",
@@ -4330,13 +4330,13 @@
               "id": "A",
               "text": "The larger dose",
               "correct": false,
-              "rationale": "Near miss concept Dose size does not decide the order."
+              "rationale": "Dose size does not decide the order."
             },
             {
               "id": "B",
               "text": "NPH",
               "correct": false,
-              "rationale": "Near miss concept Cloudy first risks contaminating the clear vial with NPH."
+              "rationale": "Cloudy first risks contaminating the clear vial with NPH."
             },
             {
               "id": "C",
@@ -4348,7 +4348,7 @@
               "id": "D",
               "text": "Either one",
               "correct": false,
-              "rationale": "Near miss concept The order matters to keep the regular vial pure."
+              "rationale": "The order matters to keep the regular vial pure."
             }
           ],
           "answer": "C",
@@ -4369,19 +4369,19 @@
               "id": "A",
               "text": "Lispro",
               "correct": false,
-              "rationale": "Near miss concept Lispro can be mixed with NPH."
+              "rationale": "Lispro can be mixed with NPH."
             },
             {
               "id": "B",
               "text": "Regular",
               "correct": false,
-              "rationale": "Near miss concept Regular can be mixed with NPH."
+              "rationale": "Regular can be mixed with NPH."
             },
             {
               "id": "C",
               "text": "NPH",
               "correct": false,
-              "rationale": "Near miss concept NPH can be mixed with regular or rapid acting insulin."
+              "rationale": "NPH can be mixed with regular or rapid acting insulin."
             },
             {
               "id": "D",
@@ -4414,19 +4414,19 @@
               "id": "B",
               "text": "Thigh",
               "correct": false,
-              "rationale": "Near miss concept The thigh absorbs more slowly."
+              "rationale": "The thigh absorbs more slowly."
             },
             {
               "id": "C",
               "text": "Buttock",
               "correct": false,
-              "rationale": "Near miss concept The buttock is slower than the abdomen."
+              "rationale": "The buttock is slower than the abdomen."
             },
             {
               "id": "D",
               "text": "Upper arm",
               "correct": false,
-              "rationale": "Near miss concept The arm is slower than the abdomen."
+              "rationale": "The arm is slower than the abdomen."
             }
           ],
           "answer": "A",
@@ -4447,7 +4447,7 @@
               "id": "A",
               "text": "Aspirate before injecting",
               "correct": false,
-              "rationale": "Near miss concept Aspiration is not required for subcutaneous insulin."
+              "rationale": "Aspiration is not required for subcutaneous insulin."
             },
             {
               "id": "B",
@@ -4459,7 +4459,7 @@
               "id": "C",
               "text": "Inject quickly with force",
               "correct": false,
-              "rationale": "Near miss concept Insulin is injected slowly and steadily."
+              "rationale": "Insulin is injected slowly and steadily."
             },
             {
               "id": "D",
@@ -4471,7 +4471,7 @@
               "id": "E",
               "text": "Withdraw at a different angle than insertion",
               "correct": false,
-              "rationale": "Near miss concept The needle is withdrawn at the same angle it was inserted."
+              "rationale": "The needle is withdrawn at the same angle it was inserted."
             },
             {
               "id": "F",
@@ -4508,7 +4508,7 @@
               "id": "B",
               "text": "Has the patient's family approved the dose?",
               "correct": false,
-              "rationale": "Near miss concept Family approval is not part of the insulin check."
+              "rationale": "Family approval is not part of the insulin check."
             },
             {
               "id": "C",
@@ -4526,7 +4526,7 @@
               "id": "E",
               "text": "What did the patient eat last week?",
               "correct": false,
-              "rationale": "Accurate but inert data Last week's intake does not change today's dose decision."
+              "rationale": "Last week's intake does not change today's dose decision."
             },
             {
               "id": "F",
@@ -4559,19 +4559,19 @@
               "id": "A",
               "text": "Give the scheduled insulin dose",
               "correct": false,
-              "rationale": "Near miss concept Insulin would worsen a low glucose."
+              "rationale": "Insulin would worsen a low glucose."
             },
             {
               "id": "B",
               "text": "Recheck vital signs in 30 minutes",
               "correct": false,
-              "rationale": "Correct but premature Waiting lets a low glucose fall further."
+              "rationale": "Waiting lets a low glucose fall further."
             },
             {
               "id": "C",
               "text": "Notify the provider of a possible stroke",
               "correct": false,
-              "rationale": "Most dramatic finding Stroke is possible, but glucose is fast to check and treat."
+              "rationale": "Glucose is fast to check and treat, so it is checked before assuming a stroke."
             },
             {
               "id": "D",
@@ -4599,13 +4599,13 @@
               "id": "A",
               "text": "Give the lispro after the patient eats",
               "correct": false,
-              "rationale": "Correct but premature The low glucose must be treated first."
+              "rationale": "The low glucose must be treated first."
             },
             {
               "id": "B",
               "text": "Give the lispro, since breakfast is coming",
               "correct": false,
-              "rationale": "Near miss concept Insulin is never given to a hypoglycemic patient."
+              "rationale": "Insulin is never given to a hypoglycemic patient."
             },
             {
               "id": "C",
@@ -4617,7 +4617,7 @@
               "id": "D",
               "text": "Give half the dose now and recheck the glucose in an hour",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose is not a nursing decision."
+              "rationale": "Changing the dose is not a nursing decision."
             }
           ],
           "answer": "C",
@@ -4639,7 +4639,7 @@
               "id": "A",
               "text": "Give it, since the glucose is above 150",
               "correct": false,
-              "rationale": "Near miss concept Mealtime insulin without a meal risks hypoglycemia."
+              "rationale": "Mealtime insulin without a meal risks hypoglycemia."
             },
             {
               "id": "B",
@@ -4651,13 +4651,13 @@
               "id": "C",
               "text": "Give it and encourage the patient to eat",
               "correct": false,
-              "rationale": "Near miss concept A nauseated patient may not eat, and the insulin will still act."
+              "rationale": "A nauseated patient may not eat, and the insulin will still act."
             },
             {
               "id": "D",
               "text": "Give it and recheck the glucose in 4 hours",
               "correct": false,
-              "rationale": "Correct but premature Hypoglycemia could develop well before 4 hours."
+              "rationale": "Hypoglycemia could develop well before 4 hours."
             }
           ],
           "answer": "B",
@@ -4679,13 +4679,13 @@
               "id": "A",
               "text": "Ask the patient which insulin is usually used",
               "correct": false,
-              "rationale": "Near miss concept The order, not the patient's memory, decides."
+              "rationale": "The order, not the patient's memory, decides."
             },
             {
               "id": "B",
               "text": "Give the NPH, since both are basal insulins",
               "correct": false,
-              "rationale": "Near miss concept They are different insulins with different peaks."
+              "rationale": "They are different insulins with different peaks."
             },
             {
               "id": "C",
@@ -4697,7 +4697,7 @@
               "id": "D",
               "text": "Give half the NPH dose to be safe",
               "correct": false,
-              "rationale": "Outside the nurse's scope Any dose of the wrong insulin is an error."
+              "rationale": "Any dose of the wrong insulin is an error."
             }
           ],
           "answer": "C",
@@ -4719,13 +4719,13 @@
               "id": "A",
               "text": "Document the improvement and continue care",
               "correct": false,
-              "rationale": "Near miss concept 66 is still below 70."
+              "rationale": "66 is still below 70."
             },
             {
               "id": "B",
               "text": "Give a meal tray and recheck in an hour",
               "correct": false,
-              "rationale": "Correct but premature The glucose is still low and needs repeat treatment first."
+              "rationale": "The glucose is still low and needs repeat treatment first."
             },
             {
               "id": "C",
@@ -4737,7 +4737,7 @@
               "id": "D",
               "text": "Give the scheduled insulin now",
               "correct": false,
-              "rationale": "Near miss concept Insulin would drop it further."
+              "rationale": "Insulin would drop it further."
             }
           ],
           "answer": "C",
@@ -4765,7 +4765,7 @@
               "id": "A",
               "text": "Each organ makes its own insulin when needed",
               "correct": false,
-              "rationale": "Near miss concept Insulin is made by the pancreas only."
+              "rationale": "Insulin is made by the pancreas only."
             },
             {
               "id": "B",
@@ -4777,13 +4777,13 @@
               "id": "C",
               "text": "Insulin is broken down before reaching most tissues",
               "correct": false,
-              "rationale": "Near miss concept Insulin reaches tissues throughout the body."
+              "rationale": "Insulin reaches tissues throughout the body."
             },
             {
               "id": "D",
               "text": "Insulin only travels through the lymphatic system",
               "correct": false,
-              "rationale": "Near miss concept Hormones travel in the bloodstream."
+              "rationale": "Hormones travel in the bloodstream."
             }
           ],
           "answer": "B",
@@ -4912,7 +4912,7 @@
               "id": "B",
               "text": "Blood type",
               "correct": false,
-              "rationale": "Accurate but inert data Blood type is unrelated to ADH."
+              "rationale": "Blood type is unrelated to ADH."
             },
             {
               "id": "C",
@@ -4936,7 +4936,7 @@
               "id": "F",
               "text": "Visual acuity of the left eye only",
               "correct": false,
-              "rationale": "Accurate but inert data This is not a priority link to ADH."
+              "rationale": "This is not a priority link to ADH."
             }
           ],
           "answer": [
@@ -5024,19 +5024,19 @@
               "id": "A",
               "text": "Muscle weakness with confusion",
               "correct": false,
-              "rationale": "Near miss concept Weakness and confusion go with high calcium."
+              "rationale": "Weakness and confusion go with high calcium."
             },
             {
               "id": "B",
               "text": "Polyuria and thirst",
               "correct": false,
-              "rationale": "Near miss concept Polyuria and thirst suggest hyperglycemia."
+              "rationale": "Polyuria and thirst suggest hyperglycemia."
             },
             {
               "id": "C",
               "text": "Kidney stones",
               "correct": false,
-              "rationale": "Near miss concept Kidney stones go with high calcium."
+              "rationale": "Kidney stones go with high calcium."
             },
             {
               "id": "D",
@@ -5063,13 +5063,13 @@
               "id": "A",
               "text": "Cortisol",
               "correct": false,
-              "rationale": "Near miss concept Cortisol affects glucose, immunity and inflammation."
+              "rationale": "Cortisol affects glucose, immunity and inflammation."
             },
             {
               "id": "B",
               "text": "Epinephrine",
               "correct": false,
-              "rationale": "Near miss concept Epinephrine is the fight or flight hormone."
+              "rationale": "Epinephrine is the fight or flight hormone."
             },
             {
               "id": "C",
@@ -5081,7 +5081,7 @@
               "id": "D",
               "text": "Glucagon",
               "correct": false,
-              "rationale": "Near miss concept Glucagon comes from the pancreas."
+              "rationale": "Glucagon comes from the pancreas."
             }
           ],
           "answer": "C",
@@ -5307,19 +5307,19 @@
               "id": "B",
               "text": "High glucose damages the bladder wall",
               "correct": false,
-              "rationale": "Near miss concept The bladder is not the cause."
+              "rationale": "The bladder is not the cause."
             },
             {
               "id": "C",
               "text": "Insulin causes the kidneys to make more urine",
               "correct": false,
-              "rationale": "Near miss concept Insulin does not cause polyuria."
+              "rationale": "Insulin does not cause polyuria."
             },
             {
               "id": "D",
               "text": "Thirst causes the patient to drink more",
               "correct": false,
-              "rationale": "Near miss concept Thirst follows the fluid loss; it is not the cause."
+              "rationale": "Thirst follows the fluid loss; it is not the cause."
             }
           ],
           "answer": "A",
@@ -5407,7 +5407,7 @@
               "id": "C",
               "text": "An infection causing stress",
               "correct": false,
-              "rationale": "Near miss concept Illness and stress usually raise glucose."
+              "rationale": "Illness and stress usually raise glucose."
             },
             {
               "id": "D",
@@ -5425,7 +5425,7 @@
               "id": "F",
               "text": "Skipping a dose of insulin",
               "correct": false,
-              "rationale": "Near miss concept A missed insulin dose raises glucose."
+              "rationale": "A missed insulin dose raises glucose."
             }
           ],
           "answer": [
@@ -5457,13 +5457,13 @@
               "id": "B",
               "text": "Go barefoot at home to let the feet breathe",
               "correct": false,
-              "rationale": "Near miss concept Going barefoot exposes numb feet to injury."
+              "rationale": "Going barefoot exposes numb feet to injury."
             },
             {
               "id": "C",
               "text": "Soak the feet in hot water each night",
               "correct": false,
-              "rationale": "Near miss concept Reduced sensation can lead to burns; prolonged soaking softens skin."
+              "rationale": "Reduced sensation can lead to burns; prolonged soaking softens skin."
             },
             {
               "id": "D",
@@ -5513,7 +5513,7 @@
               "id": "B",
               "text": "Hyperthyroidism",
               "correct": false,
-              "rationale": "Near miss concept Diabetes does not cause hyperthyroidism."
+              "rationale": "Diabetes does not cause hyperthyroidism."
             },
             {
               "id": "C",
@@ -5537,7 +5537,7 @@
               "id": "F",
               "text": "Improved wound healing",
               "correct": false,
-              "rationale": "Near miss concept Wound healing is impaired, not improved."
+              "rationale": "Wound healing is impaired, not improved."
             }
           ],
           "answer": [
@@ -5564,13 +5564,13 @@
               "id": "A",
               "text": "The patient's report of feeling warm",
               "correct": false,
-              "rationale": "Near miss concept Feeling warm is expected; the measured rise is the concern."
+              "rationale": "Feeling warm is expected; the measured rise is the concern."
             },
             {
               "id": "B",
               "text": "The fatigue",
               "correct": false,
-              "rationale": "Near miss concept Fatigue is common and not life threatening."
+              "rationale": "Fatigue is common and not life threatening."
             },
             {
               "id": "C",
@@ -5582,7 +5582,7 @@
               "id": "D",
               "text": "The patient's recent weight loss",
               "correct": false,
-              "rationale": "Accurate but inert data Weight loss is expected and chronic."
+              "rationale": "Weight loss is expected and chronic."
             }
           ],
           "answer": "C",
@@ -5604,19 +5604,19 @@
               "id": "A",
               "text": "Recheck the glucose in 15 minutes",
               "correct": false,
-              "rationale": "Correct but premature The patient needs treatment now."
+              "rationale": "The patient needs treatment now."
             },
             {
               "id": "B",
               "text": "Hold the next insulin dose and observe",
               "correct": false,
-              "rationale": "Correct action, wrong question Holding insulin does not treat the current low."
+              "rationale": "Holding insulin does not treat the current low."
             },
             {
               "id": "C",
               "text": "Give orange juice by mouth",
               "correct": false,
-              "rationale": "Near miss concept Nothing by mouth to an unresponsive patient; aspiration risk."
+              "rationale": "Nothing by mouth to an unresponsive patient; aspiration risk."
             },
             {
               "id": "D",
@@ -5650,19 +5650,19 @@
               "id": "B",
               "text": "Give the usual dose of long acting insulin",
               "correct": false,
-              "rationale": "Outside the nurse's scope Treatment follows the DKA protocol, not the routine dose."
+              "rationale": "Treatment follows the DKA protocol, not the routine dose."
             },
             {
               "id": "C",
               "text": "Encourage the patient to drink juice",
               "correct": false,
-              "rationale": "Near miss concept Juice raises glucose further."
+              "rationale": "Juice raises glucose further."
             },
             {
               "id": "D",
               "text": "Teach sick day rules",
               "correct": false,
-              "rationale": "Correct but premature Teaching comes after the patient is stable."
+              "rationale": "Teaching comes after the patient is stable."
             }
           ],
           "answer": "A",
@@ -5690,19 +5690,19 @@
               "id": "B",
               "text": "Hypoglycemia",
               "correct": false,
-              "rationale": "Near miss concept The glucose is very high."
+              "rationale": "The glucose is very high."
             },
             {
               "id": "C",
               "text": "Expected aging changes",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Confusion and a glucose of 920 are not expected."
+              "rationale": "Confusion and a glucose of 920 are not expected."
             },
             {
               "id": "D",
               "text": "Diabetic ketoacidosis",
               "correct": false,
-              "rationale": "Near miss concept DKA has ketones and develops over hours."
+              "rationale": "DKA has ketones and develops over hours."
             }
           ],
           "answer": "A",
@@ -5730,19 +5730,19 @@
               "id": "B",
               "text": "Encourage the patient to rest in a dark room",
               "correct": false,
-              "rationale": "Correct action, wrong question Rest does not address the risk."
+              "rationale": "Rest does not address the risk."
             },
             {
               "id": "C",
               "text": "Give the scheduled calcium dose early without an order",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing the dose timing needs an order."
+              "rationale": "Changing the dose timing needs an order."
             },
             {
               "id": "D",
               "text": "Document a normal reflex",
               "correct": false,
-              "rationale": "Near miss concept A positive Chvostek sign is not normal."
+              "rationale": "A positive Chvostek sign is not normal."
             }
           ],
           "answer": "A",
@@ -5828,13 +5828,13 @@
               "id": "A",
               "text": "The infectious agent itself",
               "correct": false,
-              "rationale": "Near miss concept The organism still exists; it simply does not travel."
+              "rationale": "The organism still exists; it simply does not travel."
             },
             {
               "id": "B",
               "text": "Reservoir",
               "correct": false,
-              "rationale": "Near miss concept The reservoir is where the organism lives."
+              "rationale": "The reservoir is where the organism lives."
             },
             {
               "id": "C",
@@ -5846,7 +5846,7 @@
               "id": "D",
               "text": "Susceptible host",
               "correct": false,
-              "rationale": "Near miss concept Hand hygiene does not change the patient's resistance."
+              "rationale": "Hand hygiene does not change the patient's resistance."
             }
           ],
           "answer": "C",
@@ -6098,19 +6098,19 @@
               "id": "B",
               "text": "Only patients with open wounds",
               "correct": false,
-              "rationale": "Near miss concept Standard precautions are not limited to wounds."
+              "rationale": "Standard precautions are not limited to wounds."
             },
             {
               "id": "C",
               "text": "Only patients in isolation rooms",
               "correct": false,
-              "rationale": "Near miss concept Isolation adds transmission based precautions on top."
+              "rationale": "Isolation adds transmission based precautions on top."
             },
             {
               "id": "D",
               "text": "Only patients with a known infection",
               "correct": false,
-              "rationale": "Near miss concept Many infections are not yet known."
+              "rationale": "Many infections are not yet known."
             }
           ],
           "answer": "A",
@@ -6182,7 +6182,7 @@
               "id": "A",
               "text": "Mask or respirator first, gloves last",
               "correct": false,
-              "rationale": "Near miss concept Gloves are the most contaminated and come off first."
+              "rationale": "Gloves are the most contaminated and come off first."
             },
             {
               "id": "B",
@@ -6194,13 +6194,13 @@
               "id": "C",
               "text": "Gown first, goggles or face shield last",
               "correct": false,
-              "rationale": "Near miss concept Gloves come off before the gown."
+              "rationale": "Gloves come off before the gown."
             },
             {
               "id": "D",
               "text": "Goggles first, gown last",
               "correct": false,
-              "rationale": "Near miss concept Gloves come off before the goggles."
+              "rationale": "Gloves come off before the goggles."
             }
           ],
           "answer": "B",
@@ -6227,7 +6227,7 @@
               "id": "B",
               "text": "Remove an N95 inside the patient's room",
               "correct": false,
-              "rationale": "Near miss concept A respirator is removed after leaving the room."
+              "rationale": "A respirator is removed after leaving the room."
             },
             {
               "id": "C",
@@ -6239,7 +6239,7 @@
               "id": "D",
               "text": "Pull the mask off by the front",
               "correct": false,
-              "rationale": "Near miss concept The front of the mask is contaminated."
+              "rationale": "The front of the mask is contaminated."
             },
             {
               "id": "E",
@@ -6331,7 +6331,7 @@
               "id": "B",
               "text": "Talking over the field does not matter",
               "correct": false,
-              "rationale": "Near miss concept Talking or coughing over the field contaminates it."
+              "rationale": "Talking or coughing over the field contaminates it."
             },
             {
               "id": "C",
@@ -6343,7 +6343,7 @@
               "id": "D",
               "text": "Items below the waist remain sterile",
               "correct": false,
-              "rationale": "Near miss concept Anything below the waist is considered contaminated."
+              "rationale": "Anything below the waist is considered contaminated."
             },
             {
               "id": "E",
@@ -6355,7 +6355,7 @@
               "id": "F",
               "text": "Reaching over the field is acceptable if quick",
               "correct": false,
-              "rationale": "Near miss concept Reaching over the field drops organisms onto it."
+              "rationale": "Reaching over the field drops organisms onto it."
             }
           ],
           "answer": [
@@ -6386,7 +6386,7 @@
               "id": "B",
               "text": "Reuse the same gloves between two patients",
               "correct": false,
-              "rationale": "Near miss concept Gloves are changed between patients, with hand hygiene."
+              "rationale": "Gloves are changed between patients, with hand hygiene."
             },
             {
               "id": "C",
@@ -6449,13 +6449,13 @@
               "id": "C",
               "text": "Adequate protein intake",
               "correct": false,
-              "rationale": "Near miss concept Good nutrition supports immunity."
+              "rationale": "Good nutrition supports immunity."
             },
             {
               "id": "D",
               "text": "Regular hand hygiene by staff",
               "correct": false,
-              "rationale": "Near miss concept Hand hygiene lowers risk."
+              "rationale": "Hand hygiene lowers risk."
             },
             {
               "id": "E",
@@ -6494,13 +6494,13 @@
               "id": "A",
               "text": "Any room, since the diagnosis is not confirmed",
               "correct": false,
-              "rationale": "Near miss concept Precautions start when the disease is suspected."
+              "rationale": "Precautions start when the disease is suspected."
             },
             {
               "id": "B",
               "text": "A private room, gown and gloves",
               "correct": false,
-              "rationale": "Near miss concept Contact precautions do not stop airborne spread."
+              "rationale": "Contact precautions do not stop airborne spread."
             },
             {
               "id": "C",
@@ -6512,7 +6512,7 @@
               "id": "D",
               "text": "A semiprivate room and a surgical mask",
               "correct": false,
-              "rationale": "Near miss concept A surgical mask does not filter airborne particles."
+              "rationale": "A surgical mask does not filter airborne particles."
             }
           ],
           "answer": "C",
@@ -6540,19 +6540,19 @@
               "id": "B",
               "text": "Skip hand hygiene, since gloves were worn",
               "correct": false,
-              "rationale": "Near miss concept Gloves can tear and hands can be contaminated during removal."
+              "rationale": "Gloves can tear and hands can be contaminated during removal."
             },
             {
               "id": "C",
               "text": "Use hand rub, then put on new gloves",
               "correct": false,
-              "rationale": "Near miss concept Hand rub still does not remove spores."
+              "rationale": "Hand rub still does not remove spores."
             },
             {
               "id": "D",
               "text": "Use alcohol based hand rub at the doorway",
               "correct": false,
-              "rationale": "Near miss concept Alcohol does not kill C. difficile spores."
+              "rationale": "Alcohol does not kill C. difficile spores."
             }
           ],
           "answer": "A",
@@ -6580,19 +6580,19 @@
               "id": "B",
               "text": "Move the gauze to a dry area of the drape",
               "correct": false,
-              "rationale": "Near miss concept The gauze has already been exposed."
+              "rationale": "The gauze has already been exposed."
             },
             {
               "id": "C",
               "text": "Blot the wet area with sterile gauze and continue",
               "correct": false,
-              "rationale": "Near miss concept Blotting does not undo contamination."
+              "rationale": "Blotting does not undo contamination."
             },
             {
               "id": "D",
               "text": "Continue, since saline is sterile",
               "correct": false,
-              "rationale": "Near miss concept Moisture wicks organisms through from the surface below."
+              "rationale": "Moisture wicks organisms through from the surface below."
             }
           ],
           "answer": "A",
@@ -6614,13 +6614,13 @@
               "id": "A",
               "text": "Wipe the hand on the inside of the gown",
               "correct": false,
-              "rationale": "Near miss concept Wiping does not remove organisms."
+              "rationale": "Wiping does not remove organisms."
             },
             {
               "id": "B",
               "text": "Finish removing all PPE, then perform hand hygiene once",
               "correct": false,
-              "rationale": "Correct but premature Contaminated hands would spread organisms to the remaining PPE and face."
+              "rationale": "Contaminated hands would spread organisms to the remaining PPE and face."
             },
             {
               "id": "C",
@@ -6632,7 +6632,7 @@
               "id": "D",
               "text": "Put on a clean gown and start over",
               "correct": false,
-              "rationale": "Near miss concept Putting on more PPE does not clean the hand."
+              "rationale": "Putting on more PPE does not clean the hand."
             }
           ],
           "answer": "C",
@@ -6654,13 +6654,13 @@
               "id": "A",
               "text": "A gown and gloves only, with no mask",
               "correct": false,
-              "rationale": "Near miss concept Contact PPE alone does not block droplets."
+              "rationale": "Contact PPE alone does not block droplets."
             },
             {
               "id": "B",
               "text": "No PPE, since the visit is brief",
               "correct": false,
-              "rationale": "Near miss concept Brief contact still allows droplet spread."
+              "rationale": "Brief contact still allows droplet spread."
             },
             {
               "id": "C",
@@ -6672,7 +6672,7 @@
               "id": "D",
               "text": "An N95 respirator and a negative pressure room for the patient",
               "correct": false,
-              "rationale": "Near miss concept Influenza spreads by droplets, not airborne particles."
+              "rationale": "Influenza spreads by droplets, not airborne particles."
             }
           ],
           "answer": "C",
@@ -6805,13 +6805,13 @@
               "id": "A",
               "text": "A patient with hypertonic dehydration and a high serum sodium level",
               "correct": false,
-              "rationale": "Near miss concept Hypertonic dehydration is an indication."
+              "rationale": "Hypertonic dehydration is an indication."
             },
             {
               "id": "B",
               "text": "A patient with cellular dehydration",
               "correct": false,
-              "rationale": "Near miss concept Cellular dehydration is an indication."
+              "rationale": "Cellular dehydration is an indication."
             },
             {
               "id": "C",
@@ -6823,7 +6823,7 @@
               "id": "D",
               "text": "A patient with DKA after initial fluid resuscitation",
               "correct": false,
-              "rationale": "Near miss concept DKA maintenance after initial resuscitation is an indication."
+              "rationale": "DKA maintenance after initial resuscitation is an indication."
             }
           ],
           "answer": "C",
@@ -6844,13 +6844,13 @@
               "id": "A",
               "text": "The bag concentrates as it warms",
               "correct": false,
-              "rationale": "Near miss concept Warming does not change tonicity."
+              "rationale": "Warming does not change tonicity."
             },
             {
               "id": "B",
               "text": "It draws water out of the cells",
               "correct": false,
-              "rationale": "Near miss concept That describes a hypertonic effect."
+              "rationale": "That describes a hypertonic effect."
             },
             {
               "id": "C",
@@ -6862,7 +6862,7 @@
               "id": "D",
               "text": "The sodium in it is excreted quickly",
               "correct": false,
-              "rationale": "Near miss concept D5W contains no sodium."
+              "rationale": "D5W contains no sodium."
             }
           ],
           "answer": "C",
@@ -6895,7 +6895,7 @@
               "id": "C",
               "text": "Hang it with D5W",
               "correct": false,
-              "rationale": "Near miss concept Only 0.9% sodium chloride is used; dextrose can damage red cells."
+              "rationale": "Only 0.9% sodium chloride is used; dextrose can damage red cells."
             },
             {
               "id": "D",
@@ -6907,7 +6907,7 @@
               "id": "E",
               "text": "Pick up the blood before consent is obtained",
               "correct": false,
-              "rationale": "Near miss concept Consent must be on file before the unit leaves the blood bank."
+              "rationale": "Consent must be on file before the unit leaves the blood bank."
             },
             {
               "id": "F",
@@ -7034,13 +7034,13 @@
               "id": "B",
               "text": "Reporting how the IV site looks",
               "correct": false,
-              "rationale": "Outside the nurse's scope Assistive personnel can report what they see."
+              "rationale": "Assistive personnel can report what they see."
             },
             {
               "id": "C",
               "text": "Taking vital signs during an infusion",
               "correct": false,
-              "rationale": "Outside the nurse's scope Assistive personnel can take vital signs."
+              "rationale": "Assistive personnel can take vital signs."
             },
             {
               "id": "D",
@@ -7140,7 +7140,7 @@
               "id": "B",
               "text": "A forearm vein that is soft and straight",
               "correct": false,
-              "rationale": "Near miss concept A soft, straight, resilient forearm vein is preferred."
+              "rationale": "A soft, straight, resilient forearm vein is preferred."
             },
             {
               "id": "C",
@@ -7197,7 +7197,7 @@
               "id": "B",
               "text": "Blot the site dry with gauze",
               "correct": false,
-              "rationale": "Near miss concept Blotting removes the antiseptic before it works."
+              "rationale": "Blotting removes the antiseptic before it works."
             },
             {
               "id": "C",
@@ -7215,13 +7215,13 @@
               "id": "E",
               "text": "Repalpate the vein after cleaning to confirm it",
               "correct": false,
-              "rationale": "Near miss concept Repalpating recontaminates the cleaned site."
+              "rationale": "Repalpating recontaminates the cleaned site."
             },
             {
               "id": "F",
               "text": "Fan the site to speed drying",
               "correct": false,
-              "rationale": "Near miss concept Fanning recontaminates and does not allow full drying."
+              "rationale": "Fanning recontaminates and does not allow full drying."
             }
           ],
           "answer": [
@@ -7301,13 +7301,13 @@
               "id": "A",
               "text": "The transparent dressing must be changed once by the nurse",
               "correct": false,
-              "rationale": "Near miss concept The dressing does not need changing before use."
+              "rationale": "The dressing does not need changing before use."
             },
             {
               "id": "B",
               "text": "The patient must sign a second consent",
               "correct": false,
-              "rationale": "Near miss concept No second consent is required."
+              "rationale": "No second consent is required."
             },
             {
               "id": "C",
@@ -7319,7 +7319,7 @@
               "id": "D",
               "text": "The line must be flushed with heparin",
               "correct": false,
-              "rationale": "Near miss concept Flushing does not confirm placement."
+              "rationale": "Flushing does not confirm placement."
             }
           ],
           "answer": "C",
@@ -7340,7 +7340,7 @@
               "id": "A",
               "text": "Lift as much as needed with that arm",
               "correct": false,
-              "rationale": "Near miss concept Heavy lifting over 10 lb with that arm is avoided."
+              "rationale": "Heavy lifting over 10 lb with that arm is avoided."
             },
             {
               "id": "B",
@@ -7364,7 +7364,7 @@
               "id": "E",
               "text": "Swim to keep the arm active",
               "correct": false,
-              "rationale": "Near miss concept Submerging the arm is avoided."
+              "rationale": "Submerging the arm is avoided."
             },
             {
               "id": "F",
@@ -7396,7 +7396,7 @@
               "id": "A",
               "text": "Choosing the femoral site whenever possible",
               "correct": false,
-              "rationale": "Near miss concept The femoral site has the highest infection risk."
+              "rationale": "The femoral site has the highest infection risk."
             },
             {
               "id": "B",
@@ -7414,7 +7414,7 @@
               "id": "D",
               "text": "Leaving the line in place in case it is needed later",
               "correct": false,
-              "rationale": "Near miss concept Every extra day of dwell raises infection risk."
+              "rationale": "Every extra day of dwell raises infection risk."
             },
             {
               "id": "E",
@@ -7507,19 +7507,19 @@
               "id": "A",
               "text": "Warming the IV fluid before hanging it",
               "correct": false,
-              "rationale": "Near miss concept Warming does not control the rate."
+              "rationale": "Warming does not control the rate."
             },
             {
               "id": "B",
               "text": "Changing the tubing every 24 hours",
               "correct": false,
-              "rationale": "Near miss concept Tubing changes prevent infection, not speed shock."
+              "rationale": "Tubing changes prevent infection, not speed shock."
             },
             {
               "id": "C",
               "text": "Flushing the line with heparin first before every single infusion",
               "correct": false,
-              "rationale": "Near miss concept Heparin does not control the infusion rate."
+              "rationale": "Heparin does not control the infusion rate."
             },
             {
               "id": "D",
@@ -7552,19 +7552,19 @@
               "id": "B",
               "text": "Raise the infusion bag to increase flow before the push",
               "correct": false,
-              "rationale": "Near miss concept Changes gravity flow and tells you nothing about the site."
+              "rationale": "Changes gravity flow and tells you nothing about the site."
             },
             {
               "id": "C",
               "text": "Disconnect the primary tubing and administer directly into the catheter hub",
               "correct": false,
-              "rationale": "Near miss concept Breaks a closed system unnecessarily."
+              "rationale": "Disconnecting the primary tubing breaks a closed system for no reason."
             },
             {
               "id": "D",
               "text": "Give the medication as fast as the line allows to ensure a therapeutic level",
               "correct": false,
-              "rationale": "Near miss concept Push rates are drug specific and exceeding them causes harm."
+              "rationale": "Push rates are drug specific and exceeding them causes harm."
             }
           ],
           "answer": "A",
@@ -7586,19 +7586,19 @@
               "id": "A",
               "text": "Remove the central line right away and apply firm pressure to the site",
               "correct": false,
-              "rationale": "Near miss concept Removing the line can let in more air."
+              "rationale": "Removing the line can let in more air."
             },
             {
               "id": "B",
               "text": "Start a rapid fluid bolus through the line",
               "correct": false,
-              "rationale": "Near miss concept Infusing through an open line adds more air."
+              "rationale": "Infusing through an open line adds more air."
             },
             {
               "id": "C",
               "text": "Raise the head of the bed and give oxygen by cannula",
               "correct": false,
-              "rationale": "Near miss concept Sitting up can let air travel to the brain; position matters."
+              "rationale": "Sitting up can let air travel to the brain; position matters."
             },
             {
               "id": "D",
@@ -7632,19 +7632,19 @@
               "id": "B",
               "text": "Flush the line to clear any clot",
               "correct": false,
-              "rationale": "Near miss concept Flushing can push a clot or irritant further."
+              "rationale": "Flushing can push a clot or irritant further."
             },
             {
               "id": "C",
               "text": "Apply ice to the site and keep the infusion running at the same ordered rate",
               "correct": false,
-              "rationale": "Near miss concept The infusion must be stopped."
+              "rationale": "The infusion must be stopped."
             },
             {
               "id": "D",
               "text": "Slow the infusion and recheck in an hour",
               "correct": false,
-              "rationale": "Correct but premature The vein is already inflamed; slowing does not fix it."
+              "rationale": "The vein is already inflamed; slowing does not fix it."
             }
           ],
           "answer": "A",
@@ -7672,19 +7672,19 @@
               "id": "B",
               "text": "Finish the unit quickly so the patient has less total exposure time to the blood",
               "correct": false,
-              "rationale": "Near miss concept Giving more blood worsens a reaction."
+              "rationale": "Giving more blood worsens a reaction."
             },
             {
               "id": "C",
               "text": "Recheck the vital signs in 30 minutes",
               "correct": false,
-              "rationale": "Correct but premature Waiting allows the reaction to progress."
+              "rationale": "Waiting allows the reaction to progress."
             },
             {
               "id": "D",
               "text": "Slow the transfusion and give acetaminophen",
               "correct": false,
-              "rationale": "Correct but premature Slowing still delivers more incompatible blood."
+              "rationale": "Slowing still delivers more incompatible blood."
             }
           ],
           "answer": "A",
@@ -7706,7 +7706,7 @@
               "id": "A",
               "text": "An 18 gauge catheter in a dorsal hand vein",
               "correct": false,
-              "rationale": "Near miss concept A large catheter and dorsal hand veins raise infiltration and hematoma risk."
+              "rationale": "A large catheter and dorsal hand veins raise infiltration and hematoma risk."
             },
             {
               "id": "B",
@@ -7718,13 +7718,13 @@
               "id": "C",
               "text": "A 16 gauge catheter in the antecubital fossa",
               "correct": false,
-              "rationale": "Near miss concept The antecubital fossa is avoided for short IVs, and 16 gauge is too large."
+              "rationale": "The antecubital fossa is avoided for short IVs, and 16 gauge is too large."
             },
             {
               "id": "D",
               "text": "A 20 gauge catheter in the lower leg, where the veins are often larger",
               "correct": false,
-              "rationale": "Near miss concept Lower extremities are avoided in adults."
+              "rationale": "Lower extremities are avoided in adults."
             }
           ],
           "answer": "B",
@@ -7745,13 +7745,13 @@
               "id": "A",
               "text": "Elevate the extremity and continue the infusion at a reduced rate",
               "correct": false,
-              "rationale": "Near miss concept Keeps fluid entering tissue that is already infiltrated."
+              "rationale": "Keeps fluid entering tissue that is already infiltrated."
             },
             {
               "id": "B",
               "text": "Apply a warm compress to the site",
               "correct": false,
-              "rationale": "Correct but premature A later step, and the wrong one for some agents."
+              "rationale": "A later step, and the wrong one for some agents."
             },
             {
               "id": "C",
@@ -7763,7 +7763,7 @@
               "id": "D",
               "text": "Flush the catheter to confirm patency",
               "correct": false,
-              "rationale": "Near miss concept Worsens the infiltration."
+              "rationale": "Flushing an infiltrated catheter pushes more fluid into the tissue."
             }
           ],
           "answer": "C",
@@ -7839,13 +7839,13 @@
               "id": "A",
               "text": "Increased appetite",
               "correct": false,
-              "rationale": "Near miss concept Poor appetite, not increased appetite, is a risk factor."
+              "rationale": "Poor appetite, not increased appetite, is a risk factor."
             },
             {
               "id": "B",
               "text": "Weight gain from edema only",
               "correct": false,
-              "rationale": "Near miss concept Edema can hide weight loss but is not a sign of good nutrition."
+              "rationale": "Edema can hide weight loss but is not a sign of good nutrition."
             },
             {
               "id": "C",
@@ -8004,7 +8004,7 @@
               "id": "B",
               "text": "Start the formula while waiting for the x ray",
               "correct": false,
-              "rationale": "Near miss concept Nothing goes through the tube until placement is confirmed."
+              "rationale": "Nothing goes through the tube until placement is confirmed."
             },
             {
               "id": "C",
@@ -8016,13 +8016,13 @@
               "id": "D",
               "text": "Inject air and listen over the stomach",
               "correct": false,
-              "rationale": "Near miss concept Air bolus auscultation does not reliably confirm placement."
+              "rationale": "Air bolus auscultation does not reliably confirm placement."
             },
             {
               "id": "E",
               "text": "Rely on the color of the aspirate alone",
               "correct": false,
-              "rationale": "Near miss concept Aspirate appearance alone cannot guarantee placement."
+              "rationale": "Aspirate appearance alone cannot guarantee placement."
             },
             {
               "id": "F",
@@ -8065,7 +8065,7 @@
               "id": "C",
               "text": "Use an air bolus as the only check",
               "correct": false,
-              "rationale": "Near miss concept Air bolus is not reliable."
+              "rationale": "Air bolus is not reliable."
             },
             {
               "id": "D",
@@ -8077,7 +8077,7 @@
               "id": "E",
               "text": "Assume placement is fine if the patient is not coughing",
               "correct": false,
-              "rationale": "Near miss concept A displaced tube may cause no cough."
+              "rationale": "A displaced tube may cause no cough."
             },
             {
               "id": "F",
@@ -8109,13 +8109,13 @@
               "id": "A",
               "text": "Acid suppressing drugs lower the gastric pH further",
               "correct": false,
-              "rationale": "Near miss concept Acid suppressing drugs raise gastric pH."
+              "rationale": "Acid suppressing drugs raise gastric pH."
             },
             {
               "id": "B",
               "text": "Formula in the tube makes the pH more reliable",
               "correct": false,
-              "rationale": "Near miss concept Formula makes pH less reliable."
+              "rationale": "Formula makes pH less reliable."
             },
             {
               "id": "C",
@@ -8127,7 +8127,7 @@
               "id": "D",
               "text": "A pH of 7 always confirms the tube is in the stomach, so no other check is needed at all",
               "correct": false,
-              "rationale": "Absolute language Always is wrong, and 7 is not typical of the stomach."
+              "rationale": "Always is wrong, and 7 is not typical of the stomach."
             }
           ],
           "answer": "C",
@@ -8263,7 +8263,7 @@
               "id": "A",
               "text": "Never during continuous feeding",
               "correct": false,
-              "rationale": "Near miss concept Continuous feedings need scheduled flushes."
+              "rationale": "Continuous feedings need scheduled flushes."
             },
             {
               "id": "B",
@@ -8287,13 +8287,13 @@
               "id": "E",
               "text": "Only when the tube is clogged",
               "correct": false,
-              "rationale": "Correct but premature Flushing prevents clogs; waiting for one is too late."
+              "rationale": "Flushing prevents clogs; waiting for one is too late."
             },
             {
               "id": "F",
               "text": "Only at the end of the shift",
               "correct": false,
-              "rationale": "Near miss concept Flushes are tied to feedings and medications, not shifts."
+              "rationale": "Flushes are tied to feedings and medications, not shifts."
             }
           ],
           "answer": [
@@ -8324,19 +8324,19 @@
               "id": "B",
               "text": "Forceful flushing with a 10 mL syringe",
               "correct": false,
-              "rationale": "Near miss concept Force and small syringes can rupture the tube."
+              "rationale": "Force and small syringes can rupture the tube."
             },
             {
               "id": "C",
               "text": "Instilling cola to dissolve the clog",
               "correct": false,
-              "rationale": "Near miss concept Carbonated drinks are avoided; they can worsen clogs."
+              "rationale": "Carbonated drinks are avoided; they can worsen clogs."
             },
             {
               "id": "D",
               "text": "Instilling cranberry juice",
               "correct": false,
-              "rationale": "Near miss concept Juice is avoided; acid can curdle formula."
+              "rationale": "Juice is avoided; acid can curdle formula."
             }
           ],
           "answer": "A",
@@ -8375,13 +8375,13 @@
               "id": "D",
               "text": "Changes in the color of the hair over the past several weeks",
               "correct": false,
-              "rationale": "Accurate but inert data Hair color is not a tolerance measure."
+              "rationale": "Hair color is not a tolerance measure."
             },
             {
               "id": "E",
               "text": "Eye color",
               "correct": false,
-              "rationale": "Accurate but inert data Eye color does not change with feeding."
+              "rationale": "Eye color does not change with feeding."
             },
             {
               "id": "F",
@@ -8413,7 +8413,7 @@
               "id": "A",
               "text": "It reliably predicts aspiration on its own",
               "correct": false,
-              "rationale": "Near miss concept Residual volume alone does not reliably predict aspiration."
+              "rationale": "Residual volume alone does not reliably predict aspiration."
             },
             {
               "id": "B",
@@ -8425,13 +8425,13 @@
               "id": "C",
               "text": "It must be checked every hour in every patient",
               "correct": false,
-              "rationale": "Absolute language Checking follows facility policy, not a universal rule."
+              "rationale": "Checking follows facility policy, not a universal rule."
             },
             {
               "id": "D",
               "text": "A high value always means the feeding should stop permanently",
               "correct": false,
-              "rationale": "Absolute language Always and permanently overstate it."
+              "rationale": "Always and permanently overstate it."
             }
           ],
           "answer": "B",
@@ -8458,19 +8458,19 @@
               "id": "B",
               "text": "An allergic reaction to a protein in the formula after the first feeding",
               "correct": false,
-              "rationale": "Near miss concept That is an allergy."
+              "rationale": "That is an allergy."
             },
             {
               "id": "C",
               "text": "A clogged tube from thick formula",
               "correct": false,
-              "rationale": "Near miss concept That is a mechanical problem."
+              "rationale": "That is a mechanical problem."
             },
             {
               "id": "D",
               "text": "Diarrhea from formula given too cold",
               "correct": false,
-              "rationale": "Near miss concept That is a feeding tolerance issue."
+              "rationale": "That is a feeding tolerance issue."
             }
           ],
           "answer": "A",
@@ -8498,19 +8498,19 @@
               "id": "B",
               "text": "Flush the tube with 30 mL of water",
               "correct": false,
-              "rationale": "Near miss concept More fluid worsens aspiration."
+              "rationale": "More fluid worsens aspiration."
             },
             {
               "id": "C",
               "text": "Lower the head of the bed to rest the patient",
               "correct": false,
-              "rationale": "Near miss concept Lowering the head increases aspiration."
+              "rationale": "Lowering the head increases aspiration."
             },
             {
               "id": "D",
               "text": "Check the gastric residual volume",
               "correct": false,
-              "rationale": "Correct but premature Residual checks can wait; the airway cannot."
+              "rationale": "Residual checks can wait; the airway cannot."
             }
           ],
           "answer": "A",
@@ -8532,13 +8532,13 @@
               "id": "A",
               "text": "Retape the tube and start the feeding",
               "correct": false,
-              "rationale": "Near miss concept Retaping does not confirm placement."
+              "rationale": "Retaping does not confirm placement."
             },
             {
               "id": "B",
               "text": "Push the tube back to the original mark and feed",
               "correct": false,
-              "rationale": "Near miss concept Advancing blindly can send the tube into the airway."
+              "rationale": "Advancing blindly can send the tube into the airway."
             },
             {
               "id": "C",
@@ -8550,7 +8550,7 @@
               "id": "D",
               "text": "Give the feeding slowly to test tolerance",
               "correct": false,
-              "rationale": "Near miss concept Feeding a possibly displaced tube risks aspiration."
+              "rationale": "Feeding a possibly displaced tube risks aspiration."
             }
           ],
           "answer": "C",
@@ -8572,13 +8572,13 @@
               "id": "A",
               "text": "Nothing, since diarrhea is expected with tube feeding",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Diarrhea is not expected and needs a cause."
+              "rationale": "Diarrhea is not expected and needs a cause."
             },
             {
               "id": "B",
               "text": "Only whether the formula rate is too slow",
               "correct": false,
-              "rationale": "Near miss concept Rate alone is not the only cause."
+              "rationale": "Rate alone is not the only cause."
             },
             {
               "id": "C",
@@ -8590,7 +8590,7 @@
               "id": "D",
               "text": "Only whether the tube is in the jejunum",
               "correct": false,
-              "rationale": "Near miss concept Tube position is one factor among many."
+              "rationale": "Tube position is one factor among many."
             }
           ],
           "answer": "C",
@@ -8612,13 +8612,13 @@
               "id": "A",
               "text": "Refrigerate it and restart later",
               "correct": false,
-              "rationale": "Near miss concept Opened formula past its hang time is not reused."
+              "rationale": "Opened formula past its hang time is not reused."
             },
             {
               "id": "B",
               "text": "Continue until the bag is empty",
               "correct": false,
-              "rationale": "Near miss concept Formula past its hang time can grow bacteria."
+              "rationale": "Formula past its hang time can grow bacteria."
             },
             {
               "id": "C",
@@ -8630,7 +8630,7 @@
               "id": "D",
               "text": "Add fresh formula to the remaining amount",
               "correct": false,
-              "rationale": "Near miss concept Mixing old and new spreads contamination."
+              "rationale": "Mixing old and new spreads contamination."
             }
           ],
           "answer": "C",
@@ -8758,19 +8758,19 @@
               "id": "A",
               "text": "The oxygen tank will run out faster",
               "correct": false,
-              "rationale": "Near miss concept Lower flow uses less oxygen, not more."
+              "rationale": "Lower flow uses less oxygen, not more."
             },
             {
               "id": "B",
               "text": "The patient will not be able to speak",
               "correct": false,
-              "rationale": "Near miss concept Flow does not affect speech."
+              "rationale": "Flow does not affect speech."
             },
             {
               "id": "C",
               "text": "The mask will not stay on the face",
               "correct": false,
-              "rationale": "Near miss concept Fit does not depend on flow."
+              "rationale": "Fit does not depend on flow."
             },
             {
               "id": "D",
@@ -8797,13 +8797,13 @@
               "id": "A",
               "text": "Remove the one way valves",
               "correct": false,
-              "rationale": "Near miss concept The valves keep exhaled air out of the bag."
+              "rationale": "The valves keep exhaled air out of the bag."
             },
             {
               "id": "B",
               "text": "Humidify the oxygen first",
               "correct": false,
-              "rationale": "Near miss concept Humidification is not the required first step."
+              "rationale": "Humidification is not the required first step."
             },
             {
               "id": "C",
@@ -8815,7 +8815,7 @@
               "id": "D",
               "text": "Set the flow to 5 L/min",
               "correct": false,
-              "rationale": "Near miss concept A nonrebreather runs at 10 to 15 L/min."
+              "rationale": "A nonrebreather runs at 10 to 15 L/min."
             }
           ],
           "answer": "C",
@@ -8836,13 +8836,13 @@
               "id": "A",
               "text": "FiO2 cannot change at all once the device has been applied to the patient",
               "correct": false,
-              "rationale": "Near miss concept FiO2 varies with breathing pattern and fit."
+              "rationale": "FiO2 varies with breathing pattern and fit."
             },
             {
               "id": "B",
               "text": "Flow and FiO2 are always the same number",
               "correct": false,
-              "rationale": "Absolute language Flow (L/min) and FiO2 (%) are different measures."
+              "rationale": "Flow (L/min) and FiO2 (%) are different measures."
             },
             {
               "id": "C",
@@ -8854,7 +8854,7 @@
               "id": "D",
               "text": "Raising flow always doubles the FiO2",
               "correct": false,
-              "rationale": "Absolute language There is no fixed doubling."
+              "rationale": "There is no fixed doubling."
             }
           ],
           "answer": "C",
@@ -8875,7 +8875,7 @@
               "id": "A",
               "text": "Use it for patients who need a high concentration of oxygen",
               "correct": false,
-              "rationale": "Near miss concept A cannula is for low levels of supplemental oxygen."
+              "rationale": "A cannula is for low levels of supplemental oxygen."
             },
             {
               "id": "B",
@@ -8893,7 +8893,7 @@
               "id": "D",
               "text": "Set the flow at 10 L/min for most patients",
               "correct": false,
-              "rationale": "Near miss concept A nasal cannula runs at 1 to 6 L/min."
+              "rationale": "A nasal cannula runs at 1 to 6 L/min."
             },
             {
               "id": "E",
@@ -9024,13 +9024,13 @@
               "id": "A",
               "text": "That the flow stays below 5 L/min",
               "correct": false,
-              "rationale": "Near miss concept High flow runs up to about 60 L/min."
+              "rationale": "High flow runs up to about 60 L/min."
             },
             {
               "id": "B",
               "text": "Whether the patient can blow out a candle",
               "correct": false,
-              "rationale": "Near miss concept That is not a monitoring step."
+              "rationale": "That is not a monitoring step."
             },
             {
               "id": "C",
@@ -9042,7 +9042,7 @@
               "id": "D",
               "text": "Whether the reservoir bag is inflated",
               "correct": false,
-              "rationale": "Near miss concept There is no reservoir bag on high flow nasal cannula."
+              "rationale": "There is no reservoir bag on high flow nasal cannula."
             }
           ],
           "answer": "C",
@@ -9064,7 +9064,7 @@
               "id": "A",
               "text": "Increase the cannula to 10 L/min",
               "correct": false,
-              "rationale": "Near miss concept A cannula above 6 L/min adds little and dries the mucosa."
+              "rationale": "A cannula above 6 L/min adds little and dries the mucosa."
             },
             {
               "id": "B",
@@ -9076,13 +9076,13 @@
               "id": "C",
               "text": "Change to a simple face mask at 4 L/min so the patient feels less closed in",
               "correct": false,
-              "rationale": "Near miss concept A simple mask below 5 L/min causes rebreathing and gives less oxygen."
+              "rationale": "A simple mask below 5 L/min causes rebreathing and gives less oxygen."
             },
             {
               "id": "D",
               "text": "Recheck the SpO2 in 30 minutes",
               "correct": false,
-              "rationale": "Correct but premature Waiting 30 minutes with this distress is unsafe."
+              "rationale": "Waiting 30 minutes with this distress is unsafe."
             }
           ],
           "answer": "B",
@@ -9104,7 +9104,7 @@
               "id": "A",
               "text": "Leave it as it is, since the SpO2 is 93% and the patient looks comfortable",
               "correct": false,
-              "rationale": "Near miss concept Low flow lets carbon dioxide build up even if SpO2 looks acceptable."
+              "rationale": "Low flow lets carbon dioxide build up even if SpO2 looks acceptable."
             },
             {
               "id": "B",
@@ -9116,13 +9116,13 @@
               "id": "C",
               "text": "Turn the flow off to rest the patient",
               "correct": false,
-              "rationale": "Near miss concept Turning it off removes prescribed oxygen."
+              "rationale": "Turning it off removes prescribed oxygen."
             },
             {
               "id": "D",
               "text": "Switch the patient to room air and recheck the saturation again later",
               "correct": false,
-              "rationale": "Outside the nurse's scope Removing ordered oxygen is not the nurse's decision."
+              "rationale": "Removing ordered oxygen is not the nurse's decision."
             }
           ],
           "answer": "B",
@@ -9144,19 +9144,19 @@
               "id": "A",
               "text": "Remove the reservoir bag so the patient can breathe more easily",
               "correct": false,
-              "rationale": "Near miss concept Without the bag the device cannot deliver high concentration."
+              "rationale": "Without the bag the device cannot deliver high concentration."
             },
             {
               "id": "B",
               "text": "Lower the flow to 6 L/min",
               "correct": false,
-              "rationale": "Near miss concept Lower flow empties the bag further."
+              "rationale": "Lower flow empties the bag further."
             },
             {
               "id": "C",
               "text": "Switch to a nasal cannula",
               "correct": false,
-              "rationale": "Near miss concept A cannula gives much less oxygen."
+              "rationale": "A cannula gives much less oxygen."
             },
             {
               "id": "D",
@@ -9184,13 +9184,13 @@
               "id": "A",
               "text": "Document it only at discharge",
               "correct": false,
-              "rationale": "Documenting instead of acting Skin changes are addressed and documented now."
+              "rationale": "Skin changes are addressed and documented now."
             },
             {
               "id": "B",
               "text": "Remove the cannula for the rest of the shift",
               "correct": false,
-              "rationale": "Outside the nurse's scope Removing ordered oxygen is not appropriate."
+              "rationale": "Removing ordered oxygen is not appropriate."
             },
             {
               "id": "C",
@@ -9202,7 +9202,7 @@
               "id": "D",
               "text": "Tighten the tubing to stop it moving",
               "correct": false,
-              "rationale": "Near miss concept Tightening increases pressure."
+              "rationale": "Tightening increases pressure."
             }
           ],
           "answer": "C",
@@ -9330,19 +9330,19 @@
               "id": "A",
               "text": "A patient who is mouth breathing",
               "correct": false,
-              "rationale": "Near miss concept Mouth breathing rules out an oral reading, not a rectal one."
+              "rationale": "Mouth breathing rules out an oral reading, not a rectal one."
             },
             {
               "id": "B",
               "text": "A patient with a cold drink 5 minutes ago",
               "correct": false,
-              "rationale": "Near miss concept Recent drinks affect oral readings."
+              "rationale": "Recent drinks affect oral readings."
             },
             {
               "id": "C",
               "text": "A patient who is confused",
               "correct": false,
-              "rationale": "Near miss concept Confusion is not a contraindication to a rectal reading."
+              "rationale": "Confusion is not a contraindication to a rectal reading."
             },
             {
               "id": "D",
@@ -9423,7 +9423,7 @@
               "id": "C",
               "text": "A patient with cold fingers who needs SpO2",
               "correct": false,
-              "rationale": "Near miss concept That is an SpO2 problem, not a pulse site question."
+              "rationale": "That is an SpO2 problem, not a pulse site question."
             },
             {
               "id": "D",
@@ -9435,13 +9435,13 @@
               "id": "E",
               "text": "Checking circulation in the foot",
               "correct": false,
-              "rationale": "Near miss concept Circulation to the foot is checked with pedal pulses."
+              "rationale": "Circulation to the foot is checked with pedal pulses."
             },
             {
               "id": "F",
               "text": "A healthy adult with a regular radial pulse",
               "correct": false,
-              "rationale": "Near miss concept A radial pulse is acceptable for a regular rhythm."
+              "rationale": "A radial pulse is acceptable for a regular rhythm."
             }
           ],
           "answer": [
@@ -9466,7 +9466,7 @@
               "id": "A",
               "text": "Recheck at the next routine vital signs only",
               "correct": false,
-              "rationale": "Correct but premature A possible perfusion problem needs assessment now."
+              "rationale": "A possible perfusion problem needs assessment now."
             },
             {
               "id": "B",
@@ -9490,7 +9490,7 @@
               "id": "E",
               "text": "Document it as normal",
               "correct": false,
-              "rationale": "Near miss concept A weak, unequal pulse is not normal."
+              "rationale": "A weak, unequal pulse is not normal."
             },
             {
               "id": "F",
@@ -9617,19 +9617,19 @@
               "id": "B",
               "text": "Clubbing of the fingers",
               "correct": false,
-              "rationale": "Near miss concept Clubbing is a chronic sign, not an early acute one."
+              "rationale": "Clubbing is a chronic sign, not an early acute one."
             },
             {
               "id": "C",
               "text": "Bradycardia",
               "correct": false,
-              "rationale": "Near miss concept Bradycardia is a late, ominous sign."
+              "rationale": "Bradycardia is a late, ominous sign."
             },
             {
               "id": "D",
               "text": "Cyanosis of the lips",
               "correct": false,
-              "rationale": "Near miss concept Cyanosis is a late sign."
+              "rationale": "Cyanosis is a late sign."
             }
           ],
           "answer": "A",
@@ -9799,13 +9799,13 @@
               "id": "A",
               "text": "The dominant arm with no restrictions",
               "correct": false,
-              "rationale": "Near miss concept Dominance alone does not rule out an arm."
+              "rationale": "Dominance alone does not rule out an arm."
             },
             {
               "id": "B",
               "text": "An uninjured arm without devices",
               "correct": false,
-              "rationale": "Near miss concept An uninjured arm without devices is appropriate."
+              "rationale": "An uninjured arm without devices is appropriate."
             },
             {
               "id": "C",
@@ -9861,7 +9861,7 @@
               "id": "B",
               "text": "A warm, still finger",
               "correct": false,
-              "rationale": "Near miss concept Warm, still fingers give the best readings."
+              "rationale": "Warm, still fingers give the best readings."
             },
             {
               "id": "C",
@@ -9879,7 +9879,7 @@
               "id": "E",
               "text": "Clean, dry skin",
               "correct": false,
-              "rationale": "Near miss concept Clean, dry skin does not interfere."
+              "rationale": "Clean, dry skin does not interfere."
             },
             {
               "id": "F",
@@ -9969,19 +9969,19 @@
               "id": "A",
               "text": "Temperature rising and respirations falling",
               "correct": false,
-              "rationale": "Near miss concept Rising temperature usually raises respirations."
+              "rationale": "Rising temperature usually raises respirations."
             },
             {
               "id": "B",
               "text": "SpO2 rising and pain falling",
               "correct": false,
-              "rationale": "Near miss concept Those suggest improvement."
+              "rationale": "Those suggest improvement."
             },
             {
               "id": "C",
               "text": "Heart rate falling and blood pressure rising",
               "correct": false,
-              "rationale": "Near miss concept That pattern suggests other problems, such as rising intracranial pressure."
+              "rationale": "That pattern suggests other problems, such as rising intracranial pressure."
             },
             {
               "id": "D",
@@ -10008,19 +10008,19 @@
               "id": "A",
               "text": "Only if the patient reports continued pain",
               "correct": false,
-              "rationale": "Near miss concept Makes evaluation conditional on the patient initiating it."
+              "rationale": "Makes evaluation conditional on the patient initiating it."
             },
             {
               "id": "B",
               "text": "At 1600 with the next set of vital signs",
               "correct": false,
-              "rationale": "Task completion as outcome Attaches reassessment to a routine rather than to the drug."
+              "rationale": "Attaches reassessment to a routine rather than to the drug."
             },
             {
               "id": "C",
               "text": "Between 1415 and 1430",
               "correct": false,
-              "rationale": "Near miss concept The intravenous window applied to an oral dose."
+              "rationale": "The intravenous window applied to an oral dose."
             },
             {
               "id": "D",
@@ -10065,13 +10065,13 @@
               "id": "D",
               "text": "Serum opioid levels every shift",
               "correct": false,
-              "rationale": "Accurate but inert data Not standard monitoring; the clinical assessment is what guides care."
+              "rationale": "Not standard monitoring; the clinical assessment is what guides care."
             },
             {
               "id": "E",
               "text": "Liver enzymes before every dose",
               "correct": false,
-              "rationale": "Accurate but inert data Relevant in specific circumstances, not before each dose."
+              "rationale": "Relevant in specific circumstances, not before each dose."
             },
             {
               "id": "F",
@@ -10103,13 +10103,13 @@
               "id": "A",
               "text": "Quality",
               "correct": false,
-              "rationale": "Near miss concept Would ask what the pain feels like."
+              "rationale": "Quality asks what the pain feels like. This question asks what triggers and relieves it, which is provocation and palliation."
             },
             {
               "id": "B",
               "text": "Region and radiation",
               "correct": false,
-              "rationale": "Near miss concept Would ask where it is and where it travels."
+              "rationale": "Would ask where it is and where it travels."
             },
             {
               "id": "C",
@@ -10121,7 +10121,7 @@
               "id": "D",
               "text": "Timing",
               "correct": false,
-              "rationale": "Near miss concept Would ask when it started and how long it lasts."
+              "rationale": "Would ask when it started and how long it lasts."
             }
           ],
           "answer": "C",
@@ -10148,19 +10148,19 @@
               "id": "B",
               "text": "The opioid dose is inadequate and should be increased",
               "correct": false,
-              "rationale": "Near miss concept Escalates a drug class that does not match the mechanism."
+              "rationale": "Escalates a drug class that does not match the mechanism."
             },
             {
               "id": "C",
               "text": "Pain that is worse at night usually indicates a psychological component",
               "correct": false,
-              "rationale": "Label instead of mechanism A label in place of a mechanism; nocturnal worsening is typical of neuropathy."
+              "rationale": "A label in place of a mechanism; nocturnal worsening is typical of neuropathy."
             },
             {
               "id": "D",
               "text": "Burning pain in both feet is an expected finding and does not require treatment",
               "correct": false,
-              "rationale": "Expected finding offered as a problem Normalizes a treatable symptom."
+              "rationale": "Burning foot pain is a treatable symptom, and calling it expected leaves it untreated."
             }
           ],
           "answer": "A",
@@ -10181,7 +10181,7 @@
               "id": "A",
               "text": "Withholding analgesia until the patient demonstrates the techniques",
               "correct": false,
-              "rationale": "Near miss concept Turns a comfort measure into a condition for treatment."
+              "rationale": "Turns a comfort measure into a condition for treatment."
             },
             {
               "id": "B",
@@ -10199,7 +10199,7 @@
               "id": "D",
               "text": "Delaying ambulation until the patient is completely pain free",
               "correct": false,
-              "rationale": "Near miss concept Pain free is not the goal; functional is."
+              "rationale": "Pain free is not the goal; functional is."
             },
             {
               "id": "E",
@@ -10244,19 +10244,19 @@
               "id": "B",
               "text": "An improvement in hypertension control",
               "correct": false,
-              "rationale": "Near miss concept A drop with a rising heart rate is a concern, not improvement."
+              "rationale": "A drop with a rising heart rate is a concern, not improvement."
             },
             {
               "id": "C",
               "text": "A measurement error",
               "correct": false,
-              "rationale": "Near miss concept Assume it is real until reassessed."
+              "rationale": "Assume it is real until reassessed."
             },
             {
               "id": "D",
               "text": "A normal reading",
               "correct": false,
-              "rationale": "Near miss concept Normal for the population is not normal for this patient."
+              "rationale": "Normal for the population is not normal for this patient."
             }
           ],
           "answer": "A",
@@ -10278,19 +10278,19 @@
               "id": "A",
               "text": "Notify the rapid response team",
               "correct": false,
-              "rationale": "Correct but premature Nothing suggests an emergency yet."
+              "rationale": "Nothing suggests an emergency yet."
             },
             {
               "id": "B",
               "text": "Document the SpO2 as 84% in the flowsheet right away",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting a likely false reading misleads the team."
+              "rationale": "Documenting a likely false reading misleads the team."
             },
             {
               "id": "C",
               "text": "Apply oxygen at 10 L/min by nonrebreather",
               "correct": false,
-              "rationale": "Correct but premature The patient shows no distress; the reading is likely false."
+              "rationale": "The patient shows no distress; the reading is likely false."
             },
             {
               "id": "D",
@@ -10318,7 +10318,7 @@
               "id": "A",
               "text": "Ask the family to sit with and calm the patient until the restlessness passes",
               "correct": false,
-              "rationale": "Kind but non therapeutic The cause is likely hypoxia, not anxiety."
+              "rationale": "The cause is likely hypoxia, not anxiety."
             },
             {
               "id": "B",
@@ -10330,13 +10330,13 @@
               "id": "C",
               "text": "Give the next scheduled opioid dose early to settle the restlessness and pain",
               "correct": false,
-              "rationale": "Near miss concept More opioid could worsen breathing."
+              "rationale": "More opioid could worsen breathing."
             },
             {
               "id": "D",
               "text": "Recheck in 1 hour",
               "correct": false,
-              "rationale": "Correct but premature Early hypoxia needs action now."
+              "rationale": "Early hypoxia needs action now."
             }
           ],
           "answer": "B",
@@ -10358,19 +10358,19 @@
               "id": "A",
               "text": "A patient whose blood pressure dropped 30 points an hour ago",
               "correct": false,
-              "rationale": "Near miss concept An unstable patient needs the nurse."
+              "rationale": "An unstable patient needs the nurse."
             },
             {
               "id": "B",
               "text": "A patient with new chest pain",
               "correct": false,
-              "rationale": "Near miss concept New chest pain needs the nurse's assessment."
+              "rationale": "New chest pain needs the nurse's assessment."
             },
             {
               "id": "C",
               "text": "A patient who just returned from surgery",
               "correct": false,
-              "rationale": "Near miss concept A fresh postoperative patient needs nursing assessment."
+              "rationale": "A fresh postoperative patient needs nursing assessment."
             },
             {
               "id": "D",
@@ -10397,7 +10397,7 @@
               "id": "A",
               "text": "Document the sedation level and reassess at the next scheduled check",
               "correct": false,
-              "rationale": "Documenting instead of acting Records the warning and waits for the event."
+              "rationale": "Records the warning and waits for the event."
             },
             {
               "id": "B",
@@ -10409,13 +10409,13 @@
               "id": "C",
               "text": "Administer naloxone immediately and then reassess",
               "correct": false,
-              "rationale": "Correct but premature Skips the graded response and strips the analgesia."
+              "rationale": "Skips the graded response and strips the analgesia."
             },
             {
               "id": "D",
               "text": "Continue the current plan, because a respiratory rate of 12 is within normal limits",
               "correct": false,
-              "rationale": "Strength read as deficit Uses a normal number to override an abnormal exam."
+              "rationale": "Uses a normal number to override an abnormal exam."
             }
           ],
           "answer": "B",
@@ -10442,19 +10442,19 @@
               "id": "B",
               "text": "Document that the patient appears comfortable and reassess later",
               "correct": false,
-              "rationale": "Documenting instead of acting Charts the observation and overrides the patient."
+              "rationale": "Charts the observation and overrides the patient."
             },
             {
               "id": "C",
               "text": "Wait until the visitors leave and then reassess the pain",
               "correct": false,
-              "rationale": "Correct but premature Delays treatment for a reason that has nothing to do with the patient."
+              "rationale": "Delays treatment for a reason that has nothing to do with the patient."
             },
             {
               "id": "D",
               "text": "Explain that the patient's behavior does not suggest severe pain and offer repositioning",
               "correct": false,
-              "rationale": "Label instead of mechanism Tells the patient the pain is not what they say it is."
+              "rationale": "Tells the patient the pain is not what they say it is."
             }
           ],
           "answer": "A",
@@ -10476,13 +10476,13 @@
               "id": "A",
               "text": "Give naloxone immediately before anything else",
               "correct": false,
-              "rationale": "Correct but premature Correct drug, second action; the patient needs ventilation now and a titrated dose after."
+              "rationale": "Correct drug, second action; the patient needs ventilation now and a titrated dose after."
             },
             {
               "id": "B",
               "text": "Obtain an arterial blood gas to confirm the problem",
               "correct": false,
-              "rationale": "Documenting instead of acting Confirms what you can already see."
+              "rationale": "Confirms what you can already see."
             },
             {
               "id": "C",
@@ -10494,7 +10494,7 @@
               "id": "D",
               "text": "Hold the next dose and reassess the patient in 15 minutes",
               "correct": false,
-              "rationale": "Near miss concept That is the response to oversedation, not to a rate of 8 with a saturation of 88."
+              "rationale": "That is the response to oversedation, not to a rate of 8 with a saturation of 88."
             }
           ],
           "answer": "C",
@@ -10515,13 +10515,13 @@
               "id": "A",
               "text": "The family member may press it once each hour if the patient's recent pain scores were high",
               "correct": false,
-              "rationale": "Near miss concept Any proxy dosing is unsafe, at any frequency."
+              "rationale": "Any proxy dosing is unsafe, at any frequency."
             },
             {
               "id": "B",
               "text": "That is acceptable as long as the patient has given permission",
               "correct": false,
-              "rationale": "Near miss concept Permission does not restore the safety feature."
+              "rationale": "Permission does not restore the safety feature."
             },
             {
               "id": "C",
@@ -10533,7 +10533,7 @@
               "id": "D",
               "text": "The family member should press it only at night when nurses are less available",
               "correct": false,
-              "rationale": "Near miss concept Night is when respiratory depression is least likely to be noticed."
+              "rationale": "Night is when respiratory depression is least likely to be noticed."
             }
           ],
           "answer": "C",
@@ -10555,19 +10555,19 @@
               "id": "A",
               "text": "Give the dose but note the inconsistency between the reported pain and the observed behavior",
               "correct": false,
-              "rationale": "Near miss concept Gives the drug and writes a note that will prime the next nurse to doubt the patient."
+              "rationale": "Gives the drug and writes a note that will prime the next nurse to doubt the patient."
             },
             {
               "id": "B",
               "text": "Discuss with the provider whether the patient's use of opioids should be reduced",
               "correct": false,
-              "rationale": "Label instead of mechanism Reads normal chronic pain behavior as a reason for suspicion."
+              "rationale": "Reads normal chronic pain behavior as a reason for suspicion."
             },
             {
               "id": "C",
               "text": "Hold the dose and document that the patient appears comfortable",
               "correct": false,
-              "rationale": "Documenting instead of acting Substitutes your observation for the patient's report and withholds an ordered drug."
+              "rationale": "Substitutes your observation for the patient's report and withholds an ordered drug."
             },
             {
               "id": "D",
@@ -10607,7 +10607,7 @@
               "id": "B",
               "text": "A guess at the patient's discharge date",
               "correct": false,
-              "rationale": "Near miss concept Discharge planning starts at admission, but a guess is not an assessment component."
+              "rationale": "Discharge planning starts at admission, but a guess is not an assessment component."
             },
             {
               "id": "C",
@@ -10619,7 +10619,7 @@
               "id": "D",
               "text": "A medical diagnosis made by the nurse",
               "correct": false,
-              "rationale": "Outside the nurse's scope Nurses do not make medical diagnoses."
+              "rationale": "Nurses do not make medical diagnoses."
             },
             {
               "id": "E",
@@ -10694,7 +10694,7 @@
               "id": "A",
               "text": "The stethoscope must warm up first",
               "correct": false,
-              "rationale": "Near miss concept Warming the stethoscope is good practice but not the reason."
+              "rationale": "Warming the stethoscope is not the reason; palpation and percussion can change bowel sounds."
             },
             {
               "id": "B",
@@ -10706,13 +10706,13 @@
               "id": "C",
               "text": "Auscultation is faster than palpation",
               "correct": false,
-              "rationale": "Near miss concept Speed is not the reason."
+              "rationale": "Speed is not the reason."
             },
             {
               "id": "D",
               "text": "Palpation is too painful to do first",
               "correct": false,
-              "rationale": "Near miss concept Pain is not the reason for the order."
+              "rationale": "Pain is not the reason for the order."
             }
           ],
           "answer": "B",
@@ -10798,7 +10798,7 @@
               "id": "A",
               "text": "Auscultation of bowel sounds",
               "correct": false,
-              "rationale": "Near miss concept Bowel sounds belong to the abdominal assessment."
+              "rationale": "Bowel sounds belong to the abdominal assessment, not the general survey."
             },
             {
               "id": "B",
@@ -10816,7 +10816,7 @@
               "id": "D",
               "text": "A full neurologic reflex exam",
               "correct": false,
-              "rationale": "Near miss concept Reflexes belong to the detailed neuro exam."
+              "rationale": "Reflexes belong to the detailed neuro exam."
             },
             {
               "id": "E",
@@ -11069,13 +11069,13 @@
               "id": "A",
               "text": "Blood filling the atria",
               "correct": false,
-              "rationale": "Near miss concept Atrial filling does not make S1."
+              "rationale": "Atrial filling does not make S1."
             },
             {
               "id": "B",
               "text": "Opening of the aortic valve",
               "correct": false,
-              "rationale": "Near miss concept Valve opening is normally silent."
+              "rationale": "Valve opening is normally silent."
             },
             {
               "id": "C",
@@ -11087,7 +11087,7 @@
               "id": "D",
               "text": "Closure of the aortic and pulmonic valves",
               "correct": false,
-              "rationale": "Near miss concept That is S2."
+              "rationale": "That is S2."
             }
           ],
           "answer": "C",
@@ -11158,13 +11158,13 @@
               "id": "A",
               "text": "Behind the knee",
               "correct": false,
-              "rationale": "Near miss concept That is the popliteal pulse."
+              "rationale": "That is the popliteal pulse."
             },
             {
               "id": "B",
               "text": "On the outer side of the heel near the sole of the foot",
               "correct": false,
-              "rationale": "Near miss concept There is no standard pulse site there."
+              "rationale": "There is no standard pulse site there."
             },
             {
               "id": "C",
@@ -11176,7 +11176,7 @@
               "id": "D",
               "text": "Behind the bony bump of the inner ankle bone",
               "correct": false,
-              "rationale": "Near miss concept That is the posterior tibial pulse."
+              "rationale": "That is the posterior tibial pulse."
             }
           ],
           "answer": "C",
@@ -11209,7 +11209,7 @@
               "id": "C",
               "text": "Ask a family member to interpret medical questions",
               "correct": false,
-              "rationale": "Near miss concept Family interpreters can omit or change information and breach privacy."
+              "rationale": "Family interpreters can omit or change information and breach privacy."
             },
             {
               "id": "D",
@@ -11227,7 +11227,7 @@
               "id": "F",
               "text": "Expose the whole body at once to save time",
               "correct": false,
-              "rationale": "Near miss concept Exposing only the area being examined protects privacy."
+              "rationale": "Exposing only the area being examined protects privacy."
             }
           ],
           "answer": [
@@ -11254,7 +11254,7 @@
               "id": "A",
               "text": "Continue the assessment in order to be thorough",
               "correct": false,
-              "rationale": "Near miss concept Acute distress takes priority over a full exam."
+              "rationale": "Acute distress takes priority over a full exam."
             },
             {
               "id": "B",
@@ -11266,13 +11266,13 @@
               "id": "C",
               "text": "Complete the nursing history first so the data is in order",
               "correct": false,
-              "rationale": "Near miss concept History can wait until the patient is stable."
+              "rationale": "History can wait until the patient is stable."
             },
             {
               "id": "D",
               "text": "Document the finding and return later",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting delays care."
+              "rationale": "Documenting delays care."
             }
           ],
           "answer": "B",
@@ -11294,13 +11294,13 @@
               "id": "A",
               "text": "Recheck at the next scheduled assessment",
               "correct": false,
-              "rationale": "Correct but premature Waiting risks airway closure."
+              "rationale": "Waiting risks airway closure."
             },
             {
               "id": "B",
               "text": "Document normal bronchial sounds",
               "correct": false,
-              "rationale": "Near miss concept This is stridor, not a normal bronchial sound."
+              "rationale": "This is stridor, not a normal bronchial sound."
             },
             {
               "id": "C",
@@ -11312,7 +11312,7 @@
               "id": "D",
               "text": "Ask the patient to cough and then recheck the sound again",
               "correct": false,
-              "rationale": "Correct but premature Coughing does not resolve upper airway narrowing."
+              "rationale": "Coughing does not resolve upper airway narrowing."
             }
           ],
           "answer": "C",
@@ -11334,7 +11334,7 @@
               "id": "A",
               "text": "Crackles from fluid that has collected in the alveoli",
               "correct": false,
-              "rationale": "Near miss concept Crackles do not clear with coughing."
+              "rationale": "Crackles do not clear with coughing."
             },
             {
               "id": "B",
@@ -11346,13 +11346,13 @@
               "id": "C",
               "text": "Pleural friction rub",
               "correct": false,
-              "rationale": "Near miss concept A friction rub does not clear with coughing."
+              "rationale": "A friction rub does not clear with coughing."
             },
             {
               "id": "D",
               "text": "Stridor",
               "correct": false,
-              "rationale": "Near miss concept Stridor is a high pitched upper airway sound."
+              "rationale": "Stridor is a high pitched upper airway sound."
             }
           ],
           "answer": "B",
@@ -11380,19 +11380,19 @@
               "id": "B",
               "text": "Record that no history is available",
               "correct": false,
-              "rationale": "Documenting instead of acting Other sources are available."
+              "rationale": "Other sources are available."
             },
             {
               "id": "C",
               "text": "Wait until the patient is clear enough to answer the questions",
               "correct": false,
-              "rationale": "Correct but premature Care cannot wait for an uncertain recovery."
+              "rationale": "Care cannot wait for an uncertain recovery."
             },
             {
               "id": "D",
               "text": "Skip the history and complete it at discharge",
               "correct": false,
-              "rationale": "Near miss concept The history is needed now to plan care."
+              "rationale": "The history is needed now to plan care."
             }
           ],
           "answer": "A",
@@ -11426,19 +11426,19 @@
               "id": "B",
               "text": "Whichever hand is dominant",
               "correct": false,
-              "rationale": "Near miss concept Dominance does not decide the side."
+              "rationale": "Dominance does not decide the side."
             },
             {
               "id": "C",
               "text": "Alternating sides each day",
               "correct": false,
-              "rationale": "Near miss concept Alternating gives inconsistent support."
+              "rationale": "Alternating gives inconsistent support."
             },
             {
               "id": "D",
               "text": "The right side",
               "correct": false,
-              "rationale": "Near miss concept Holding it on the weak side does not widen the base on the side that needs it."
+              "rationale": "Holding it on the weak side does not widen the base on the side that needs it."
             }
           ],
           "answer": "A",
@@ -11459,7 +11459,7 @@
               "id": "A",
               "text": "Far behind, to give the patient space",
               "correct": false,
-              "rationale": "Near miss concept Too far away to catch a fall."
+              "rationale": "Too far away to catch a fall."
             },
             {
               "id": "B",
@@ -11471,13 +11471,13 @@
               "id": "C",
               "text": "On the right side, next to the cane",
               "correct": false,
-              "rationale": "Near miss concept The cane already supports the strong side."
+              "rationale": "The cane already supports the strong side."
             },
             {
               "id": "D",
               "text": "Directly in front, walking backward",
               "correct": false,
-              "rationale": "Near miss concept Walking backward is unsafe for the nurse and patient."
+              "rationale": "Walking backward is unsafe for the nurse and patient."
             }
           ],
           "answer": "B",
@@ -11619,7 +11619,7 @@
               "id": "B",
               "text": "Pad pressed firmly into the armpit",
               "correct": false,
-              "rationale": "Near miss concept Pressure in the axilla injures nerves and vessels."
+              "rationale": "Pressure in the axilla injures nerves and vessels."
             },
             {
               "id": "C",
@@ -11637,7 +11637,7 @@
               "id": "E",
               "text": "Weight supported through the axilla",
               "correct": false,
-              "rationale": "Near miss concept Weight goes through the hands, never the armpits."
+              "rationale": "Weight goes through the hands, never the armpits."
             },
             {
               "id": "F",
@@ -11675,19 +11675,19 @@
               "id": "B",
               "text": "Lift the walker up off the floor and over the head when turning around",
               "correct": false,
-              "rationale": "Near miss concept Lifting it overhead is unsafe."
+              "rationale": "Lifting it overhead is unsafe."
             },
             {
               "id": "C",
               "text": "Push the walker far ahead before stepping",
               "correct": false,
-              "rationale": "Near miss concept Reaching far ahead shifts balance forward and invites a fall."
+              "rationale": "Reaching far ahead shifts balance forward and invites a fall."
             },
             {
               "id": "D",
               "text": "Lean on the walker with the elbows locked straight",
               "correct": false,
-              "rationale": "Near miss concept Elbows are flexed 15 to 30 degrees."
+              "rationale": "Elbows are flexed 15 to 30 degrees."
             }
           ],
           "answer": "A",
@@ -11732,7 +11732,7 @@
               "id": "E",
               "text": "Walk the patient in socks for better grip",
               "correct": false,
-              "rationale": "Near miss concept Socks are slippery; nonskid footwear is needed."
+              "rationale": "Socks are slippery; nonskid footwear is needed."
             },
             {
               "id": "F",
@@ -11783,7 +11783,7 @@
               "id": "D",
               "text": "Steady gait and normal color",
               "correct": false,
-              "rationale": "Near miss concept A steady gait and normal color mean the patient is tolerating it."
+              "rationale": "A steady gait and normal color mean the patient is tolerating it."
             },
             {
               "id": "E",
@@ -11872,7 +11872,7 @@
               "id": "A",
               "text": "Hurry the patient back to bed",
               "correct": false,
-              "rationale": "Near miss concept Continuing to walk risks a fall."
+              "rationale": "Continuing to walk risks a fall."
             },
             {
               "id": "B",
@@ -11884,13 +11884,13 @@
               "id": "C",
               "text": "Leave the patient standing and go to get a wheelchair from the hall",
               "correct": false,
-              "rationale": "Near miss concept Leaving the patient alone is unsafe."
+              "rationale": "Leaving the patient alone is unsafe."
             },
             {
               "id": "D",
               "text": "Take a full set of vital signs while standing",
               "correct": false,
-              "rationale": "Correct but premature Assessment comes after the patient is safely down."
+              "rationale": "Assessment comes after the patient is safely down."
             }
           ],
           "answer": "B",
@@ -11912,13 +11912,13 @@
               "id": "A",
               "text": "How many steps the patient takes each day",
               "correct": false,
-              "rationale": "Accurate but inert data Step count does not explain numbness."
+              "rationale": "Step count does not explain numbness."
             },
             {
               "id": "B",
               "text": "Whether the patient drinks enough water",
               "correct": false,
-              "rationale": "Accurate but inert data Hydration does not explain this."
+              "rationale": "Hydration does not explain this."
             },
             {
               "id": "C",
@@ -11930,7 +11930,7 @@
               "id": "D",
               "text": "Whether the crutches are the right color and style for the patient's preference",
               "correct": false,
-              "rationale": "Accurate but inert data Color is irrelevant."
+              "rationale": "Color is irrelevant."
             }
           ],
           "answer": "C",
@@ -11952,7 +11952,7 @@
               "id": "A",
               "text": "The first time out of bed, including the assessment of tolerance",
               "correct": false,
-              "rationale": "Near miss concept The first ambulation after surgery needs the nurse's assessment."
+              "rationale": "The first ambulation after surgery needs the nurse's assessment."
             },
             {
               "id": "B",
@@ -11964,13 +11964,13 @@
               "id": "C",
               "text": "Choosing the patient's assistive device and fitting it to the right height for walking",
               "correct": false,
-              "rationale": "Outside the nurse's scope Device selection belongs to physical therapy."
+              "rationale": "Device selection belongs to physical therapy."
             },
             {
               "id": "D",
               "text": "Teaching the patient a new crutch gait",
               "correct": false,
-              "rationale": "Outside the nurse's scope Gait training belongs to physical therapy, with nurse reinforcement."
+              "rationale": "Gait training belongs to physical therapy, with nurse reinforcement."
             }
           ],
           "answer": "B",
@@ -11992,7 +11992,7 @@
               "id": "A",
               "text": "Praise the patient for using the cane",
               "correct": false,
-              "rationale": "Kind but non therapeutic Praise reinforces an unsafe technique."
+              "rationale": "Praise reinforces an unsafe technique."
             },
             {
               "id": "B",
@@ -12004,13 +12004,13 @@
               "id": "C",
               "text": "Take the cane away and have the patient use a walker for safety",
               "correct": false,
-              "rationale": "Outside the nurse's scope Changing devices is a physical therapy decision."
+              "rationale": "Changing devices is a physical therapy decision."
             },
             {
               "id": "D",
               "text": "Document that the patient walks independently",
               "correct": false,
-              "rationale": "Documenting instead of acting Documenting does not correct the error."
+              "rationale": "Documenting does not correct the error."
             }
           ],
           "answer": "B",
@@ -12056,13 +12056,13 @@
               "id": "D",
               "text": "Scrub firmly to remove dead skin",
               "correct": false,
-              "rationale": "Near miss concept Excessive force and friction damage skin."
+              "rationale": "Excessive force and friction damage skin."
             },
             {
               "id": "E",
               "text": "Use hot water to improve circulation",
               "correct": false,
-              "rationale": "Near miss concept Hot water dries and can burn the skin."
+              "rationale": "Hot water dries and can burn the skin."
             },
             {
               "id": "F",
@@ -12094,7 +12094,7 @@
               "id": "A",
               "text": "It replaces hand hygiene for the staff caring for that patient",
               "correct": false,
-              "rationale": "Near miss concept Nothing replaces staff hand hygiene."
+              "rationale": "Nothing replaces staff hand hygiene."
             },
             {
               "id": "B",
@@ -12106,13 +12106,13 @@
               "id": "C",
               "text": "It moisturizes dry, aging skin",
               "correct": false,
-              "rationale": "Near miss concept It is an antiseptic, not a moisturizer."
+              "rationale": "It is an antiseptic, not a moisturizer."
             },
             {
               "id": "D",
               "text": "It treats fungal skin infections",
               "correct": false,
-              "rationale": "Near miss concept It is not a treatment for fungal infections."
+              "rationale": "It is not a treatment for fungal infections."
             }
           ],
           "answer": "B",
@@ -12133,13 +12133,13 @@
               "id": "A",
               "text": "No bath until the patient feels stronger",
               "correct": false,
-              "rationale": "Near miss concept Hygiene is still needed for skin integrity and comfort."
+              "rationale": "Hygiene is still needed for skin integrity and comfort."
             },
             {
               "id": "B",
               "text": "A complete bed bath done quickly",
               "correct": false,
-              "rationale": "Near miss concept A complete bath may exhaust the patient even when rushed."
+              "rationale": "A complete bath may exhaust the patient even when rushed."
             },
             {
               "id": "C",
@@ -12151,7 +12151,7 @@
               "id": "D",
               "text": "A shower with the patient standing",
               "correct": false,
-              "rationale": "Near miss concept Standing increases energy demand and fall risk."
+              "rationale": "Standing increases energy demand and fall risk."
             }
           ],
           "answer": "C",
@@ -12261,7 +12261,7 @@
               "id": "A",
               "text": "A straight razor",
               "correct": false,
-              "rationale": "Near miss concept A straight razor has the highest cut risk."
+              "rationale": "A straight razor has the highest cut risk."
             },
             {
               "id": "B",
@@ -12273,13 +12273,13 @@
               "id": "C",
               "text": "Any razor, if the nurse is careful",
               "correct": false,
-              "rationale": "Near miss concept Care does not remove the risk of a blade cut."
+              "rationale": "Care does not remove the risk of a blade cut."
             },
             {
               "id": "D",
               "text": "A disposable safety razor",
               "correct": false,
-              "rationale": "Near miss concept Blades can nick the skin and cause bleeding."
+              "rationale": "Blades can nick the skin and cause bleeding."
             }
           ],
           "answer": "B",
@@ -12300,7 +12300,7 @@
               "id": "A",
               "text": "A patient admitted for a sprained wrist only",
               "correct": false,
-              "rationale": "Near miss concept A wrist sprain does not raise perineal infection risk."
+              "rationale": "A wrist sprain does not raise perineal infection risk."
             },
             {
               "id": "B",
@@ -12312,7 +12312,7 @@
               "id": "C",
               "text": "An independent patient with no incontinence",
               "correct": false,
-              "rationale": "Near miss concept No added infection risk is described."
+              "rationale": "No added infection risk is described."
             },
             {
               "id": "D",
@@ -12361,7 +12361,7 @@
               "id": "C",
               "text": "Pull the catheter gently to check the balloon",
               "correct": false,
-              "rationale": "Near miss concept Pulling causes trauma at the bladder neck."
+              "rationale": "Pulling causes trauma at the bladder neck."
             },
             {
               "id": "D",
@@ -12379,7 +12379,7 @@
               "id": "F",
               "text": "Clean the catheter toward the meatus",
               "correct": false,
-              "rationale": "Near miss concept Cleaning toward the meatus brings organisms in."
+              "rationale": "Cleaning toward the meatus brings organisms in."
             }
           ],
           "answer": [
@@ -12411,13 +12411,13 @@
               "id": "B",
               "text": "Hang the bag on the side rail above the bladder when moving",
               "correct": false,
-              "rationale": "Near miss concept Above the bladder lets urine flow back."
+              "rationale": "Above the bladder lets urine flow back."
             },
             {
               "id": "C",
               "text": "Disconnect the tubing to empty it faster",
               "correct": false,
-              "rationale": "Near miss concept Opening the closed system lets bacteria in."
+              "rationale": "Opening the closed system lets bacteria in."
             },
             {
               "id": "D",
@@ -12512,13 +12512,13 @@
               "id": "A",
               "text": "A mineral oil enema flushes the whole colon with water",
               "correct": false,
-              "rationale": "Near miss concept Mineral oil coats and lubricates hard stool; tap water flushes."
+              "rationale": "Mineral oil coats and lubricates hard stool; tap water flushes."
             },
             {
               "id": "B",
               "text": "Enemas are only used before surgery",
               "correct": false,
-              "rationale": "Near miss concept They also treat constipation and prepare for procedures."
+              "rationale": "They also treat constipation and prepare for procedures."
             },
             {
               "id": "C",
@@ -12530,7 +12530,7 @@
               "id": "D",
               "text": "Enemas slow peristalsis",
               "correct": false,
-              "rationale": "Near miss concept Enemas stimulate peristalsis."
+              "rationale": "Enemas stimulate peristalsis."
             }
           ],
           "answer": "C",
@@ -12575,7 +12575,7 @@
               "id": "E",
               "text": "Twist at the waist to reach across",
               "correct": false,
-              "rationale": "Near miss concept Twisting strains the back."
+              "rationale": "Twisting strains the back."
             },
             {
               "id": "F",
@@ -12657,19 +12657,19 @@
               "id": "B",
               "text": "Use a firm toothbrush to remove as much plaque as possible from the gums",
               "correct": false,
-              "rationale": "Near miss concept A firm brush can injure the gums."
+              "rationale": "A firm brush can injure the gums."
             },
             {
               "id": "C",
               "text": "Skip oral care until the platelets recover",
               "correct": false,
-              "rationale": "Near miss concept Oral hygiene is still needed to prevent infection."
+              "rationale": "Oral hygiene is still needed to prevent infection."
             },
             {
               "id": "D",
               "text": "Floss thoroughly between all teeth",
               "correct": false,
-              "rationale": "Near miss concept Flossing can cause gum bleeding."
+              "rationale": "Flossing can cause gum bleeding."
             }
           ],
           "answer": "A",
@@ -12697,19 +12697,19 @@
               "id": "B",
               "text": "Disconnect and reconnect the tubing to reset it",
               "correct": false,
-              "rationale": "Near miss concept Opening the closed system invites infection."
+              "rationale": "Opening the closed system invites infection."
             },
             {
               "id": "C",
               "text": "Raise the bag up onto the bed next to the patient so it stays clean and off the floor",
               "correct": false,
-              "rationale": "Near miss concept At bed level, urine can flow back into the bladder."
+              "rationale": "At bed level, urine can flow back into the bladder."
             },
             {
               "id": "D",
               "text": "Leave it, since urine is still in the bag",
               "correct": false,
-              "rationale": "Near miss concept The floor contaminates the bag, and kinks block drainage."
+              "rationale": "The floor contaminates the bag, and kinks block drainage."
             }
           ],
           "answer": "A",
@@ -12731,19 +12731,19 @@
               "id": "A",
               "text": "Skip washing the back to save time when the patient is tired",
               "correct": false,
-              "rationale": "Near miss concept The back and sacrum are high risk areas to inspect."
+              "rationale": "The back and sacrum are high risk areas to inspect."
             },
             {
               "id": "B",
               "text": "Apply powder generously to all skin folds",
               "correct": false,
-              "rationale": "Near miss concept Heavy powder can cake and irritate skin."
+              "rationale": "Heavy powder can cake and irritate skin."
             },
             {
               "id": "C",
               "text": "Use hot water to improve the circulation to the skin",
               "correct": false,
-              "rationale": "Near miss concept Hot water dries and damages skin."
+              "rationale": "Hot water dries and damages skin."
             },
             {
               "id": "D",
