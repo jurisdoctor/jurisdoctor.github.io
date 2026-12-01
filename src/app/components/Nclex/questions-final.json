@@ -1843,6 +1843,49 @@
           "strategy": "Pick options that process the loss."
         },
         {
+          "id": "eol-f02",
+          "topic": "Types of loss and grief",
+          "stem": "The spouse of a patient with amyotrophic lateral sclerosis has grieved for months while caring for the patient. Which statement about this grief is accurate?",
+          "objective": "Types of loss and grief",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "It can help prepare for the death but does not replace grief afterward",
+              "correct": true,
+              "rationale": "Anticipatory grief begins before an expected loss, as the person watches function and roles slip away. It can allow time to say goodbye and plan, but it does not use up the grief that follows the death, and caregivers still need bereavement support afterward."
+            },
+            {
+              "id": "B",
+              "text": "It means the spouse has accepted the death and will grieve less later",
+              "correct": false,
+              "rationale": "Absolute language Anticipatory grief may soften the shock, but assuming less grief later leads staff to withhold support after the death."
+            },
+            {
+              "id": "C",
+              "text": "It is a sign of complicated grief and should prompt a referral",
+              "correct": false,
+              "rationale": "Expected finding offered as a problem Grieving before an expected death is normal. It is complicated only if it causes the warning signs that call for referral, which the stem does not describe."
+            },
+            {
+              "id": "D",
+              "text": "It is disenfranchised grief because the patient is still alive",
+              "correct": false,
+              "rationale": "Near miss concept Disenfranchised grief is grief that is not socially recognized. Grief before an expected death is anticipatory grief."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Anticipatory grief prepares; it does not prevent grief after death.",
+          "strategy": "Watch for options that assume a normal response predicts the future."
+        },
+        {
           "id": "eol-x01",
           "topic": "Grief responses and assessment",
           "stem": "A nurse visits a patient whose spouse died 3 months ago. Classify each finding as a common grief response or one that needs further assessment or referral.",
@@ -2785,10 +2828,8 @@
           "stem": "A patient with advanced cancer and decision making capacity asks, \"Am I dying?\" Earlier, the family asked the nurse not to discuss dying with the patient. What is the best response?",
           "objective": "Therapeutic communication",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -2827,10 +2868,8 @@
           "stem": "A nursing home resident has a POLST marked comfort measures only. After a fall, the resident has a deformed hip and severe pain that the available medications do not control. What should the nurse do?",
           "objective": "Advance directives, DNR and POLST",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -2864,74 +2903,13 @@
           "strategy": "Read what the order is for, not only what it limits."
         },
         {
-          "id": "eol-h3",
-          "topic": "Care during dying and after death",
-          "stem": "A patient is in the last days of life. Select all of the findings the nurse can explain to the family as expected.",
-          "objective": "Care during dying and after death",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "sata",
-          "options": [
-            {
-              "id": "A",
-              "text": "Noisy breathing from secretions in the throat",
-              "correct": true,
-              "rationale": "Mottling, changing breathing patterns, terminal secretions and declining intake are expected as circulation and body systems slow. Signs of pain or a full bladder have causes the nurse can treat and are not normal parts of dying."
-            },
-            {
-              "id": "B",
-              "text": "Grimacing and moaning when turned",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem Many changes near death are expected, so it is tempting to include this. Grimacing and moaning with movement are signs of pain, which is treated, not explained away."
-            },
-            {
-              "id": "C",
-              "text": "Restlessness with a firm, distended lower abdomen",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem Restlessness is common near death, which makes this look expected. A firm, distended lower abdomen suggests urinary retention, a correctable cause of distress."
-            },
-            {
-              "id": "D",
-              "text": "Mottling of the knees and feet",
-              "correct": true,
-              "rationale": "Mottling, changing breathing patterns, terminal secretions and declining intake are expected as circulation and body systems slow. Signs of pain or a full bladder have causes the nurse can treat and are not normal parts of dying."
-            },
-            {
-              "id": "E",
-              "text": "Pauses in breathing that lengthen and shorten",
-              "correct": true,
-              "rationale": "Mottling, changing breathing patterns, terminal secretions and declining intake are expected as circulation and body systems slow. Signs of pain or a full bladder have causes the nurse can treat and are not normal parts of dying."
-            },
-            {
-              "id": "F",
-              "text": "Little interest in food or fluids",
-              "correct": true,
-              "rationale": "Mottling, changing breathing patterns, terminal secretions and declining intake are expected as circulation and body systems slow. Signs of pain or a full bladder have causes the nurse can treat and are not normal parts of dying."
-            }
-          ],
-          "answer": [
-            "A",
-            "D",
-            "E",
-            "F"
-          ],
-          "takeaway": "Expected changes are explained; treatable distress is treated.",
-          "strategy": "Look for a cause behind the behavior."
-        },
-        {
           "id": "eol-h4",
           "topic": "Palliative care and hospice",
           "stem": "A hospice nurse has four patients. Which patient should the nurse see first?",
           "objective": "Palliative care and hospice",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -2965,62 +2943,345 @@
           "strategy": "Choose suffering over the dramatic but expected."
         },
         {
-          "id": "eol-h5",
+          "id": "eol-f01",
+          "topic": "Therapeutic communication",
+          "stem": "A patient's close friend of 30 years died last month. The patient was not invited to the funeral and says, \"I have no right to be this upset. I wasn't family.\" Which response by the nurse is best?",
+          "objective": "Therapeutic communication",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"Would it help to reach out to the family yourself this week?\"",
+              "correct": false,
+              "rationale": "Correct but premature Reconnecting with the family might help later, but jumping to a solution skips past the feeling the patient just named."
+            },
+            {
+              "id": "B",
+              "text": "\"Grief often feels less intense after the first year.\"",
+              "correct": false,
+              "rationale": "Accurate but inert data This is generally true, but it offers a timeline instead of acknowledging that this grief counts right now."
+            },
+            {
+              "id": "C",
+              "text": "\"At least you have 30 years of memories to hold.\"",
+              "correct": false,
+              "rationale": "Kind but non therapeutic \"At least\" statements are meant kindly but minimize the loss and tell the patient how to feel."
+            },
+            {
+              "id": "D",
+              "text": "\"Your grief is real, and it fits how close you were.\"",
+              "correct": true,
+              "rationale": "Disenfranchised grief is grief that others do not openly recognize, such as the death of a friend, former partner, coworker or pet. The person may feel they have no right to grieve, and they lose the usual supports of rituals and sympathy. The nurse's first job is to validate the loss and the feelings; problem solving and information come after the patient feels heard."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Name and validate grief that others overlook.",
+          "strategy": "Choose the response that acknowledges the feeling before offering anything else."
+        },
+        {
+          "id": "eol-f03",
+          "topic": "Care during dying and after death",
+          "stem": "A dying patient receives morphine for air hunger. The respiratory rate is 12/min and the patient is calm. The adult child asks, \"Is the morphine going to make the end come sooner?\" Which response by the nurse is best?",
+          "objective": "Care during dying and after death",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"Morphine slows the breathing, which lets the patient go more peacefully.\"",
+              "correct": false,
+              "rationale": "Near miss concept This confirms the family's fear and implies the goal is to shorten life, which it is not."
+            },
+            {
+              "id": "B",
+              "text": "\"The morphine eases the feeling of breathlessness. The dose is adjusted to comfort.\"",
+              "correct": true,
+              "rationale": "Opioids reduce the sensation of breathlessness and the anxiety that worsens it. When the dose is titrated to symptoms, it is not expected to hasten death. The intent is comfort, and a calm patient with a respiratory rate of 12/min shows that goal is being met. The nurse answers the fear directly and honestly."
+            },
+            {
+              "id": "C",
+              "text": "\"We can lower the morphine if you are worried about that.\"",
+              "correct": false,
+              "rationale": "Kind but non therapeutic Offering to reduce the dose sounds responsive, but it would leave the patient breathless and does not answer the fear with facts."
+            },
+            {
+              "id": "D",
+              "text": "\"The provider decides the dose, so you do not need to worry about it.\"",
+              "correct": false,
+              "rationale": "Institution as rationale Pointing to the provider closes the conversation and leaves the worry unaddressed."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Morphine at end of life treats suffering; titrated to comfort, it is not expected to shorten life.",
+          "strategy": "Choose the answer that is both accurate and responsive to the question asked."
+        },
+        {
+          "id": "eol-f04",
+          "topic": "Support for caregivers and nurses",
+          "stem": "A hospice nurse notices changes in a colleague over several months. Select all of the findings that suggest compassion fatigue.",
+          "objective": "Support for caregivers and nurses",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "sata",
+          "options": [
+            {
+              "id": "A",
+              "text": "Avoids going into the rooms of dying patients",
+              "correct": true,
+              "rationale": "Compassion fatigue builds when repeated exposure to suffering and loss is not processed. It shows as irritability, avoidance of the people who most need care, sleep problems, dread, and emotional numbness or detachment. Expressing grief, debriefing and attending memorials are protective, so the nurse should not read them as warning signs."
+            },
+            {
+              "id": "B",
+              "text": "Cries after a patient's death and talks it over with peers",
+              "correct": false,
+              "rationale": "Strength read as deficit Crying and debriefing with peers are healthy ways to process a loss. They show the nurse is coping, not burning out."
+            },
+            {
+              "id": "C",
+              "text": "Has trouble sleeping and dreads coming to work",
+              "correct": true,
+              "rationale": "Compassion fatigue builds when repeated exposure to suffering and loss is not processed. It shows as irritability, avoidance of the people who most need care, sleep problems, dread, and emotional numbness or detachment. Expressing grief, debriefing and attending memorials are protective, so the nurse should not read them as warning signs."
+            },
+            {
+              "id": "D",
+              "text": "Attends a memorial service for a long term patient",
+              "correct": false,
+              "rationale": "Strength read as deficit Taking part in a ritual of goodbye is a healthy way to grieve a patient and prevents grief from building up."
+            },
+            {
+              "id": "E",
+              "text": "Snaps at family members who ask questions",
+              "correct": true,
+              "rationale": "Compassion fatigue builds when repeated exposure to suffering and loss is not processed. It shows as irritability, avoidance of the people who most need care, sleep problems, dread, and emotional numbness or detachment. Expressing grief, debriefing and attending memorials are protective, so the nurse should not read them as warning signs."
+            },
+            {
+              "id": "F",
+              "text": "Feels numb when patients die",
+              "correct": true,
+              "rationale": "Compassion fatigue builds when repeated exposure to suffering and loss is not processed. It shows as irritability, avoidance of the people who most need care, sleep problems, dread, and emotional numbness or detachment. Expressing grief, debriefing and attending memorials are protective, so the nurse should not read them as warning signs."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "E",
+            "F"
+          ],
+          "takeaway": "Avoidance and numbness are warning signs; grieving openly is coping.",
+          "strategy": "Ask whether each behavior moves the nurse toward or away from the work."
+        },
+        {
+          "id": "eol-f05",
           "topic": "Advance directives, DNR and POLST",
-          "stem": "A patient has a DNR order and is admitted with pneumonia. The patient wants full treatment short of resuscitation. Classify each nursing action.",
+          "stem": "A nursing home resident's POLST has Section A marked do not attempt resuscitation and Section B marked selective treatment. The resident develops pneumonia. For each intervention, indicate whether it is consistent with the POLST.",
           "objective": "Advance directives, DNR and POLST",
           "tags": [
             "application",
-            "new"
+            "new",
+            "Final"
           ],
           "new": true,
           "difficulty": "difficult",
           "type": "matrix",
           "columns": [
-            "Indicated",
-            "Contraindicated"
+            "Consistent with the POLST",
+            "Not consistent with the POLST"
           ],
           "rows": [
             {
               "id": "r1",
-              "text": "Hold meals because the patient has a DNR order",
-              "answer": "Contraindicated",
+              "text": "Transfer to the hospital for treatment",
+              "answer": "Consistent with the POLST",
               "rationale": ""
             },
             {
               "id": "r2",
-              "text": "Notify the provider of a new drop in blood pressure",
-              "answer": "Indicated",
+              "text": "IV antibiotics and IV fluids",
+              "answer": "Consistent with the POLST",
               "rationale": ""
             },
             {
               "id": "r3",
-              "text": "Give the ordered IV antibiotics",
-              "answer": "Indicated",
+              "text": "Endotracheal intubation if breathing worsens",
+              "answer": "Not consistent with the POLST",
               "rationale": ""
             },
             {
               "id": "r4",
-              "text": "Give oxygen for shortness of breath",
-              "answer": "Indicated",
+              "text": "Noninvasive positive pressure ventilation",
+              "answer": "Consistent with the POLST",
               "rationale": ""
             },
             {
               "id": "r5",
-              "text": "Start CPR if the patient becomes pulseless",
-              "answer": "Contraindicated",
+              "text": "Admission to intensive care for vasopressors",
+              "answer": "Not consistent with the POLST",
+              "rationale": ""
+            },
+            {
+              "id": "r6",
+              "text": "Oral pain medicine and oxygen for comfort",
+              "answer": "Consistent with the POLST",
               "rationale": ""
             }
           ],
           "answer": {
-            "r1": "Contraindicated",
-            "r2": "Indicated",
-            "r3": "Indicated",
-            "r4": "Indicated",
-            "r5": "Contraindicated"
+            "r1": "Consistent with the POLST",
+            "r2": "Consistent with the POLST",
+            "r3": "Not consistent with the POLST",
+            "r4": "Consistent with the POLST",
+            "r5": "Not consistent with the POLST",
+            "r6": "Consistent with the POLST"
           },
-          "takeaway": "A DNR order applies only after cardiopulmonary arrest. Before that, the patient receives every treatment that matches the goals of care, including oxygen, antibiotics, nutrition and prompt reporting of changes. CPR is withheld only if the heart or breathing stops. DNR means do not resuscitate, not do not treat.",
-          "strategy": "Ask whether the patient has arrested."
+          "takeaway": "Section B describes the level of treatment while the patient has a pulse. Selective treatment includes everything in comfort care plus treatment of the illness, such as IV antibiotics, IV fluids and hospital transfer, and may include less invasive airway support such as CPAP or BiPAP. It excludes intubation and mechanical ventilation and generally avoids intensive care. Section A applies only after arrest. Selective treatment: treat the illness, no intubation, generally no ICU.",
+          "strategy": "Read Section B for a patient with a pulse; Section A waits for an arrest."
+        },
+        {
+          "id": "eol-f06",
+          "topic": "Culture and spirituality",
+          "stem": "A dying patient with pain rated 7 of 10 declines the next morphine dose, saying, \"I need to stay awake for my prayers at the end.\" What should the nurse do?",
+          "objective": "Culture and spirituality",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Document the refusal and stop offering the morphine",
+              "correct": false,
+              "rationale": "Documenting instead of acting Documenting is required, but stopping there abandons the pain and closes off options the patient might accept."
+            },
+            {
+              "id": "B",
+              "text": "Ask the chaplain to talk the patient into taking it",
+              "correct": false,
+              "rationale": "Outside the nurse's scope Involving the chaplain can support the patient, but using the chaplain to change the decision is coercive."
+            },
+            {
+              "id": "C",
+              "text": "Ask what staying alert means and discuss timing and dose options",
+              "correct": true,
+              "rationale": "Spiritual and cultural values shape what a good death means. The nurse explores the patient's goal, then works with the provider on options that honor it, such as smaller or more frequent doses, timing doses around prayer, or other comfort measures, and reassesses pain. A capable patient's choice is respected and documented."
+            },
+            {
+              "id": "D",
+              "text": "Explain that untreated pain causes suffering, then give the ordered dose",
+              "correct": false,
+              "rationale": "Near miss concept Pain relief matters, but overriding a capable patient's informed choice ignores autonomy and the spiritual need behind the refusal."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Explore the value behind the refusal, then adapt the plan to it.",
+          "strategy": "Look for the option that respects both comfort and the patient's beliefs."
+        },
+        {
+          "id": "eol-f07",
+          "topic": "Palliative care and hospice",
+          "stem": "Which patient should the nurse expect to be referred to hospice?",
+          "objective": "Palliative care and hospice",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Metastatic pancreatic cancer, about 4 months to live, stopping chemotherapy",
+              "correct": true,
+              "rationale": "Hospice requires a provider's judgment that life expectancy is 6 months or less if the illness follows its usual course, and the patient's choice of comfort focused care instead of curative treatment. Palliative care can start at diagnosis, has no prognosis requirement and can run alongside curative treatment."
+            },
+            {
+              "id": "B",
+              "text": "Newly diagnosed lung cancer, starting curative surgery next week, anxious about pain and recovery",
+              "correct": false,
+              "rationale": "Near miss concept This patient needs symptom support, which palliative care can give alongside curative treatment. Hospice is for a limited prognosis and a choice of comfort focused care."
+            },
+            {
+              "id": "C",
+              "text": "Heart failure with years of expected life, wants help with breathlessness at home",
+              "correct": false,
+              "rationale": "Near miss concept Breathlessness relief fits palliative care, which has no prognosis limit. A prognosis of years does not meet hospice criteria."
+            },
+            {
+              "id": "D",
+              "text": "Moderate dementia at home, family caregiver asking for occasional respite to rest",
+              "correct": false,
+              "rationale": "Near miss concept Respite is one level of hospice care, but it is offered only to patients already eligible for hospice. Moderate dementia alone does not meet the criteria."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Hospice: prognosis of 6 months or less plus comfort focused goals.",
+          "strategy": "Check both criteria, prognosis and goals, for every patient."
+        },
+        {
+          "id": "eol-f09",
+          "topic": "Care during dying and after death",
+          "stem": "The nurse is caring for a patient in the last days of life with a nursing assistant. Which task can the nurse delegate to the nursing assistant?",
+          "objective": "Care during dying and after death",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mouth care with moist swabs every 2 hours",
+              "correct": true,
+              "rationale": "Routine comfort care with a predictable outcome, such as mouth care, repositioning and hygiene, can be delegated to a nursing assistant. Assessment, teaching and evaluation stay with the nurse, even when the patient is stable and the task seems simple."
+            },
+            {
+              "id": "B",
+              "text": "Evaluating whether the breathlessness eased after morphine",
+              "correct": false,
+              "rationale": "Outside the nurse's scope Evaluating the response to a medication is part of the nursing process and stays with the nurse."
+            },
+            {
+              "id": "C",
+              "text": "Teaching the spouse to give sublingual morphine",
+              "correct": false,
+              "rationale": "Outside the nurse's scope Teaching a family member to give a medication requires the nurse's knowledge and assessment of learning."
+            },
+            {
+              "id": "D",
+              "text": "Assessing the family's understanding of signs of death",
+              "correct": false,
+              "rationale": "Outside the nurse's scope Assessment of understanding is the nurse's role, even though the assistant may hear concerns and report them."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Delegate routine comfort care; keep assessing, teaching and evaluating.",
+          "strategy": "Look for the only task that needs no judgment about the patient's response."
         },
         {
           "id": "eol-u01",
@@ -3029,10 +3290,8 @@
           "objective": "Care during dying and after death",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 1,
@@ -3100,10 +3359,8 @@
           "objective": "Care during dying and after death",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 2,
@@ -3198,10 +3455,8 @@
           "objective": "Palliative care and hospice",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 3,
@@ -3246,10 +3501,8 @@
           "objective": "Palliative care and hospice",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 4,
@@ -3311,10 +3564,8 @@
           "objective": "Care during dying and after death",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 5,
@@ -3359,10 +3610,8 @@
           "objective": "Grief responses and assessment",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "eolu",
           "caseStep": 6,
@@ -3957,13 +4206,14 @@
           "strategy": "If an option confuses grade with stage, or primary with secondary, it is testing whether you can keep those pairs apart."
         },
         {
-          "id": "ig18-h01",
-          "topic": "Differentiate tumor grade from cancer stage",
-          "stem": "Patient A has a grade 1, stage IV tumor. Patient B has a grade 3, stage I tumor. Which statement is most accurate?",
-          "objective": "Differentiate tumor grade from cancer stage",
+          "id": "ig18-f02",
+          "topic": "Apply safety precautions when caring for patients receiving cancer treatment",
+          "stem": "Which protective equipment does the nurse wear when hanging an IV bag of cyclophosphamide?",
+          "objective": "Apply safety precautions when caring for patients receiving cancer treatment",
           "tags": [
             "Concepts",
-            "new"
+            "new",
+            "Final"
           ],
           "new": true,
           "difficulty": "difficult",
@@ -3971,32 +4221,118 @@
           "options": [
             {
               "id": "A",
-              "text": "Patient B's cancer is the more advanced one because poorly differentiated cells have already spread",
+              "text": "Two pairs of nitrile exam gloves and a cloth isolation gown",
               "correct": false,
-              "rationale": "Label instead of mechanism Poorly differentiated cells do tend to grow faster, which makes this tempting. Grade describes how the cells look, not how far they have gone; stage I means the cancer is still localized."
+              "rationale": "Near miss concept Double gloving is right, but ordinary exam gloves are not tested against hazardous drugs, and a cloth gown absorbs drug instead of blocking it."
             },
             {
               "id": "B",
-              "text": "Both tumors are equally advanced because the numbers add to the same total",
+              "text": "One pair of chemotherapy tested gloves and a fluid resistant gown",
               "correct": false,
-              "rationale": "Near miss concept Grade and stage are separate scales. Adding them has no meaning."
+              "rationale": "Near miss concept The right glove type, but hazardous drug administration calls for two pairs, and a fluid resistant gown is not rated as impermeable to these drugs."
             },
             {
               "id": "C",
-              "text": "Patient A's tumor is more aggressive because stage IV is the highest number",
+              "text": "An N95 respirator and one pair of sterile gloves",
               "correct": false,
-              "rationale": "Near miss concept Stage IV means distant spread, not aggressive cells. Aggressiveness of the cells is what the grade describes, and grade 1 is the least aggressive."
+              "rationale": "Label instead of mechanism A respirator is for aerosols, such as cleaning a large spill, and sterility is not the issue. This protects against the wrong exposure."
             },
             {
               "id": "D",
-              "text": "Patient A's cancer has spread further even though its cells look more like normal tissue",
+              "text": "Two pairs of chemotherapy tested gloves and an impermeable gown",
               "correct": true,
-              "rationale": "Grade describes how abnormal the cells look under a microscope: grade 1 cells resemble normal tissue, grade 3 cells are poorly differentiated. Stage describes how far the cancer has spread: stage IV is distant metastasis. A well differentiated tumor can still be widely spread."
+              "rationale": "Cyclophosphamide is a hazardous drug: it can be absorbed through skin and is toxic to the person handling it. For IV administration the nurse wears two pairs of gloves tested for use with chemotherapy and a disposable, impermeable gown that closes in the back with tight cuffs, adding eye and face protection if splashing is possible."
             }
           ],
           "answer": "D",
-          "takeaway": "Grade is the cells. Stage is the spread.",
-          "strategy": "Assign each number to its own scale."
+          "takeaway": "Hazardous drugs: double chemotherapy tested gloves and an impermeable gown.",
+          "strategy": "Every option protects against something. Pick the one rated against this drug."
+        },
+        {
+          "id": "ig18-f05",
+          "topic": "Compare the goals and common types of cancer treatment",
+          "stem": "A patient's treatment plan for metastatic cancer is described as having a goal of control. Which outcome matches this goal?",
+          "objective": "Compare the goals and common types of cancer treatment",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Symptoms are relieved without changing the course of the tumor's growth",
+              "correct": false,
+              "rationale": "Near miss concept Relieving symptoms alone is the goal of palliation. Control aims to change the course of the disease."
+            },
+            {
+              "id": "B",
+              "text": "The tumor shrinks enough to be removed by surgery",
+              "correct": false,
+              "rationale": "Label instead of mechanism Shrinking a tumor before surgery describes neoadjuvant therapy, which is a timing, not a goal."
+            },
+            {
+              "id": "C",
+              "text": "Tumor growth slows so the patient lives longer with cancer",
+              "correct": true,
+              "rationale": "Treatment goals fall into three groups. Cure aims to eliminate the cancer. Control aims to stop or slow its growth and extend life, often with ongoing treatment, as in many metastatic cancers. Palliation aims to relieve symptoms and improve quality of life. Neoadjuvant and adjuvant describe when therapy is given relative to surgery."
+            },
+            {
+              "id": "D",
+              "text": "No evidence of cancer remains after treatment ends",
+              "correct": false,
+              "rationale": "Near miss concept No remaining cancer is the goal of cure, which is usually not realistic once cancer has spread widely."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Cure removes it, control slows it, palliation eases it.",
+          "strategy": "Separate goals from timing words before choosing."
+        },
+        {
+          "id": "ig18-f09",
+          "topic": "Explain how cancer develops, invades nearby tissue, and spreads",
+          "stem": "A biopsy shows well differentiated cells that have invaded through the basement membrane into nearby tissue. Which conclusion is correct?",
+          "objective": "Explain how cancer develops, invades nearby tissue, and spreads",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "The tumor has metastasized because it has left its tissue of origin",
+              "correct": false,
+              "rationale": "Near miss concept Metastasis means spread to a distant site through blood or lymph. Local invasion into nearby tissue is not yet metastasis."
+            },
+            {
+              "id": "B",
+              "text": "The tumor is malignant even though the cells look nearly normal",
+              "correct": true,
+              "rationale": "Benign tumors grow by expansion and stay within their capsule. Malignant tumors invade by breaking through the basement membrane into surrounding tissue, and they can later metastasize. Differentiation describes how much the cells resemble normal cells and sets the grade; it does not decide whether a tumor is benign or malignant."
+            },
+            {
+              "id": "C",
+              "text": "The tumor is benign because the cells are well differentiated",
+              "correct": false,
+              "rationale": "Label instead of mechanism Well differentiated cells do suggest a lower grade, which makes this tempting. But invasion is the defining feature of malignancy, whatever the cells look like."
+            },
+            {
+              "id": "D",
+              "text": "The tumor is carcinoma in situ because the cells look nearly normal",
+              "correct": false,
+              "rationale": "Near miss concept In situ means the cancer has not crossed the basement membrane. This tumor has."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Invasion makes it malignant; differentiation only sets the grade.",
+          "strategy": "Separate what the cells look like from what the cells do."
         },
         {
           "id": "ig18-m01",
@@ -6697,46 +7033,6 @@
           "strategy": "Name the goal first. Spread cancer plus a symptom target means palliative."
         },
         {
-          "id": "ig18-x01",
-          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
-          "stem": "Twenty hours after the first chemotherapy dose for a large lymphoma, a patient has potassium 6.4 mEq/L, phosphate 6.8 mg/dL, uric acid 11 mg/dL and urine output 20 mL/hr. Which action should the nurse take first?",
-          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
-          "tags": [
-            "application"
-          ],
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Give the scheduled oral allopurinol dose",
-              "correct": false,
-              "rationale": "Near miss concept Allopurinol lowers future uric acid production but does nothing for the potassium that threatens the heart now."
-            },
-            {
-              "id": "B",
-              "text": "Place on a cardiac monitor and notify the provider",
-              "correct": true,
-              "rationale": "These results are tumor lysis syndrome. A potassium of 6.4 mEq/L can cause fatal dysrhythmias, so the heart is monitored and the provider is called now."
-            },
-            {
-              "id": "C",
-              "text": "Restrict potassium rich foods on the meal tray",
-              "correct": false,
-              "rationale": "Near miss concept Diet changes are far too slow for a potassium of 6.4 mEq/L."
-            },
-            {
-              "id": "D",
-              "text": "Encourage the patient to drink more water throughout the next few hours",
-              "correct": false,
-              "rationale": "Near miss concept Hydration matters, but low urine output and high potassium need urgent provider orders, not oral fluids alone."
-            }
-          ],
-          "answer": "B",
-          "takeaway": "Tumor lysis syndrome raises potassium, phosphate and uric acid and lowers calcium. The most immediate threat is hyperkalemia to the heart, then the kidneys.",
-          "strategy": "Several options help tumor lysis, but only one addresses the finding that can kill first: the potassium."
-        },
-        {
           "id": "ig18-x02",
           "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
           "stem": "The oncology nurse reviews six patients with new findings. For each finding, indicate the oncologic emergency it most suggests.",
@@ -7197,115 +7493,13 @@
           "strategy": "Every wrong option buys time, and this is the patient with the least of it."
         },
         {
-          "id": "ig18-h04",
-          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
-          "stem": "A patient with breast cancer and bone metastasis reports back pain that is worse lying down, new constipation and difficulty starting urination. The calcium level is 10.2 mg/dL. Which emergency do these findings point to?",
-          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Tumor lysis syndrome",
-              "correct": false,
-              "rationale": "Near miss concept Tumor lysis follows the rapid death of cancer cells after treatment and shows up as electrolyte changes. Nothing in the stem describes recent treatment or abnormal potassium, phosphate or uric acid."
-            },
-            {
-              "id": "B",
-              "text": "Superior vena cava syndrome",
-              "correct": false,
-              "rationale": "Near miss concept This is an emergency from compression of the superior vena cava, causing swelling of the face and arms and dilated chest veins. It does not cause back pain or bladder changes."
-            },
-            {
-              "id": "C",
-              "text": "Spinal cord compression",
-              "correct": true,
-              "rationale": "Back pain worse lying down is often the first sign of spinal cord compression from a vertebral metastasis. Bowel and bladder changes mean the cord is already affected. Delay leads to permanent paralysis, so the provider is notified at once."
-            },
-            {
-              "id": "D",
-              "text": "Hypercalcemia of malignancy",
-              "correct": false,
-              "rationale": "Near miss concept Bone metastasis and constipation make hypercalcemia an attractive choice. The calcium in the stem is normal, and back pain worse lying down with trouble starting urination points to the spinal cord, not to calcium."
-            }
-          ],
-          "answer": "C",
-          "takeaway": "Back pain plus bowel or bladder change: think cord compression.",
-          "strategy": "Rule out the look alike with the lab value given."
-        },
-        {
-          "id": "ig18-h05",
-          "topic": "Apply safety precautions when caring for patients receiving cancer treatment",
-          "stem": "A patient received IV cyclophosphamide 12 hours ago. Select all of the precautions the nurse should take.",
-          "objective": "Apply safety precautions when caring for patients receiving cancer treatment",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "sata",
-          "options": [
-            {
-              "id": "A",
-              "text": "Wear only standard exam gloves since urine is not the drug",
-              "correct": false,
-              "rationale": "Near miss concept It seems reasonable that urine is just waste. Many chemotherapy drugs and their active metabolites are excreted in urine for about 48 hours, so it is handled as hazardous."
-            },
-            {
-              "id": "B",
-              "text": "Keep visitors out of the room for 48 hours",
-              "correct": false,
-              "rationale": "Near miss concept Restricting visitors confuses chemotherapy with a sealed radiation implant. The drug in body fluids is a hazard to the people handling those fluids, not to visitors."
-            },
-            {
-              "id": "C",
-              "text": "Wash soiled linens separately from other laundry",
-              "correct": true,
-              "rationale": "Many chemotherapy drugs are excreted in urine, stool and other body fluids for about 48 hours. Staff wear a gown and double chemotherapy gloves to handle body fluids, flush with the lid closed, launder soiled linens separately and discard gloves in hazardous waste. Visitors are not restricted."
-            },
-            {
-              "id": "D",
-              "text": "Remove the gloves and discard them in a regular trash container",
-              "correct": false,
-              "rationale": "Near miss concept Gloves used with contaminated fluids are themselves contaminated. They go in a labeled hazardous drug waste container."
-            },
-            {
-              "id": "E",
-              "text": "Wear a gown and double chemotherapy gloves to empty the urinal",
-              "correct": true,
-              "rationale": "Many chemotherapy drugs are excreted in urine, stool and other body fluids for about 48 hours. Staff wear a gown and double chemotherapy gloves to handle body fluids, flush with the lid closed, launder soiled linens separately and discard gloves in hazardous waste. Visitors are not restricted."
-            },
-            {
-              "id": "F",
-              "text": "Flush the toilet with the lid closed after disposing of urine",
-              "correct": true,
-              "rationale": "Many chemotherapy drugs are excreted in urine, stool and other body fluids for about 48 hours. Staff wear a gown and double chemotherapy gloves to handle body fluids, flush with the lid closed, launder soiled linens separately and discard gloves in hazardous waste. Visitors are not restricted."
-            }
-          ],
-          "answer": [
-            "C",
-            "E",
-            "F"
-          ],
-          "takeaway": "Chemotherapy body fluids: 48 hours of hazardous drug precautions.",
-          "strategy": "Separate exposure to fluids from contact with the patient."
-        },
-        {
           "id": "ig18-h4",
           "topic": "Identify common treatment side effects and appropriate nursing interventions",
           "stem": "A patient receiving chemotherapy has an absolute neutrophil count of 700/mm³. Which task can the nurse delegate to assistive personnel?",
           "objective": "Identify common treatment side effects and appropriate nursing interventions",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -7339,96 +7533,47 @@
           "strategy": "Ask whether the task needs judgment."
         },
         {
-          "id": "ig18-h5",
-          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
-          "stem": "Two days after induction chemotherapy for leukemia, a patient's laboratory results are potassium 6.1 mEq/L, phosphorus 6.8 mg/dL, calcium 7.4 mg/dL and uric acid 11 mg/dL. Urine output has dropped to 20 mL/hr. Complete the statement.",
-          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
+          "id": "ig18-f04",
+          "topic": "Identify common treatment side effects and appropriate nursing interventions",
+          "stem": "A patient receiving pembrolizumab, an immunotherapy drug, calls to report 6 watery stools a day for 2 days and mild abdominal cramping. What should the nurse tell the patient?",
+          "objective": "Identify common treatment side effects and appropriate nursing interventions",
           "tags": [
             "application",
-            "new"
+            "new",
+            "Final"
           ],
           "new": true,
           "difficulty": "difficult",
-          "type": "cloze",
-          "sentence": "These findings indicate [[1]], caused by [[2]]. The nurse's priority concern is [[3]].",
-          "blanks": [
+          "type": "multiple_choice",
+          "options": [
             {
-              "id": 1,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "tumor lysis syndrome",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "hypercalcemia of malignancy",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "syndrome of inappropriate antidiuretic hormone",
-                  "correct": false,
-                  "rationale": ""
-                }
-              ]
+              "id": "A",
+              "text": "Report this to the oncology provider today",
+              "correct": true,
+              "rationale": "Checkpoint inhibitors release the brakes on the immune system, which can then attack normal organs. Diarrhea of 4 or more stools a day above baseline may be immune mediated colitis. Patients are taught to report it the same day, because treatment with corticosteroids and holding the drug prevents complications. This differs from chemotherapy diarrhea, which is often managed first at home."
             },
             {
-              "id": 2,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "tumor invasion of the bone",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "rapid release of contents from dying cancer cells",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "fluid retention from the kidneys",
-                  "correct": false,
-                  "rationale": ""
-                }
-              ]
+              "id": "B",
+              "text": "Take loperamide and keep a stool diary",
+              "correct": false,
+              "rationale": "Near miss concept This is the standard first step for chemotherapy diarrhea, which makes it tempting. With an immune checkpoint inhibitor, diarrhea may be immune colitis, which needs evaluation and often steroids; treating it at home can delay that."
             },
             {
-              "id": 3,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "hair loss from the chemotherapy",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "nausea from the chemotherapy",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "cardiac dysrhythmias and kidney injury",
-                  "correct": true,
-                  "rationale": ""
-                }
-              ]
+              "id": "C",
+              "text": "Drink more fluids and follow a low residue diet",
+              "correct": false,
+              "rationale": "Correct but premature Fluids and diet help, but they do not address possible inflammation of the colon. They come after evaluation, not instead of it."
+            },
+            {
+              "id": "D",
+              "text": "Expect it to ease as the immune system adjusts",
+              "correct": false,
+              "rationale": "Expected finding offered as a problem Immune related side effects do not settle on their own as the body adjusts. They can worsen to perforation if missed."
             }
           ],
-          "answer": {
-            "1": "A",
-            "2": "B",
-            "3": "C"
-          },
-          "takeaway": "When chemotherapy kills many cancer cells at once, they release potassium, phosphate and nucleic acids. Uric acid rises, phosphate binds calcium so calcium falls, and the kidneys are overwhelmed, so urine output drops. High potassium threatens the heart and crystals threaten the kidneys, which is why cardiac monitoring, IV hydration and urine output come first. Tumor lysis: three up, calcium down, kidneys and heart at risk.",
-          "strategy": "Tie each lab to the cells breaking open."
+          "answer": "A",
+          "takeaway": "Diarrhea on immunotherapy may be colitis: report it, do not just treat it.",
+          "strategy": "Notice the drug class before applying the usual rule."
         },
         {
           "id": "ig18-u01",
@@ -7437,10 +7582,8 @@
           "objective": "Identify common treatment side effects and appropriate nursing interventions",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 1,
@@ -7508,10 +7651,8 @@
           "objective": "Identify common treatment side effects and appropriate nursing interventions",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 2,
@@ -7606,10 +7747,8 @@
           "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 3,
@@ -7654,10 +7793,8 @@
           "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 4,
@@ -7719,10 +7856,8 @@
           "objective": "Recognize oncologic emergencies and prioritize the initial nursing response",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 5,
@@ -7779,10 +7914,8 @@
           "objective": "Identify common treatment side effects and appropriate nursing interventions",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig18u",
           "caseStep": 6,
@@ -9869,6 +10002,99 @@
           "strategy": "Pick the patient centered factor."
         },
         {
+          "id": "cai-f10",
+          "topic": "Nursing process and teaching",
+          "stem": "Complete the statement about evaluating a complementary therapy.",
+          "objective": "Nursing process and teaching",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "cloze",
+          "sentence": "The best evidence that a therapy is working is [[1]], compared with [[2]] and measured with [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "how much the patient enjoyed the session",
+                  "correct": false,
+                  "rationale": ""
+                },
+                {
+                  "id": "B",
+                  "text": "whether every session was completed",
+                  "correct": false,
+                  "rationale": ""
+                },
+                {
+                  "id": "C",
+                  "text": "a change in the target symptom",
+                  "correct": true,
+                  "rationale": ""
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "the patient's own baseline",
+                  "correct": true,
+                  "rationale": ""
+                },
+                {
+                  "id": "B",
+                  "text": "another patient's results",
+                  "correct": false,
+                  "rationale": ""
+                },
+                {
+                  "id": "C",
+                  "text": "the average for all patients",
+                  "correct": false,
+                  "rationale": ""
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "whatever tool the patient prefers that day",
+                  "correct": false,
+                  "rationale": ""
+                },
+                {
+                  "id": "B",
+                  "text": "the same tool each time",
+                  "correct": true,
+                  "rationale": ""
+                },
+                {
+                  "id": "C",
+                  "text": "the nurse's general impression",
+                  "correct": false,
+                  "rationale": ""
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "B"
+          },
+          "takeaway": "Evaluation asks whether the outcome was met. The nurse compares the target symptom, such as headache days, pain rating or blood pressure, with the patient's own baseline, using the same measure each time so the results can be compared. Completing sessions and enjoying them show participation, not effect. Evaluate the symptom against the patient's own baseline, measured the same way.",
+          "strategy": "Separate doing the therapy from the therapy working."
+        },
+        {
           "id": "cai-x01",
           "topic": "Herbs and natural products",
           "stem": "A patient taking warfarin tells the nurse, \"I started ginkgo to help my memory.\" The patient has new bruises on both arms. What should the nurse do first?",
@@ -10766,10 +10992,8 @@
           "stem": "A patient with heart failure takes digoxin and furosemide and has started licorice root for indigestion. Which assessment is the priority?",
           "objective": "Herbs and natural products",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -10808,10 +11032,8 @@
           "stem": "A patient with generalized anxiety disorder has meditated daily for four months and says, \"I feel so much calmer that I stopped my alprazolam three days ago.\" What is the nurse's best response?",
           "objective": "Mind body techniques",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -10845,74 +11067,13 @@
           "strategy": "Keep the benefit and remove the danger."
         },
         {
-          "id": "cai-h3",
-          "topic": "Nursing process and teaching",
-          "stem": "A patient scheduled for surgery next week lists the products below. Select all that the nurse should report to the surgical team.",
-          "objective": "Nursing process and teaching",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "sata",
-          "options": [
-            {
-              "id": "A",
-              "text": "Garlic supplements daily",
-              "correct": true,
-              "rationale": "Ginkgo and garlic impair platelets and increase surgical bleeding. Valerian adds to the sedation of anesthesia and opioids. St. John's wort speeds the breakdown of many drugs, including some anesthetic agents. All four are reported so the team can plan."
-            },
-            {
-              "id": "B",
-              "text": "Probiotic capsules daily",
-              "correct": false,
-              "rationale": "Accurate but inert data Probiotics are a natural product the nurse records. They do not affect bleeding, sedation or drug metabolism during surgery."
-            },
-            {
-              "id": "C",
-              "text": "St. John's wort daily",
-              "correct": true,
-              "rationale": "Ginkgo and garlic impair platelets and increase surgical bleeding. Valerian adds to the sedation of anesthesia and opioids. St. John's wort speeds the breakdown of many drugs, including some anesthetic agents. All four are reported so the team can plan."
-            },
-            {
-              "id": "D",
-              "text": "Valerian at bedtime",
-              "correct": true,
-              "rationale": "Ginkgo and garlic impair platelets and increase surgical bleeding. Valerian adds to the sedation of anesthesia and opioids. St. John's wort speeds the breakdown of many drugs, including some anesthetic agents. All four are reported so the team can plan."
-            },
-            {
-              "id": "E",
-              "text": "Aloe vera gel on a healed scar",
-              "correct": false,
-              "rationale": "Accurate but inert data Aloe vera does interact with some drugs when taken by mouth. Applied to the skin over a healed scar, it does not affect bleeding or anesthesia."
-            },
-            {
-              "id": "F",
-              "text": "Ginkgo capsules daily",
-              "correct": true,
-              "rationale": "Ginkgo and garlic impair platelets and increase surgical bleeding. Valerian adds to the sedation of anesthesia and opioids. St. John's wort speeds the breakdown of many drugs, including some anesthetic agents. All four are reported so the team can plan."
-            }
-          ],
-          "answer": [
-            "A",
-            "C",
-            "D",
-            "F"
-          ],
-          "takeaway": "Before surgery: report the bleeders, the sedatives and St. John's wort.",
-          "strategy": "Ask what each product does during surgery."
-        },
-        {
           "id": "cai-h4",
           "topic": "Nursing process and teaching",
           "stem": "A nurse is planning nonpharmacological comfort measures for a postoperative patient. Which task can the nurse delegate to assistive personnel?",
           "objective": "Nursing process and teaching",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -10951,10 +11112,8 @@
           "stem": "A patient taking sertraline started St. John's wort a week ago. The patient is agitated and diaphoretic, with tremor, diarrhea, a temperature of 38.4 °C and a heart rate of 118/min. Complete the diagram: the condition most likely developing, two actions the nurse takes, and two parameters to monitor.",
           "objective": "Herbs and natural products",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "bowtie",
           "pools": {
@@ -11078,16 +11237,300 @@
           "strategy": "Explain every cue, not just the loudest."
         },
         {
+          "id": "cai-f01",
+          "topic": "Herbs and natural products",
+          "stem": "A patient with a kidney transplant takes tacrolimus and started St. John's wort 3 weeks ago for low mood. The tacrolimus level is now low and the creatinine is rising. Which explanation is most likely?",
+          "objective": "Herbs and natural products",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "The herb speeds the breakdown of tacrolimus",
+              "correct": true,
+              "rationale": "St. John's wort induces the liver enzymes that metabolize many drugs, including tacrolimus, cyclosporine and warfarin. Faster breakdown lowers the drug level, and in a transplant patient a low immunosuppressant level allows rejection, seen here as a rising creatinine. The nurse reports the herb and the results to the provider."
+            },
+            {
+              "id": "B",
+              "text": "The herb is directly injuring the kidney",
+              "correct": false,
+              "rationale": "Accurate but inert data A rising creatinine does show kidney injury, but the low drug level points to a drug interaction, not a direct toxic effect of the herb."
+            },
+            {
+              "id": "C",
+              "text": "The herb is causing serotonin syndrome",
+              "correct": false,
+              "rationale": "Near miss concept St. John's wort can cause serotonin syndrome with antidepressants. That does not explain a low transplant drug level or rising creatinine."
+            },
+            {
+              "id": "D",
+              "text": "The low mood is causing missed doses",
+              "correct": false,
+              "rationale": "Correct but premature Missed doses could lower the level, but the stem gives a clear new cause. The nurse can ask about adherence after addressing the herb."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "St. John's wort lowers many drug levels; in transplant patients that risks rejection.",
+          "strategy": "Link the new herb to the changed drug level before considering other causes."
+        },
+        {
+          "id": "cai-f02",
+          "topic": "Herbs and natural products",
+          "stem": "A patient has taken kava daily for anxiety for 2 months and now reports fatigue, nausea and dark urine. Which laboratory test does the nurse anticipate?",
+          "objective": "Herbs and natural products",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "International normalized ratio",
+              "correct": false,
+              "rationale": "Near miss concept INR is the test for herbs that interact with warfarin, such as ginkgo and garlic. Nothing in the stem suggests bleeding."
+            },
+            {
+              "id": "B",
+              "text": "Serum potassium",
+              "correct": false,
+              "rationale": "Near miss concept Potassium is the concern with licorice, which can cause low potassium. Kava is not linked to it."
+            },
+            {
+              "id": "C",
+              "text": "Blood glucose",
+              "correct": false,
+              "rationale": "Near miss concept Glucose is the concern with ginseng. It does not explain dark urine."
+            },
+            {
+              "id": "D",
+              "text": "Liver function tests",
+              "correct": true,
+              "rationale": "Kava has been linked to severe liver injury, including liver failure. Fatigue, nausea and dark urine, sometimes with jaundice, suggest hepatotoxicity, so liver function tests are expected and the patient is told to stop the kava."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Kava: think liver.",
+          "strategy": "Match each herb to the organ it threatens."
+        },
+        {
+          "id": "cai-f03",
+          "topic": "Nursing process and teaching",
+          "stem": "The nurse teaches a patient about using herbal supplements safely. Select all of the statements that indicate correct understanding.",
+          "objective": "Nursing process and teaching",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "sata",
+          "options": [
+            {
+              "id": "A",
+              "text": "Natural does not mean it is safe with my medicines",
+              "correct": true,
+              "rationale": "Herbal supplements are sold without FDA approval of safety or effectiveness, and products can vary in content. Patients should share every product with all providers, look for third party testing marks such as USP, remember that natural products can interact with drugs, and follow instructions to stop certain herbs, such as ginkgo, before surgery because of bleeding risk."
+            },
+            {
+              "id": "B",
+              "text": "Herbs are FDA approved, so the label dose is safe",
+              "correct": false,
+              "rationale": "Absolute language Supplements are not approved by the FDA for safety or effectiveness before sale, so the label dose is not a guarantee."
+            },
+            {
+              "id": "C",
+              "text": "I will bring all my supplements to every appointment",
+              "correct": true,
+              "rationale": "Herbal supplements are sold without FDA approval of safety or effectiveness, and products can vary in content. Patients should share every product with all providers, look for third party testing marks such as USP, remember that natural products can interact with drugs, and follow instructions to stop certain herbs, such as ginkgo, before surgery because of bleeding risk."
+            },
+            {
+              "id": "D",
+              "text": "I will look for a USP verified mark on the label",
+              "correct": true,
+              "rationale": "Herbal supplements are sold without FDA approval of safety or effectiveness, and products can vary in content. Patients should share every product with all providers, look for third party testing marks such as USP, remember that natural products can interact with drugs, and follow instructions to stop certain herbs, such as ginkgo, before surgery because of bleeding risk."
+            },
+            {
+              "id": "E",
+              "text": "I will stop the ginkgo before surgery as my surgeon says",
+              "correct": true,
+              "rationale": "Herbal supplements are sold without FDA approval of safety or effectiveness, and products can vary in content. Patients should share every product with all providers, look for third party testing marks such as USP, remember that natural products can interact with drugs, and follow instructions to stop certain herbs, such as ginkgo, before surgery because of bleeding risk."
+            },
+            {
+              "id": "F",
+              "text": "If one capsule helps, two will work faster",
+              "correct": false,
+              "rationale": "Absolute language More of a supplement means more risk of toxicity and interactions, not faster benefit."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Disclose everything, choose tested products, natural is not automatically safe.",
+          "strategy": "Reject any statement that assumes regulation or that more is better."
+        },
+        {
+          "id": "cai-f05",
+          "topic": "Mind body techniques",
+          "stem": "For each patient, indicate the complementary approach that best fits the need.",
+          "objective": "Mind body techniques",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "matrix",
+          "columns": [
+            "Tai chi",
+            "Biofeedback",
+            "Guided imagery",
+            "Acupressure"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "A patient with chemotherapy nausea who wants a method without needles",
+              "answer": "Acupressure",
+              "rationale": ""
+            },
+            {
+              "id": "r2",
+              "text": "A patient anxious before an MRI enjoys picturing calm places",
+              "answer": "Guided imagery",
+              "rationale": ""
+            },
+            {
+              "id": "r3",
+              "text": "An older adult with two falls this year wants to improve balance",
+              "answer": "Tai chi",
+              "rationale": ""
+            },
+            {
+              "id": "r4",
+              "text": "A patient with tension headaches wants to learn to relax specific muscles using a monitor",
+              "answer": "Biofeedback",
+              "rationale": ""
+            }
+          ],
+          "answer": {
+            "r1": "Acupressure",
+            "r2": "Guided imagery",
+            "r3": "Tai chi",
+            "r4": "Biofeedback"
+          },
+          "takeaway": "Tai chi has strong evidence for improving balance and preventing falls in older adults. Biofeedback uses a monitor of muscle tension, temperature or heart rate to teach control of a body response, and it helps tension headaches. Guided imagery uses a self chosen, calming mental image to lower anxiety. Acupressure applies pressure to points such as the wrist point used for nausea, without needles. Match the therapy to how it works: movement, feedback, image or pressure.",
+          "strategy": "Find the cue in each patient that names the mechanism."
+        },
+        {
+          "id": "cai-f06",
+          "topic": "Traditional and energy therapies",
+          "stem": "Two hours after a cervical spine manipulation, a patient calls the clinic reporting dizziness, double vision and slurred speech. What should the nurse tell the patient?",
+          "objective": "Traditional and energy therapies",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Call 911 now",
+              "correct": true,
+              "rationale": "Rarely, neck manipulation can tear a vertebral artery, causing a posterior circulation stroke. Dizziness, double vision, slurred speech, difficulty swallowing or an unsteady gait after neck manipulation are emergencies. Calling emergency services gets the patient to stroke care fastest."
+            },
+            {
+              "id": "B",
+              "text": "Lie down and call back in 15 minutes",
+              "correct": false,
+              "rationale": "Correct but premature Rest suits mild soreness after manipulation. Neurological symptoms need emergency care, and waiting loses time for treatment."
+            },
+            {
+              "id": "C",
+              "text": "Apply ice to the neck for 20 minutes",
+              "correct": false,
+              "rationale": "Correct action, wrong question Ice eases muscle soreness, which is a common and expected effect. It does nothing for signs of stroke."
+            },
+            {
+              "id": "D",
+              "text": "See the chiropractor tomorrow",
+              "correct": false,
+              "rationale": "Correct but premature Follow up with the practitioner is reasonable for routine soreness, not for symptoms of a possible stroke."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Neuro symptoms after neck manipulation: treat as a stroke.",
+          "strategy": "Separate expected soreness from new neurological deficits."
+        },
+        {
+          "id": "cai-f07",
+          "topic": "Herbs and natural products",
+          "stem": "A patient starting radiation for head and neck cancer plans to take high dose antioxidant supplements \"to protect healthy cells.\" Which response by the nurse is best?",
+          "objective": "Herbs and natural products",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"Ask your oncology team first, since antioxidants may reduce radiation's effect.\"",
+              "correct": true,
+              "rationale": "Radiation and some chemotherapy drugs kill cancer cells partly through oxidative damage. High dose antioxidant supplements may blunt that effect, so oncology teams usually advise against them during treatment. The nurse supports the patient's wish to protect healthy tissue and directs the decision to the oncology team."
+            },
+            {
+              "id": "B",
+              "text": "\"Antioxidants protect healthy cells, so starting them now is a good idea.\"",
+              "correct": false,
+              "rationale": "Near miss concept This repeats the patient's reasoning. The same protective effect may also protect cancer cells from radiation."
+            },
+            {
+              "id": "C",
+              "text": "\"Supplements are safe if they are labeled natural and organic.\"",
+              "correct": false,
+              "rationale": "Absolute language Natural and organic labels say nothing about safety or interactions with treatment."
+            },
+            {
+              "id": "D",
+              "text": "\"Take them only on days you do not have radiation.\"",
+              "correct": false,
+              "rationale": "Near miss concept Spacing doses sounds like a compromise, but radiation effects continue between sessions, so this does not remove the concern."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Antioxidant supplements during radiation: ask the oncology team first.",
+          "strategy": "Respect the goal, then check the supplement against the treatment."
+        },
+        {
           "id": "cai-u01",
           "topic": "Nursing process and teaching",
           "stem": "A 70 year old patient with chronic low back pain takes hydrocodone and takes warfarin for atrial fibrillation. The patient wants to reduce the opioid and try complementary therapies. At the clinic visit, the nurse collects the data listed. Classify each finding.",
           "objective": "Nursing process and teaching",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 1,
@@ -11155,10 +11598,8 @@
           "objective": "Herbs and natural products",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 2,
@@ -11253,10 +11694,8 @@
           "objective": "Herbs and natural products",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 3,
@@ -11301,10 +11740,8 @@
           "objective": "Nursing process and teaching",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 4,
@@ -11366,10 +11803,8 @@
           "objective": "Mind body techniques",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 5,
@@ -11426,10 +11861,8 @@
           "objective": "Nursing process and teaching",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "caiu",
           "caseStep": 6,
@@ -12103,6 +12536,109 @@
           "answer": "C",
           "takeaway": "The liver makes the factors and portal hypertension traps the platelets. Both at once.",
           "strategy": "No heparin in the stem rules out one option on its face, which is the detail to look for."
+        },
+        {
+          "id": "ig33-f02",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "Which laboratory result reflects the breakdown of a clot rather than its formation?",
+          "objective": "Explain clot formation and breakdown mechanisms",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Prolonged prothrombin time",
+              "correct": false,
+              "rationale": "Label instead of mechanism A prolonged prothrombin time means clotting factors are low or blocked, so clots form slowly. It says nothing about clots being dissolved."
+            },
+            {
+              "id": "B",
+              "text": "Low platelet count",
+              "correct": false,
+              "rationale": "Near miss concept Platelets are consumed when clots form. A low count can come with clotting, poor production or destruction, but not specifically with breakdown."
+            },
+            {
+              "id": "C",
+              "text": "Elevated D dimer",
+              "correct": true,
+              "rationale": "When plasmin breaks down cross linked fibrin, fragments called D dimer are released. An elevated D dimer therefore shows that a clot has formed and is being broken down, as with a deep vein thrombosis, pulmonary embolism or DIC. Fibrinogen, platelets and clotting times reflect the formation side of hemostasis."
+            },
+            {
+              "id": "D",
+              "text": "Low fibrinogen level",
+              "correct": false,
+              "rationale": "Near miss concept Fibrinogen falls when it is used up making fibrin, as in DIC, so this is a sign of clot formation consuming the supply, not of clot breakdown."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "D dimer is a breakdown product: it rises only after fibrin has formed and been dissolved.",
+          "strategy": "Sort each lab into the formation side or the breakdown side before choosing."
+        },
+        {
+          "id": "ig33-f10",
+          "topic": "Describe major blood components and their functions",
+          "stem": "Select all of the accurate statements about blood components.",
+          "objective": "Describe major blood components and their functions",
+          "tags": [
+            "Concepts",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "sata",
+          "options": [
+            {
+              "id": "A",
+              "text": "Neutrophils are the first white cells to respond to bacteria",
+              "correct": true,
+              "rationale": "Neutrophils arrive first at a bacterial infection and engulf the organisms. Red cells circulate about 120 days before the spleen removes them. Albumin, made by the liver, creates the oncotic pressure that holds water in the vessels. Eosinophils increase with allergic reactions and parasitic infections. Platelets, like all blood cells, are made in the bone marrow."
+            },
+            {
+              "id": "B",
+              "text": "Platelets are produced mainly in the spleen",
+              "correct": false,
+              "rationale": "Near miss concept The spleen stores about a third of the platelets and removes old ones, which makes this tempting. Platelets are made in the bone marrow from megakaryocytes."
+            },
+            {
+              "id": "C",
+              "text": "Red blood cells live about 120 days",
+              "correct": true,
+              "rationale": "Neutrophils arrive first at a bacterial infection and engulf the organisms. Red cells circulate about 120 days before the spleen removes them. Albumin, made by the liver, creates the oncotic pressure that holds water in the vessels. Eosinophils increase with allergic reactions and parasitic infections. Platelets, like all blood cells, are made in the bone marrow."
+            },
+            {
+              "id": "D",
+              "text": "Albumin keeps fluid inside the blood vessels",
+              "correct": true,
+              "rationale": "Neutrophils arrive first at a bacterial infection and engulf the organisms. Red cells circulate about 120 days before the spleen removes them. Albumin, made by the liver, creates the oncotic pressure that holds water in the vessels. Eosinophils increase with allergic reactions and parasitic infections. Platelets, like all blood cells, are made in the bone marrow."
+            },
+            {
+              "id": "E",
+              "text": "Eosinophils rise with allergies and parasites",
+              "correct": true,
+              "rationale": "Neutrophils arrive first at a bacterial infection and engulf the organisms. Red cells circulate about 120 days before the spleen removes them. Albumin, made by the liver, creates the oncotic pressure that holds water in the vessels. Eosinophils increase with allergic reactions and parasitic infections. Platelets, like all blood cells, are made in the bone marrow."
+            },
+            {
+              "id": "F",
+              "text": "Lymphocytes are the main cells that engulf bacteria",
+              "correct": false,
+              "rationale": "Near miss concept Lymphocytes direct immunity, making antibodies and attacking infected cells. Engulfing bacteria is the work of neutrophils and macrophages."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Marrow makes the cells; the spleen stores and removes them.",
+          "strategy": "Treat each statement as true or false on its own."
         },
         {
           "id": "ig33-01",
@@ -13665,150 +14201,6 @@
           "strategy": "Two cues decide it: the low platelet count rules out the NSAID, and the unchanged spot with normal vital signs means there is nothing new to report."
         },
         {
-          "id": "ig33-x02",
-          "topic": "Connect lab tests with clinical purposes",
-          "stem": "A patient is on day 6 of subcutaneous enoxaparin after a hip replacement. Which result does the nurse report to the provider?",
-          "objective": "Connect lab tests with clinical purposes",
-          "tags": [
-            "application"
-          ],
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Activated partial thromboplastin time 31 seconds",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem Enoxaparin is not monitored with the aPTT, so a normal aPTT is expected and says nothing about the drug's effect."
-            },
-            {
-              "id": "B",
-              "text": "Hemoglobin 11.8 g/dL, down from 12.1 g/dL",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem A drop of 0.3 g/dL after hip surgery is small and expected from postoperative blood loss and fluids. It does not suggest new bleeding."
-            },
-            {
-              "id": "C",
-              "text": "International normalized ratio 1.0",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem The INR measures warfarin effect. Enoxaparin does not change it, so a normal INR is expected."
-            },
-            {
-              "id": "D",
-              "text": "Platelets 105 K/µL, down from 240 K/µL",
-              "correct": true,
-              "rationale": "A platelet count that falls by more than half 5 to 10 days into heparin or enoxaparin suggests heparin induced thrombocytopenia, which needs prompt report."
-            }
-          ],
-          "answer": "D",
-          "takeaway": "INR and aPTT do not measure enoxaparin. What is monitored is bleeding, kidney function and the platelet count; a fall of more than half 5 to 10 days in is reported.",
-          "strategy": "Ask which test actually tracks enoxaparin safety. The two clotting times are normal because the drug does not affect them; the platelet trend is the danger signal."
-        },
-        {
-          "id": "ig33-x03",
-          "topic": "Recognize carbon monoxide poisoning and nursing priorities",
-          "stem": "A patient rescued from a house fire has a headache and is slow to answer questions. Pulse oximetry reads 99% on room air. Which action should the nurse take first?",
-          "objective": "Recognize carbon monoxide poisoning and nursing priorities",
-          "tags": [
-            "application"
-          ],
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Apply 100% oxygen by nonrebreather mask",
-              "correct": true,
-              "rationale": "Carbon monoxide binds hemoglobin, and the pulse oximeter reads carboxyhemoglobin as oxygenated, so 99% is falsely reassuring. Headache and confusion after smoke exposure call for high flow oxygen right away."
-            },
-            {
-              "id": "B",
-              "text": "Draw an arterial blood gas with carboxyhemoglobin",
-              "correct": false,
-              "rationale": "Near miss concept A carboxyhemoglobin level confirms the poisoning, but it is drawn after oxygen is started. Waiting for the result delays treatment."
-            },
-            {
-              "id": "C",
-              "text": "Recheck the oxygen saturation on another finger",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem Rechecking at another site gives the same falsely normal value. The problem is the device, not the finger."
-            },
-            {
-              "id": "D",
-              "text": "Give acetaminophen for the headache as prescribed",
-              "correct": false,
-              "rationale": "Near miss concept The headache comes from poor oxygen delivery to the brain. Treating the symptom leaves the cause untreated."
-            }
-          ],
-          "answer": "A",
-          "takeaway": "In suspected carbon monoxide poisoning, a normal pulse oximetry value is not reassuring. Start 100% oxygen by nonrebreather first, then confirm with a carboxyhemoglobin level.",
-          "strategy": "Weigh the cue against the number: smoke exposure plus headache and confusion outranks a 99% value the device cannot get right."
-        },
-        {
-          "id": "ig33-x04",
-          "topic": "Identify environmental exposures affecting blood health",
-          "stem": "The occupational health nurse reviews six workers with new blood or oxygen related complaints. For each worker, indicate the environmental exposure the nurse most suspects.",
-          "objective": "Identify environmental exposures affecting blood health",
-          "tags": [
-            "application"
-          ],
-          "difficulty": "difficult",
-          "type": "matrix",
-          "columns": [
-            "Lead",
-            "Benzene",
-            "Carbon monoxide"
-          ],
-          "rows": [
-            {
-              "id": "r1",
-              "text": "Forklift driver in a closed propane warehouse with headaches that ease on weekends",
-              "answer": "Carbon monoxide",
-              "rationale": ""
-            },
-            {
-              "id": "r2",
-              "text": "Painter scraping old paint off a 1930s bridge with fatigue and anemia",
-              "answer": "Lead",
-              "rationale": ""
-            },
-            {
-              "id": "r3",
-              "text": "Refinery worker with bruising, frequent infections and low counts of all blood cells",
-              "answer": "Benzene",
-              "rationale": ""
-            },
-            {
-              "id": "r4",
-              "text": "Home renovator sanding window frames in an older house, with abdominal pain and anemia",
-              "answer": "Lead",
-              "rationale": ""
-            },
-            {
-              "id": "r5",
-              "text": "Mechanic who runs engines in a closed garage, now with headache and nausea",
-              "answer": "Carbon monoxide",
-              "rationale": ""
-            },
-            {
-              "id": "r6",
-              "text": "Gas station attendant with fatigue and a falling platelet count over a year",
-              "answer": "Benzene",
-              "rationale": ""
-            }
-          ],
-          "answer": {
-            "r1": "Carbon monoxide",
-            "r2": "Lead",
-            "r3": "Benzene",
-            "r4": "Lead",
-            "r5": "Carbon monoxide",
-            "r6": "Benzene"
-          },
-          "takeaway": "Fuel burning engines indoors produce carbon monoxide. Symptoms that improve away from the site point to an exposure at work. Old paint is a major lead source. Lead blocks heme production, which causes anemia. Benzene damages the bone marrow itself, so every cell line can fall: bleeding, infection and anemia. Sanding releases lead dust. Abdominal pain with anemia is a classic lead picture. Running engines in a closed space builds up carbon monoxide, which binds hemoglobin and starves tissues of oxygen. Gasoline vapor contains benzene, a marrow toxin. A slow fall in counts fits long term exposure. Lead comes from old paint, dust and soil and causes anemia by blocking heme production. Benzene from gasoline and industry harms the marrow, lowering all counts. Carbon monoxide from burning fuel in closed spaces binds hemoglobin.",
-          "strategy": "Match the source first, then confirm with the blood effect: anemia alone fits lead, all cell lines low fits benzene, headache that clears away from the site fits carbon monoxide."
-        },
-        {
           "id": "ig33-x05",
           "topic": "Connect lab tests with clinical purposes",
           "stem": "A patient on a continuous heparin infusion has an activated partial thromboplastin time (aPTT) of 118 seconds; the target range is 60 to 80 seconds. The patient has new oozing at an old IV site and the gums bleed with brushing. Blood pressure is 124/76 mm Hg and heart rate 88/min. Which action should the nurse take first?",
@@ -14157,158 +14549,13 @@
           "strategy": "Know which lab moves first: the reticulocyte count, then hemoglobin."
         },
         {
-          "id": "ig33-h03",
-          "topic": "Recognize carbon monoxide poisoning and nursing priorities",
-          "stem": "Three members of one household arrive in winter with headaches and nausea. One is confused, with an oxygen saturation of 99% on room air by pulse oximeter. What should the nurse do first for the confused patient?",
-          "objective": "Recognize carbon monoxide poisoning and nursing priorities",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Obtain a carboxyhemoglobin level to confirm exposure",
-              "correct": false,
-              "rationale": "Correct but premature This is tempting because confirming a diagnosis before treating usually feels safer. Here the level takes time to result, and every minute of exposure keeps oxygen off hemoglobin; treatment starts on suspicion and the level is drawn alongside it."
-            },
-            {
-              "id": "B",
-              "text": "Recheck the oxygen saturation on a different finger",
-              "correct": false,
-              "rationale": "Accurate but inert data A standard pulse oximeter cannot tell carboxyhemoglobin from oxygenated hemoglobin, so every finger will read falsely normal. Rechecking treats a misleading number as if it were the problem."
-            },
-            {
-              "id": "C",
-              "text": "Perform a full neurological assessment and document it",
-              "correct": false,
-              "rationale": "Documenting instead of acting Confusion is a cue that the brain is hypoxic. A full assessment and charting delay the one intervention that reverses the cause."
-            },
-            {
-              "id": "D",
-              "text": "Apply 100% oxygen by nonrebreather mask",
-              "correct": true,
-              "rationale": "Carbon monoxide binds hemoglobin far more tightly than oxygen, and a standard pulse oximeter reads carboxyhemoglobin as if it were oxygenated, so the saturation is falsely normal. A household cluster in winter with headache, nausea and confusion is carbon monoxide until proven otherwise. High flow 100% oxygen speeds removal of carbon monoxide from hemoglobin and is started before any confirming level returns."
-            }
-          ],
-          "answer": "D",
-          "takeaway": "Suspected carbon monoxide: 100% oxygen now; the oximeter lies.",
-          "strategy": "Treat on suspicion when the test is slow and the monitor is unreliable."
-        },
-        {
-          "id": "ig33-h02",
-          "topic": "Describe major blood components and their functions",
-          "stem": "A patient with cirrhosis has oozing gums, bruises on the forearms and pitting edema of both legs. The platelet count is normal. Which explanation best links the findings?",
-          "objective": "Describe major blood components and their functions",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "multiple_choice",
-          "options": [
-            {
-              "id": "A",
-              "text": "Portal hypertension forces fluid and blood out of vessels",
-              "correct": false,
-              "rationale": "Near miss concept Portal hypertension is real in cirrhosis and causes ascites and varices. It does not explain oozing gums in a patient with a normal platelet count, and it is a pressure problem, not a protein problem."
-            },
-            {
-              "id": "B",
-              "text": "A low red cell count lowers the plasma oncotic pressure",
-              "correct": false,
-              "rationale": "Near miss concept Oncotic pressure comes from plasma proteins, mainly albumin, not from red cells. This option names the right mechanism but blames the wrong blood component."
-            },
-            {
-              "id": "C",
-              "text": "The liver makes both clotting factors and albumin",
-              "correct": true,
-              "rationale": "Plasma proteins come from the liver. When the liver fails, clotting factor production falls, so the patient bleeds even with normal platelets, and albumin falls, so oncotic pressure drops and fluid leaks into the tissues. One organ explains both findings."
-            },
-            {
-              "id": "D",
-              "text": "Low platelets cause both bleeding and capillary leak",
-              "correct": false,
-              "rationale": "Accurate but inert data Low platelets are the usual first thought for gum bleeding and bruising, but the stem gives a normal platelet count. That one value rules this option out."
-            }
-          ],
-          "answer": "C",
-          "takeaway": "Liver failure: bleeding and edema from missing plasma proteins.",
-          "strategy": "Use the normal platelet count to rule out the obvious answer."
-        },
-        {
-          "id": "ig33-h3",
-          "topic": "Understand nursing care before and after bone marrow tests",
-          "stem": "A patient with a platelet count of 40,000/mm³ returns from a posterior iliac crest bone marrow aspiration. Select all of the nursing actions that are appropriate.",
-          "objective": "Understand nursing care before and after bone marrow tests",
-          "tags": [
-            "application",
-            "new"
-          ],
-          "new": true,
-          "difficulty": "difficult",
-          "type": "sata",
-          "options": [
-            {
-              "id": "A",
-              "text": "Offer acetaminophen for site discomfort",
-              "correct": true,
-              "rationale": "After the procedure, pressure is held until bleeding stops, the site is inspected and palpated for a hematoma, and discomfort is treated with acetaminophen rather than aspirin or nonsteroidal anti inflammatory drugs. A firm, increasingly painful swelling suggests bleeding into the tissue and is reported."
-            },
-            {
-              "id": "B",
-              "text": "Accept a dry dressing as proof there is no bleeding",
-              "correct": false,
-              "rationale": "Expected finding offered as a problem A dry dressing is reassuring on most procedure sites. With low platelets, blood can collect under the skin as a hematoma while the dressing stays dry, so the nurse looks and feels beneath it."
-            },
-            {
-              "id": "C",
-              "text": "Report increasing pain with a firm swelling at the site",
-              "correct": true,
-              "rationale": "After the procedure, pressure is held until bleeding stops, the site is inspected and palpated for a hematoma, and discomfort is treated with acetaminophen rather than aspirin or nonsteroidal anti inflammatory drugs. A firm, increasingly painful swelling suggests bleeding into the tissue and is reported."
-            },
-            {
-              "id": "D",
-              "text": "Give ibuprofen for site pain to reduce inflammation",
-              "correct": false,
-              "rationale": "Near miss concept Ibuprofen relieves the pain, which is why it tempts. It also impairs platelet function, and this patient already has too few platelets."
-            },
-            {
-              "id": "E",
-              "text": "Feel under the dressing for a firm, swelling area",
-              "correct": true,
-              "rationale": "After the procedure, pressure is held until bleeding stops, the site is inspected and palpated for a hematoma, and discomfort is treated with acetaminophen rather than aspirin or nonsteroidal anti inflammatory drugs. A firm, increasingly painful swelling suggests bleeding into the tissue and is reported."
-            },
-            {
-              "id": "F",
-              "text": "Apply firm pressure to the site until bleeding stops",
-              "correct": true,
-              "rationale": "After the procedure, pressure is held until bleeding stops, the site is inspected and palpated for a hematoma, and discomfort is treated with acetaminophen rather than aspirin or nonsteroidal anti inflammatory drugs. A firm, increasingly painful swelling suggests bleeding into the tissue and is reported."
-            }
-          ],
-          "answer": [
-            "A",
-            "C",
-            "E",
-            "F"
-          ],
-          "takeaway": "Low platelets after a marrow test: pressure, palpate, acetaminophen.",
-          "strategy": "Ask which option protects platelets and which only looks at the surface."
-        },
-        {
           "id": "ig33-h4",
           "topic": "Recognize hematologic abnormalities from assessments",
           "stem": "The nurse receives report on four patients. Which patient should the nurse assess first?",
           "objective": "Recognize hematologic abnormalities from assessments",
           "tags": [
-            "application",
-            "new"
+            "application"
           ],
-          "new": true,
           "difficulty": "difficult",
           "type": "multiple_choice",
           "options": [
@@ -14342,136 +14589,216 @@
           "strategy": "Choose the unexpected, acute finding over the expected or borderline one."
         },
         {
-          "id": "ig33-h5",
-          "topic": "Connect lab tests with clinical purposes",
-          "stem": "Ten minutes into a red blood cell transfusion, a patient reports chills and low back pain. The temperature is 38.6 °C, up from 37.0 °C, and the blood pressure has dropped from 128/76 to 96/58. Complete the diagram: the condition the patient is most likely experiencing, two actions the nurse takes, and two parameters to monitor.",
-          "objective": "Connect lab tests with clinical purposes",
+          "id": "ig33-f01",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "Forty minutes into an alteplase infusion for an acute ischemic stroke, a patient reports a sudden, severe headache and vomits. Blood pressure is 186/104 mm Hg, up from 168/92. What should the nurse do first?",
+          "objective": "Explain clot formation and breakdown mechanisms",
           "tags": [
             "application",
-            "new"
+            "new",
+            "Final"
           ],
           "new": true,
           "difficulty": "difficult",
-          "type": "bowtie",
-          "pools": {
-            "actions": {
-              "label": "Actions to take",
-              "select": 2,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "Stop the transfusion",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "Slow the transfusion rate and recheck in 15 minutes",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "Give the prescribed acetaminophen and continue the transfusion",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "D",
-                  "text": "Flush the remaining blood through with normal saline",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "E",
-                  "text": "Keep the IV access open with normal saline using new tubing",
-                  "correct": true,
-                  "rationale": ""
-                }
-              ]
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Stop the alteplase infusion",
+              "correct": true,
+              "rationale": "Alteplase converts plasminogen to plasmin, which breaks down fibrin in every clot, not only the one blocking the artery. A sudden severe headache, vomiting, rising blood pressure or a drop in consciousness during or after the infusion suggests intracranial hemorrhage. The nurse stops the infusion first, then notifies the provider and prepares for an emergency CT scan. Treating the pressure and drawing labs follow."
             },
-            "condition": {
-              "label": "Condition",
-              "select": 1,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "Febrile nonhemolytic reaction",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "Acute hemolytic transfusion reaction",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "Circulatory overload",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "D",
-                  "text": "Mild allergic reaction",
-                  "correct": false,
-                  "rationale": ""
-                }
-              ]
+            {
+              "id": "B",
+              "text": "Give the prescribed IV labetalol",
+              "correct": false,
+              "rationale": "Correct but premature The pressure does need treatment, which makes this tempting. But a sudden severe headache with vomiting during a fibrinolytic means bleeding in the brain until proven otherwise, and lowering the pressure does nothing to stop more clot dissolving drug from entering."
             },
-            "parameters": {
-              "label": "Parameters to monitor",
-              "select": 2,
-              "options": [
-                {
-                  "id": "A",
-                  "text": "Skin for hives only",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "B",
-                  "text": "Serum sodium",
-                  "correct": false,
-                  "rationale": ""
-                },
-                {
-                  "id": "C",
-                  "text": "Blood pressure",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "D",
-                  "text": "Urine output and color",
-                  "correct": true,
-                  "rationale": ""
-                },
-                {
-                  "id": "E",
-                  "text": "Blood glucose",
-                  "correct": false,
-                  "rationale": ""
-                }
-              ]
+            {
+              "id": "C",
+              "text": "Repeat the full neurological assessment",
+              "correct": false,
+              "rationale": "Correct but premature Assessment before intervention is usually right, but the cues already point to intracranial hemorrhage. Every minute the infusion runs adds drug that breaks down clots, including the one trying to seal the bleed."
+            },
+            {
+              "id": "D",
+              "text": "Draw blood for coagulation studies",
+              "correct": false,
+              "rationale": "Correct action, wrong question Coagulation studies will be ordered, but they do not stop the bleeding. Stopping the drug is the step that limits harm right now."
             }
-          },
+          ],
+          "answer": "A",
+          "takeaway": "Bleeding signs on a fibrinolytic: stop the drug before anything else.",
+          "strategy": "Ask which option removes the cause of the harm. The others manage its effects."
+        },
+        {
+          "id": "ig33-f03",
+          "topic": "Recognize hematologic abnormalities from assessments",
+          "stem": "A patient with a slowly developing anemia has a hemoglobin of 7.1 g/dL. Select all of the findings the nurse expects as the body compensates for the anemia.",
+          "objective": "Recognize hematologic abnormalities from assessments",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "sata",
+          "options": [
+            {
+              "id": "A",
+              "text": "Shortness of breath when climbing stairs",
+              "correct": true,
+              "rationale": "With fewer red cells, each heartbeat delivers less oxygen, so the heart speeds up and pumps faster, thinner blood that can create a flow murmur. Breathlessness appears with exertion, when demand rises, and less hemoglobin shows as pale conjunctivae, palms and nail beds. Cyanosis needs deoxygenated hemoglobin to be visible, so it is a poor sign of anemia."
+            },
+            {
+              "id": "B",
+              "text": "Clubbing of the fingertips",
+              "correct": false,
+              "rationale": "Label instead of mechanism Clubbing comes from long standing low oxygen in the blood, as in chronic lung or heart disease. Anemia lowers how much oxygen the blood can carry but does not cause clubbing."
+            },
+            {
+              "id": "C",
+              "text": "Central cyanosis of the lips",
+              "correct": false,
+              "rationale": "Near miss concept Cyanosis appears when about 5 g/dL of hemoglobin is deoxygenated. With so little hemoglobin, severe anemia makes cyanosis less likely, not more, which is why pallor, not blue lips, is the anemia finding."
+            },
+            {
+              "id": "D",
+              "text": "Heart rate of 112/min at rest",
+              "correct": true,
+              "rationale": "With fewer red cells, each heartbeat delivers less oxygen, so the heart speeds up and pumps faster, thinner blood that can create a flow murmur. Breathlessness appears with exertion, when demand rises, and less hemoglobin shows as pale conjunctivae, palms and nail beds. Cyanosis needs deoxygenated hemoglobin to be visible, so it is a poor sign of anemia."
+            },
+            {
+              "id": "E",
+              "text": "Pale conjunctivae",
+              "correct": true,
+              "rationale": "With fewer red cells, each heartbeat delivers less oxygen, so the heart speeds up and pumps faster, thinner blood that can create a flow murmur. Breathlessness appears with exertion, when demand rises, and less hemoglobin shows as pale conjunctivae, palms and nail beds. Cyanosis needs deoxygenated hemoglobin to be visible, so it is a poor sign of anemia."
+            },
+            {
+              "id": "F",
+              "text": "A soft systolic murmur",
+              "correct": true,
+              "rationale": "With fewer red cells, each heartbeat delivers less oxygen, so the heart speeds up and pumps faster, thinner blood that can create a flow murmur. Breathlessness appears with exertion, when demand rises, and less hemoglobin shows as pale conjunctivae, palms and nail beds. Cyanosis needs deoxygenated hemoglobin to be visible, so it is a poor sign of anemia."
+            }
+          ],
+          "answer": [
+            "A",
+            "D",
+            "E",
+            "F"
+          ],
+          "takeaway": "Anemia: fast heart, flow murmur, exertional dyspnea, pallor. Not cyanosis.",
+          "strategy": "Ask whether each finding comes from too little oxygen carrying capacity or from too little oxygen in the lungs."
+        },
+        {
+          "id": "ig33-f04",
+          "topic": "Connect lab tests with clinical purposes",
+          "stem": "The nurse reviews morning laboratory results. For each result, indicate whether it is expected for the patient's therapy or requires follow up.",
+          "objective": "Connect lab tests with clinical purposes",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "matrix",
+          "columns": [
+            "Expected for the therapy",
+            "Requires follow up"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "INR 2.5 in a patient taking warfarin for atrial fibrillation",
+              "answer": "Expected for the therapy",
+              "rationale": ""
+            },
+            {
+              "id": "r2",
+              "text": "Platelets 92,000/mm³, down from 210,000/mm³, on day 7 of heparin",
+              "answer": "Requires follow up",
+              "rationale": ""
+            },
+            {
+              "id": "r3",
+              "text": "INR 1.0 in a patient on enoxaparin",
+              "answer": "Expected for the therapy",
+              "rationale": ""
+            },
+            {
+              "id": "r4",
+              "text": "INR 4.9 in a patient taking warfarin, with no bleeding",
+              "answer": "Requires follow up",
+              "rationale": ""
+            },
+            {
+              "id": "r5",
+              "text": "Reticulocyte count rising 7 days after starting oral iron",
+              "answer": "Expected for the therapy",
+              "rationale": ""
+            },
+            {
+              "id": "r6",
+              "text": "aPTT 2 times control on a heparin infusion",
+              "answer": "Expected for the therapy",
+              "rationale": ""
+            }
+          ],
           "answer": {
-            "actions": [
-              "A",
-              "E"
-            ],
-            "condition": [
-              "B"
-            ],
-            "parameters": [
-              "C",
-              "D"
-            ]
+            "r1": "Expected for the therapy",
+            "r2": "Requires follow up",
+            "r3": "Expected for the therapy",
+            "r4": "Requires follow up",
+            "r5": "Expected for the therapy",
+            "r6": "Expected for the therapy"
           },
-          "takeaway": "Chills, back pain, fever and falling blood pressure within minutes of starting a red cell transfusion point to an acute hemolytic reaction, in which the recipient's antibodies destroy the donor cells. A febrile nonhemolytic reaction causes fever and chills without hypotension or back pain. The nurse stops the transfusion and keeps the vein open with normal saline through new tubing so no more donor blood enters, then notifies the provider and blood bank. Hemoglobin released from the destroyed cells can injure the kidneys, so urine output and color are watched, along with blood pressure for shock. Slowing the rate, giving acetaminophen and continuing, or flushing the remaining blood all expose the patient to more incompatible cells. Hemolytic reaction: stop, new tubing with saline, watch urine and pressure.",
-          "strategy": "Back pain and hypotension separate hemolysis from a simple fever."
+          "takeaway": "Warfarin is monitored with the INR; 2 to 3 is the usual goal for atrial fibrillation, and 4.9 is above it even without bleeding. A heparin infusion is monitored with the aPTT, usually kept at about 1.5 to 2.5 times control. A platelet drop of 50% or more 5 to 10 days into heparin suggests heparin induced thrombocytopenia. Enoxaparin does not change the INR, so a normal INR is expected and does not mean the drug is not working. Rising reticulocytes a week into iron show the marrow is responding. Match each drug to its own lab, then judge the number against that drug's goal.",
+          "strategy": "A normal value can be expected, and an abnormal value can be the goal."
+        },
+        {
+          "id": "ig33-f08",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "A patient who has been NPO for 10 days and is receiving broad spectrum antibiotics now oozes blood from IV sites. The prothrombin time is prolonged, the platelet count is 240,000/mm³ and liver enzymes are normal. Which explanation is most likely?",
+          "objective": "Explain clot formation and breakdown mechanisms",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "new": true,
+          "difficulty": "difficult",
+          "type": "multiple_choice",
+          "options": [
+            {
+              "id": "A",
+              "text": "Disseminated intravascular coagulation",
+              "correct": false,
+              "rationale": "Near miss concept DIC also prolongs clotting times, but it consumes platelets and fibrinogen. A normal platelet count makes it unlikely."
+            },
+            {
+              "id": "B",
+              "text": "Liver failure reducing the liver's production of clotting factors",
+              "correct": false,
+              "rationale": "Near miss concept The liver makes clotting factors, and liver failure would fit the prolonged time. Normal liver enzymes and no liver history point instead to a missing ingredient the liver needs."
+            },
+            {
+              "id": "C",
+              "text": "Too little vitamin K for clotting factor production",
+              "correct": true,
+              "rationale": "The liver needs vitamin K to make clotting factors II, VII, IX and X. Vitamin K comes from food and from gut bacteria. A patient with no oral intake on broad spectrum antibiotics loses both sources, so the prothrombin time lengthens while platelets stay normal. Vitamin K replacement corrects it."
+            },
+            {
+              "id": "D",
+              "text": "Antibiotics destroying circulating platelets",
+              "correct": false,
+              "rationale": "Accurate but inert data Some drugs do lower platelets, but the count here is normal. The bleeding comes from a clotting factor problem, which the prolonged prothrombin time shows."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "NPO plus antibiotics plus a long PT with normal platelets: think vitamin K.",
+          "strategy": "Use the normal values to rule out the tempting answers."
         },
         {
           "id": "ig33-u01",
@@ -14480,10 +14807,8 @@
           "objective": "Recognize hematologic abnormalities from assessments",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 1,
@@ -14551,10 +14876,8 @@
           "objective": "Connect lab tests with clinical purposes",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 2,
@@ -14649,10 +14972,8 @@
           "objective": "Recognize hematologic abnormalities from assessments",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 3,
@@ -14697,10 +15018,8 @@
           "objective": "Connect lab tests with clinical purposes",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 4,
@@ -14762,10 +15081,8 @@
           "objective": "Connect lab tests with clinical purposes",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 5,
@@ -14822,10 +15139,8 @@
           "objective": "Connect lab tests with clinical purposes",
           "tags": [
             "Concepts",
-            "case-study",
-            "new"
+            "case-study"
           ],
-          "new": true,
           "difficulty": "difficult",
           "caseGroup": "ig33u",
           "caseStep": 6,

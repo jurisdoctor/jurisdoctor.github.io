@@ -29,6 +29,9 @@ interface ChoiceType {
   text: string;
 }
 
+const STEADY = 12;
+const CLOSING = /^[.,;:!?)\]]+/;
+
 // One blank in a sentence: a small field that opens a panel of choices, picked
 // with the mouse or the arrow keys and Enter, closed with Escape or a press
 // outside.
@@ -55,6 +58,7 @@ const Blank = ({
   const panel = useRef<HTMLUListElement>(null);
   const shift = useKeepInView(panel, shown);
   const current = choices.find((choice) => choice.id === value);
+  const steady = choices.every((choice) => choice.text.length <= STEADY);
 
   useEffect(() => {
     if (!shown) return;
@@ -103,7 +107,7 @@ const Blank = ({
     <span
       ref={root}
       onKeyDown={onKeyDown}
-      className="relative mx-1 inline-block max-w-[calc(100%-0.5rem)] align-middle"
+      className="relative mx-1 inline-block max-w-[min(20rem,calc(100%-1rem))] whitespace-normal align-middle"
     >
       <button
         type="button"
@@ -112,25 +116,26 @@ const Blank = ({
         aria-haspopup="listbox"
         aria-expanded={shown}
         onClick={() => (shown ? setShown(false) : show())}
-        className={`inline-flex max-w-[min(20rem,100%)] items-center justify-between gap-x-2 rounded-lg border-2 border-solid px-3 py-0.5 text-left text-sm font-bold outline-none duration-300 focus-visible:ring-2 focus-visible:ring-[var(--primary-color)] disabled:cursor-default ${tone}`}
+        className={`inline-flex min-w-[6.5rem] max-w-full items-center justify-between gap-x-2 rounded-lg border-2 border-solid px-3 py-0.5 text-left text-sm font-bold outline-none duration-300 focus-visible:ring-2 focus-visible:ring-[var(--primary-color)] disabled:cursor-default ${tone}`}
       >
         <span className="grid min-w-0">
           <span
-            className={`col-start-1 row-start-1 truncate ${current ? "" : "font-normal"}`}
+            className={`col-start-1 row-start-1 break-words ${current ? "" : "font-normal"}`}
           >
             {current?.text ?? "Select"}
           </span>
-          {["Select", ...choices.map((choice) => choice.text)].map(
-            (text, index) => (
-              <span
-                key={index}
-                aria-hidden
-                className="invisible col-start-1 row-start-1 h-0 overflow-hidden whitespace-nowrap font-bold"
-              >
-                {text}
-              </span>
-            ),
-          )}
+          {steady &&
+            ["Select", ...choices.map((choice) => choice.text)].map(
+              (text, index) => (
+                <span
+                  key={index}
+                  aria-hidden
+                  className="invisible col-start-1 row-start-1 h-0 overflow-hidden whitespace-nowrap font-bold"
+                >
+                  {text}
+                </span>
+              ),
+            )}
         </span>
         {mark && <span className="shrink-0">{mark}</span>}
         {!disabled && (
@@ -228,7 +233,14 @@ const Cloze = ({
       >
         {parts.map((part, index) => {
           const hit = part.match(/^\[\[(\d+)\]\]$/);
-          if (!hit) return <Fragment key={index}>{part}</Fragment>;
+          if (!hit) {
+            const follows = /^\[\[\d+\]\]$/.test(parts[index - 1] ?? "");
+            return (
+              <Fragment key={index}>
+                {follows ? part.replace(CLOSING, "") : part}
+              </Fragment>
+            );
+          }
 
           const id = Number(hit[1]);
           const blank = blankOf(id);
@@ -244,20 +256,24 @@ const Cloze = ({
               ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-soft)] text-[var(--title-color)]"
               : "border-transparent bg-[var(--container-color)] text-[var(--muted-color)] hover:text-[var(--title-color)]";
 
+          const closing = parts[index + 1]?.match(CLOSING)?.[0];
+
           return (
-            <Blank
-              key={index}
-              label={`Blank ${id}`}
-              choices={blank.options.map((option) => ({
-                id: option.id,
-                text: option.text,
-              }))}
-              value={chosen ?? ""}
-              disabled={answered}
-              tone={tone}
-              mark={answered ? (right ? " ✅" : " ❌") : ""}
-              onPick={(next) => setPicks((prev) => ({ ...prev, [id]: next }))}
-            />
+            <span key={index} className="whitespace-nowrap">
+              <Blank
+                label={`Blank ${id}`}
+                choices={blank.options.map((option) => ({
+                  id: option.id,
+                  text: option.text,
+                }))}
+                value={chosen ?? ""}
+                disabled={answered}
+                tone={tone}
+                mark={answered ? (right ? " ✅" : " ❌") : ""}
+                onPick={(next) => setPicks((prev) => ({ ...prev, [id]: next }))}
+              />
+              {closing}
+            </span>
           );
         })}
       </div>

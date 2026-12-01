@@ -12,6 +12,7 @@ import { PiCaretDownBold, PiStar, PiStarFill } from "react-icons/pi";
 import Flash from "./Flash";
 import { useKeepInView } from "./KeepInView";
 import Glow from "./Glow";
+import Gavel from "./Gavel";
 import { flameHueAt, caseShade } from "./FlamePalette";
 import {
   ChapterType,
@@ -772,6 +773,14 @@ const ChapterSet = ({
                       className="pointer-events-none absolute -right-1 -top-1 text-[11px] leading-none"
                     >
                       ⭐
+                    </span>
+                  ) : hasTag(question, "final") ? (
+                    <span
+                      aria-label="Final exam question"
+                      title="Final exam question"
+                      className="pointer-events-none absolute -right-1 -top-1"
+                    >
+                      <Gavel />
                     </span>
                   ) : hasTag(question, "jeopardy") ? (
                     <span
