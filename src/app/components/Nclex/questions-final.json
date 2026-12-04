@@ -2422,6 +2422,83 @@
           "objective": "Types of loss and grief"
         },
         {
+          "id": "eol-n01",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Care during dying and after death",
+          "stem": "Select all of the findings that indicate death has occurred.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cheyne Stokes respirations",
+              "correct": false,
+              "rationale": "These waxing breaths with pauses mean the patient is still breathing. They are a sign death is near, not that it has occurred."
+            },
+            {
+              "id": "B",
+              "text": "Fixed, dilated pupils",
+              "correct": true,
+              "rationale": "Without blood flow to the brain, the pupils dilate and no longer react to light."
+            },
+            {
+              "id": "C",
+              "text": "Pale, waxen skin color",
+              "correct": true,
+              "rationale": "Without circulation, the skin loses its color soon after death."
+            },
+            {
+              "id": "D",
+              "text": "No breathing and no heartbeat",
+              "correct": true,
+              "rationale": "The absence of breathing and a heartbeat is the core sign of death."
+            },
+            {
+              "id": "E",
+              "text": "Relaxed sphincters",
+              "correct": true,
+              "rationale": "Muscle tone is lost, so urine and stool may be released."
+            },
+            {
+              "id": "F",
+              "text": "Mottled, cool knees and feet",
+              "correct": false,
+              "rationale": "Mottling comes from failing circulation while the patient is still alive. It is a sign of approaching death."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Sort each finding: is the body still working, even poorly, or has it stopped?"
+              },
+              {
+                "action": "Remove the others",
+                "detail": "A, F do not fit."
+              }
+            ],
+            "verdict": "B, C, D, E."
+          },
+          "takeaway": "Approaching death: mottling and Cheyne Stokes. Death: no breath, no heartbeat, fixed dilated pupils, relaxed sphincters.",
+          "strategy": "Sort each finding: is the body still working, even poorly, or has it stopped?",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Care during dying and after death"
+        },
+        {
           "id": "eol-x01",
           "type": "matrix",
           "category": "application",
@@ -4262,6 +4339,232 @@
           "objective": "Care during dying and after death"
         },
         {
+          "id": "eol-n02",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Care during dying and after death",
+          "stem": "A patient on home hospice with cancer pain has scheduled oral morphine but can no longer swallow. Which action is best?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Give the morphine by intramuscular injection",
+              "correct": false,
+              "rationale": "IM injections are painful and absorb unpredictably in a patient with poor circulation. They are avoided at end of life."
+            },
+            {
+              "id": "B",
+              "text": "Contact the provider for a sublingual, rectal, transdermal or subcutaneous route",
+              "correct": true,
+              "rationale": "Pain control continues when swallowing fails; only the route changes. Concentrated oral morphine absorbed under the tongue, rectal or transdermal forms, or a subcutaneous infusion keep the scheduled dose going without needing to swallow. Never IM."
+            },
+            {
+              "id": "C",
+              "text": "Crush the tablet and give it with a small sip of water",
+              "correct": false,
+              "rationale": "A patient who cannot swallow can aspirate. Crushing an extended release tablet also releases the whole dose at once."
+            },
+            {
+              "id": "D",
+              "text": "Hold the morphine until the patient can swallow again",
+              "correct": false,
+              "rationale": "Stopping a scheduled opioid lets pain return and can cause withdrawal. Losing the ability to swallow is expected near death and will not improve."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "The goal stays the same when the body changes. Find the option that keeps comfort going."
+              }
+            ],
+            "verdict": "B. Contact the provider for a sublingual, rectal, transdermal or subcutaneous route"
+          },
+          "takeaway": "Swallowing fails near death: change the route, never stop the opioid, never IM.",
+          "strategy": "The goal stays the same when the body changes. Find the option that keeps comfort going.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Care during dying and after death"
+        },
+        {
+          "id": "eol-n03",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Care during dying and after death",
+          "difficulty": "difficult",
+          "stem": "A hospice patient with end stage heart failure has increasing dyspnea, crackles in both lungs and new swelling in the legs. Morphine and a fan are in use. Which prescription addresses the cause of the dyspnea?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Scopolamine patch",
+              "correct": false,
+              "rationale": "Scopolamine dries upper airway secretions (the death rattle). It does not remove fluid from the lungs."
+            },
+            {
+              "id": "B",
+              "text": "Furosemide",
+              "correct": true,
+              "rationale": "Morphine and a fan ease the feeling of air hunger, but here the breathlessness comes from fluid backing up into the lungs from a failing heart. A loop diuretic removes that fluid. Comfort care still treats a reversible cause when doing so relieves suffering."
+            },
+            {
+              "id": "C",
+              "text": "Lorazepam",
+              "correct": false,
+              "rationale": "Lorazepam helps the anxiety that comes with dyspnea when morphine is not enough, but it does nothing about fluid in the lungs."
+            },
+            {
+              "id": "D",
+              "text": "Haloperidol",
+              "correct": false,
+              "rationale": "Haloperidol treats terminal delirium with psychotic symptoms, not breathlessness."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask why this patient is short of breath. Then pick the drug that fixes that reason."
+              }
+            ],
+            "verdict": "B. Furosemide"
+          },
+          "takeaway": "Hospice is comfort focused, not treatment free: a diuretic for fluid overload is a comfort measure.",
+          "strategy": "Ask why this patient is short of breath. Then pick the drug that fixes that reason.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Care during dying and after death"
+        },
+        {
+          "id": "eol-n04",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Care during dying and after death",
+          "difficulty": "difficult",
+          "stem": "A dying patient has severe agitation and pain that have not responded to every other treatment. The team starts palliative sedation. The patient's sibling asks, “Are you trying to make this happen faster?” Which response is best?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“Try not to think about that right now.”",
+              "correct": false,
+              "rationale": "This shuts down the conversation. The sibling's fear deserves a clear answer."
+            },
+            {
+              "id": "B",
+              "text": "“Yes, but it is legal because the family agreed to it.”",
+              "correct": false,
+              "rationale": "Inaccurate. Palliative sedation is not intended to hasten death, and family agreement does not make something into euthanasia."
+            },
+            {
+              "id": "C",
+              "text": "“The doctor made this decision, so you will need to ask the doctor.”",
+              "correct": false,
+              "rationale": "This dismisses the concern. The nurse can explain the purpose of the care being given."
+            },
+            {
+              "id": "D",
+              "text": "“No. The goal is to relieve suffering that nothing else has eased, not to end life sooner.”",
+              "correct": true,
+              "rationale": "Palliative sedation lowers consciousness only as much as needed to relieve suffering that has not responded to other treatment. The intent is comfort; the dose is adjusted to that goal, not to cause death. The illness, not the sedation, is what ends life. This answers the question honestly and directly."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "The best answer is honest and states the intent of the care."
+              }
+            ],
+            "verdict": "D. “No. The goal is to relieve suffering that nothing else has eased, not to end life sooner.”"
+          },
+          "takeaway": "Palliative sedation: the intent is comfort for suffering nothing else relieves, not ending life.",
+          "strategy": "The best answer is honest and states the intent of the care.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Care during dying and after death"
+        },
+        {
+          "id": "eol-n05",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Care during dying and after death",
+          "stem": "A newly hired nurse is caring for an 88 year old hospice patient who sleeps most of the day and has scheduled morphine for cancer pain. Respirations are 14/min and regular. Which statement by the new nurse requires correction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“I will keep giving the scheduled morphine on time.”",
+              "correct": false,
+              "rationale": "Correct. Scheduled dosing keeps pain from returning."
+            },
+            {
+              "id": "B",
+              "text": "“I will reassess pain using behaviors if the patient cannot rate it.”",
+              "correct": false,
+              "rationale": "Correct. Grimacing, moaning, restlessness and guarding show pain when the patient cannot speak."
+            },
+            {
+              "id": "C",
+              "text": "“I will hold this dose because older adults are too sensitive to opioids.”",
+              "correct": true,
+              "rationale": "Age alone is not a reason to withhold an opioid. Older adults are often undertreated for pain, and stopping a scheduled dose lets pain return. Respirations of 14 and regular show the dose is tolerated. Opioids may be started low and increased slowly in older adults, but they are not withheld."
+            },
+            {
+              "id": "D",
+              "text": "“Sleeping more is expected as the metabolism slows.”",
+              "correct": false,
+              "rationale": "Correct. More sleep is a normal sign of approaching death, not a sign of overdose."
+            }
+          ],
+          "answer": "C",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Look for the statement that withholds comfort based on a belief instead of an assessment."
+              }
+            ],
+            "verdict": "C. “I will hold this dose because older adults are too sensitive to opioids.”"
+          },
+          "takeaway": "Do not withhold opioids from older adults; assess the patient, not the age.",
+          "strategy": "Look for the statement that withholds comfort based on a belief instead of an assessment.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Care during dying and after death"
+        },
+        {
           "id": "eol-u01",
           "type": "matrix",
           "category": "case-study",
@@ -5596,6 +5899,62 @@
           "tag": "Final",
           "new": true,
           "objective": "Explain how cancer develops, invades nearby tissue, and spreads"
+        },
+        {
+          "id": "ig18-n01",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
+          "stem": "A patient with a large lymphoma is started on allopurinol and IV fluids 2 days before the first chemotherapy dose. What is the purpose of this plan?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To prevent kidney injury from uric acid released by dying cancer cells",
+              "correct": true,
+              "rationale": "Chemotherapy breaks down a large, sensitive tumor all at once. The cells spill their contents, and their DNA breaks down into uric acid, which crystallizes in the kidneys. Allopurinol blocks uric acid production and fluids keep the urine flowing, so starting both before treatment prevents tumor lysis syndrome."
+            },
+            {
+              "id": "B",
+              "text": "To reduce nausea and vomiting during treatment",
+              "correct": false,
+              "rationale": "Nausea is prevented with antiemetics. Allopurinol has no effect on the vomiting center."
+            },
+            {
+              "id": "C",
+              "text": "To lower the risk of gout from the chemotherapy drugs",
+              "correct": false,
+              "rationale": "Allopurinol is used for gout, but here the uric acid comes from tumor breakdown, not from the drugs."
+            },
+            {
+              "id": "D",
+              "text": "To protect the bone marrow from suppression",
+              "correct": false,
+              "rationale": "Colony stimulating factors support the marrow. Allopurinol does not."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask what happens when a large tumor dies quickly, and which organ takes the hit."
+              }
+            ],
+            "verdict": "A. To prevent kidney injury from uric acid released by dying cancer cells"
+          },
+          "takeaway": "Bulky, sensitive tumor plus chemotherapy: hydrate and give allopurinol first to protect the kidneys.",
+          "strategy": "Ask what happens when a large tumor dies quickly, and which organ takes the hit.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response"
         },
         {
           "id": "ig18-m01",
@@ -9782,6 +10141,253 @@
           },
           "takeaway": "Diarrhea on immunotherapy may be colitis: report it, do not just treat it.",
           "strategy": "Notice the drug class before applying the usual rule.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Identify common treatment side effects and appropriate nursing interventions"
+        },
+        {
+          "id": "ig18-n02",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Identify common treatment side effects and appropriate nursing interventions",
+          "stem": "A patient received pegfilgrastim yesterday and calls reporting aching in the hips and lower back. Temperature is 36.9 °C. Platelets this week were 160,000/mm³. What should the nurse tell the patient?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“This is a common effect of the drug, and acetaminophen can help.”",
+              "correct": true,
+              "rationale": "Pegfilgrastim makes the marrow produce neutrophils quickly, and the marrow expanding inside the bone causes aching, mostly in the hips, back and sternum. It means the drug is working. Acetaminophen is first choice; an NSAID is used only if platelets allow, and here they do, but acetaminophen does not mask a fever or affect platelets."
+            },
+            {
+              "id": "B",
+              "text": "“Go to the emergency department for imaging of your spine.”",
+              "correct": false,
+              "rationale": "Bone pain the day after a colony stimulating factor, with no fever and no neurologic signs, is expected. New back pain with known bone metastasis would be different."
+            },
+            {
+              "id": "C",
+              "text": "“The pain means your white cell count is dangerously low.”",
+              "correct": false,
+              "rationale": "The opposite. The pain comes from the marrow making more white cells."
+            },
+            {
+              "id": "D",
+              "text": "“Stop the next dose, since this means you are allergic to it.”",
+              "correct": false,
+              "rationale": "Bone pain is a side effect, not an allergy. An allergy would show as rash, swelling or trouble breathing."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Link the symptom to what the drug does. Marrow growing inside bone hurts."
+              }
+            ],
+            "verdict": "A. “This is a common effect of the drug, and acetaminophen can help.”"
+          },
+          "takeaway": "Bone pain after filgrastim or pegfilgrastim is expected; treat it with acetaminophen.",
+          "strategy": "Link the symptom to what the drug does. Marrow growing inside bone hurts.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Identify common treatment side effects and appropriate nursing interventions"
+        },
+        {
+          "id": "ig18-n03",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Apply safety precautions when caring for patients receiving cancer treatment",
+          "difficulty": "difficult",
+          "stem": "The nurse is preparing to start cisplatin. Which finding requires the nurse to contact the provider before the infusion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nausea rated 3 out of 10 after the premedications",
+              "correct": false,
+              "rationale": "Some nausea is expected with this very emetogenic drug, and the antiemetics are already given. It does not stop the infusion."
+            },
+            {
+              "id": "B",
+              "text": "Serum creatinine of 2.1 mg/dL, up from 0.9 mg/dL last cycle",
+              "correct": true,
+              "rationale": "Cisplatin is toxic to the kidney tubules, so it is given with aggressive hydration before and after. A creatinine that has more than doubled means the kidneys are already injured, and another dose could cause lasting damage. The provider needs this before the drug is given; the dose is often held or changed."
+            },
+            {
+              "id": "C",
+              "text": "Hair thinning since the last cycle",
+              "correct": false,
+              "rationale": "Hair loss is expected with chemotherapy and is not a safety reason to hold a dose."
+            },
+            {
+              "id": "D",
+              "text": "Urine output of 150 mL/hr during prehydration",
+              "correct": false,
+              "rationale": "Good urine output is the goal of prehydration and shows the kidneys are being protected."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Know the one organ each drug harms most, then look for the result that shows that organ is already failing."
+              }
+            ],
+            "verdict": "B. Serum creatinine of 2.1 mg/dL, up from 0.9 mg/dL last cycle"
+          },
+          "takeaway": "Cisplatin harms the kidneys: hydrate, watch urine output, and report a rising creatinine before the dose.",
+          "strategy": "Know the one organ each drug harms most, then look for the result that shows that organ is already failing.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Apply safety precautions when caring for patients receiving cancer treatment"
+        },
+        {
+          "id": "ig18-n04",
+          "type": "sata",
+          "category": "application",
+          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
+          "difficulty": "difficult",
+          "stem": "A patient with small cell lung cancer has SIADH. Sodium is 119 mEq/L and the patient is confused. Select all of the actions the nurse anticipates.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Institute seizure precautions",
+              "correct": true,
+              "rationale": "Sodium this low pulls water into brain cells. The confusion is brain swelling, and seizures can follow."
+            },
+            {
+              "id": "B",
+              "text": "Weigh the patient daily",
+              "correct": true,
+              "rationale": "Weight gain shows water retention and tracks whether fluid restriction is working."
+            },
+            {
+              "id": "C",
+              "text": "Monitor sodium and correct it slowly",
+              "correct": true,
+              "rationale": "Raising sodium too fast can damage the brain stem, so the level is trended and corrected gradually."
+            },
+            {
+              "id": "D",
+              "text": "Restrict fluids as prescribed",
+              "correct": true,
+              "rationale": "In SIADH the tumor makes ADH, so the kidneys hold water and dilute the sodium. Limiting water intake is the main treatment."
+            },
+            {
+              "id": "E",
+              "text": "Encourage oral fluids to prevent dehydration",
+              "correct": false,
+              "rationale": "More water dilutes the sodium further and worsens the brain swelling."
+            },
+            {
+              "id": "F",
+              "text": "Give 0.45% sodium chloride IV",
+              "correct": false,
+              "rationale": "Hypotonic fluid adds free water and lowers sodium further."
+            }
+          ],
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "SIADH is too much water, not too little sodium. Keep the options that remove water or protect the brain."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "E, F do not fit."
+              }
+            ],
+            "verdict": "A, B, C, D."
+          },
+          "takeaway": "SIADH: restrict fluids, seizure precautions, daily weight, and correct sodium slowly.",
+          "strategy": "SIADH is too much water, not too little sodium. Keep the options that remove water or protect the brain.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response"
+        },
+        {
+          "id": "ig18-n05",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Identify common treatment side effects and appropriate nursing interventions",
+          "stem": "A patient with type 2 diabetes receives dexamethasone with each chemotherapy cycle to prevent nausea. The fingerstick glucose is 286 mg/dL on the evening after treatment. Which explanation is accurate?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chemotherapy has damaged the pancreas",
+              "correct": false,
+              "rationale": "Possible with a few drugs, but the timing, right after a steroid dose, points to the steroid."
+            },
+            {
+              "id": "B",
+              "text": "Ondansetron causes hyperglycemia",
+              "correct": false,
+              "rationale": "Ondansetron causes headache, constipation and QT prolongation, not hyperglycemia."
+            },
+            {
+              "id": "C",
+              "text": "Dexamethasone raises blood glucose, so monitoring and insulin coverage may be needed",
+              "correct": true,
+              "rationale": "Corticosteroids make the liver release glucose and make cells resist insulin. In a patient with diabetes, glucose often climbs for a day or two after each dose. The nurse monitors glucose more often, reports it, and expects the diabetes plan to be adjusted on treatment days; the steroid is not just stopped, because it prevents nausea."
+            },
+            {
+              "id": "D",
+              "text": "The patient is not following the diabetic diet",
+              "correct": false,
+              "rationale": "Blaming the patient misses the drug effect the nurse should recognize."
+            }
+          ],
+          "answer": "C",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Look at the timing. A new problem right after a drug is usually that drug."
+              }
+            ],
+            "verdict": "C. Dexamethasone raises blood glucose, so monitoring and insulin coverage may be needed"
+          },
+          "takeaway": "Dexamethasone raises glucose: check glucose more often on treatment days in patients with diabetes.",
+          "strategy": "Look at the timing. A new problem right after a drug is usually that drug.",
           "tags": [
             "application",
             "new",
@@ -14842,6 +15448,288 @@
           "objective": "Herbs and natural products"
         },
         {
+          "id": "cai-n01",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Traditional and energy therapies",
+          "stem": "Four patients ask about electroacupuncture. Which patient should the nurse tell to discuss it with the provider before starting?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A patient with chronic low back pain",
+              "correct": false,
+              "rationale": "Low back pain is one of the conditions with good evidence for acupuncture."
+            },
+            {
+              "id": "B",
+              "text": "A patient with chemotherapy nausea who takes antiemetics",
+              "correct": false,
+              "rationale": "Acupuncture has evidence for chemotherapy induced nausea when used with antiemetics."
+            },
+            {
+              "id": "C",
+              "text": "A patient with migraines who wants fewer attacks",
+              "correct": false,
+              "rationale": "Acupuncture has evidence for preventing migraines."
+            },
+            {
+              "id": "D",
+              "text": "A patient with a permanent pacemaker",
+              "correct": true,
+              "rationale": "Electroacupuncture passes a small electric current through the needles. That current can interfere with a pacemaker's sensing and pacing. It is also avoided in patients with arrhythmias or epilepsy."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Look for the word electro and ask which patient has a device that runs on electrical signals."
+              }
+            ],
+            "verdict": "D. A patient with a permanent pacemaker"
+          },
+          "takeaway": "Electroacupuncture: no pacemaker, arrhythmia or epilepsy.",
+          "strategy": "Look for the word electro and ask which patient has a device that runs on electrical signals.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Traditional and energy therapies"
+        },
+        {
+          "id": "cai-n02",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Herbs and natural products",
+          "difficulty": "difficult",
+          "stem": "A patient with heart failure takes furosemide 40 mg twice daily and has been drinking aloe vera juice for constipation. The patient reports leg cramps and weakness. Potassium (K+) is 3.0 mEq/L. Which explanation is most accurate?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Oral aloe acts as a laxative, and the diarrhea adds to the potassium furosemide removes",
+              "correct": true,
+              "rationale": "Taken by mouth, aloe is a stimulant laxative. Loose stools carry potassium out of the body, and furosemide already wastes potassium in the urine. Together they cause hypokalemia, which shows as cramps and weakness and can cause dangerous arrhythmias, especially in heart failure. Report the level and teach the patient to stop the aloe and discuss it with the provider."
+            },
+            {
+              "id": "B",
+              "text": "Topical and oral aloe have the same effects",
+              "correct": false,
+              "rationale": "Topical aloe soothes burns. Only oral aloe acts as a laxative."
+            },
+            {
+              "id": "C",
+              "text": "The cramps are from dehydration caused by heart failure",
+              "correct": false,
+              "rationale": "This misses the herb drug interaction and the low potassium value."
+            },
+            {
+              "id": "D",
+              "text": "Aloe vera blocks the effect of furosemide",
+              "correct": false,
+              "rationale": "Aloe does not block the diuretic. The two act together to lower potassium."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Add up the routes potassium leaves the body: urine from the diuretic and stool from the herb."
+              }
+            ],
+            "verdict": "A. Oral aloe acts as a laxative, and the diarrhea adds to the potassium furosemide removes"
+          },
+          "takeaway": "Oral aloe plus a loop diuretic: potassium loss from both ends. Watch K+.",
+          "strategy": "Add up the routes potassium leaves the body: urine from the diuretic and stool from the herb.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Herbs and natural products"
+        },
+        {
+          "id": "cai-n03",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Nursing process and teaching",
+          "stem": "A hospitalized patient of Mexican heritage asks whether a curandero, a traditional healer, may visit and perform a blessing. Which response by the nurse is best?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“Only if you agree to stop any traditional remedies first.”",
+              "correct": false,
+              "rationale": "Setting a condition is coercive. The nurse assesses the remedies and involves the provider instead."
+            },
+            {
+              "id": "B",
+              "text": "“That would be fine. Can you tell me about any herbs or remedies the healer may give you?”",
+              "correct": true,
+              "rationale": "Traditional healing is part of many patients' culture and spirituality, and respecting it supports trust and adherence. A blessing is safe to accommodate. The nurse also asks specifically about herbs and remedies, because patients may not think of them as medicine, and some interact with prescribed drugs."
+            },
+            {
+              "id": "C",
+              "text": "“Hospital policy only allows the chaplain to provide spiritual care.”",
+              "correct": false,
+              "rationale": "This dismisses a practice tied to the patient's culture and faith, and spiritual support may come from the patient's own healer."
+            },
+            {
+              "id": "D",
+              "text": "“A healer cannot treat your illness, so the visit will not help.”",
+              "correct": false,
+              "rationale": "This is judgmental and misses the spiritual and emotional benefit the patient values."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Accept the cultural practice, then assess for the one safety risk it can carry."
+              }
+            ],
+            "verdict": "B. “That would be fine. Can you tell me about any herbs or remedies the healer may give you?”"
+          },
+          "takeaway": "Support traditional healing and ask about every remedy; teas and powders count.",
+          "strategy": "Accept the cultural practice, then assess for the one safety risk it can carry.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Nursing process and teaching"
+        },
+        {
+          "id": "cai-n04",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Herbs and natural products",
+          "difficulty": "difficult",
+          "stem": "A patient with rheumatoid arthritis takes methotrexate and plans to take echinacea daily through the winter to prevent colds. What is the nurse's best response?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“Take the echinacea at a different time of day from the methotrexate.”",
+              "correct": false,
+              "rationale": "Separating doses does not help. The conflict is in what the two do to the immune system, not in absorption."
+            },
+            {
+              "id": "B",
+              "text": "“That is a good idea, since your medication raises your infection risk.”",
+              "correct": false,
+              "rationale": "It seems logical, but stimulating the immune system works against the drug that controls the disease."
+            },
+            {
+              "id": "C",
+              "text": "“Echinacea is natural, so it will not interact with your medication.”",
+              "correct": false,
+              "rationale": "Natural does not mean safe; herbs have real drug effects."
+            },
+            {
+              "id": "D",
+              "text": "“Echinacea stimulates the immune system and can work against your medication. Please talk with your provider first.”",
+              "correct": true,
+              "rationale": "Echinacea is taken to boost immune activity. Methotrexate and other immunosuppressants work by quieting the immune system, so the herb can blunt their effect and the disease can flare. The same concern applies to transplant antirejection drugs and HIV drugs. The nurse explains the risk and involves the provider."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask what the herb does and what the drug does. If they push in opposite directions, they conflict."
+              }
+            ],
+            "verdict": "D. “Echinacea stimulates the immune system and can work against your medication. Please talk with your provider first.”"
+          },
+          "takeaway": "Echinacea stimulates immunity; avoid it with immunosuppressants, antirejection and HIV drugs.",
+          "strategy": "Ask what the herb does and what the drug does. If they push in opposite directions, they conflict.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Herbs and natural products"
+        },
+        {
+          "id": "cai-n05",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Herbs and natural products",
+          "stem": "An 81 year old patient takes lorazepam at bedtime and recently started drinking two cups of chamomile tea each evening. The patient reports feeling unsteady when getting up at night. What is the priority concern?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Risk for dehydration from the tea",
+              "correct": false,
+              "rationale": "Chamomile is not a diuretic, and dehydration does not explain new unsteadiness."
+            },
+            {
+              "id": "B",
+              "text": "Risk for bleeding from an herb drug interaction",
+              "correct": false,
+              "rationale": "The bleeding herbs are ginkgo, garlic, ginger and feverfew. Chamomile is a sedation concern."
+            },
+            {
+              "id": "C",
+              "text": "Risk for low blood glucose",
+              "correct": false,
+              "rationale": "Ginseng changes blood glucose. Chamomile does not."
+            },
+            {
+              "id": "D",
+              "text": "Risk for falls from added sedation",
+              "correct": true,
+              "rationale": "Chamomile has a mild sedating effect that adds to lorazepam and other central nervous system depressants. In an older adult, getting up at night while more sedated raises the risk of a fall and a hip fracture. Report the combination, review the tea with the provider, and put fall precautions in place."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Name the herb's effect, add it to the drug's effect, then ask what harm that causes in an older adult."
+              }
+            ],
+            "verdict": "D. Risk for falls from added sedation"
+          },
+          "takeaway": "Chamomile and valerian add sedation: in older adults, think falls.",
+          "strategy": "Name the herb's effect, add it to the drug's effect, then ask what harm that causes in an older adult.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Herbs and natural products"
+        },
+        {
           "id": "cai-u01",
           "type": "matrix",
           "category": "case-study",
@@ -19046,6 +19934,329 @@
           "tag": "Final",
           "new": true,
           "objective": "Explain clot formation and breakdown mechanisms"
+        },
+        {
+          "id": "ig33-n01",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Recognize hematologic abnormalities from assessments",
+          "difficulty": "difficult",
+          "stem": "An 82 year old patient with heart failure is 90 minutes into a second unit of packed red blood cells. The patient is now short of breath with new crackles in both lung bases. Blood pressure is 168/94 mm Hg, up from 138/80, respirations are 28/min, SpO2 is 89% and temperature is 37.0 °C. What should the nurse do first?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Slow the transfusion to half the rate and recheck vital signs in 15 minutes",
+              "correct": false,
+              "rationale": "Slowing still adds volume to a circulation that is already overloaded. The crackles, rising pressure and falling SpO2 mean the transfusion stops now."
+            },
+            {
+              "id": "B",
+              "text": "Stop the transfusion and keep the IV open with normal saline",
+              "correct": true,
+              "rationale": "This is transfusion associated circulatory overload: an older patient with heart failure, a second unit, then crackles, hypertension, tachypnea and hypoxemia with no fever. Blood adds volume that a weak heart cannot move, so fluid backs into the lungs. Stop the transfusion first, keep the line open, sit the patient upright, give oxygen and notify the provider, who usually orders a diuretic."
+            },
+            {
+              "id": "C",
+              "text": "Give the prescribed acetaminophen and continue to monitor",
+              "correct": false,
+              "rationale": "Acetaminophen treats fever from a febrile reaction. This patient has no fever; the problem is too much volume, not a reaction to white cells."
+            },
+            {
+              "id": "D",
+              "text": "Give the prescribed diphenhydramine for a possible allergic reaction",
+              "correct": false,
+              "rationale": "An allergic reaction shows hives and itching. Nothing here suggests histamine release, and an antihistamine does nothing for fluid in the lungs."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Fever points to a reaction; crackles and rising pressure without fever point to volume. Either way, stop first."
+              }
+            ],
+            "verdict": "B. Stop the transfusion and keep the IV open with normal saline"
+          },
+          "takeaway": "Crackles and hypertension during a transfusion in an older patient with heart failure: overload. Stop the blood first.",
+          "strategy": "Fever points to a reaction; crackles and rising pressure without fever point to volume. Either way, stop first.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize hematologic abnormalities from assessments"
+        },
+        {
+          "id": "ig33-n02",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Connect lab tests with clinical purposes",
+          "stem": "A patient with pernicious anemia received vitamin B12 injections and now has a normal hemoglobin. Which patient statement requires further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "“Now that my blood count is normal, I can switch to B12 from my diet.”",
+              "correct": true,
+              "rationale": "Pernicious anemia is a lack of intrinsic factor, the stomach protein needed to absorb vitamin B12 in the small intestine. Eating more B12 does not fix it, because the gut still cannot absorb it. The normal hemoglobin is the injections working, not a cure, so B12 is given by injection for life."
+            },
+            {
+              "id": "B",
+              "text": "“The numbness in my feet may be slow to improve.”",
+              "correct": false,
+              "rationale": "Accurate. B12 deficiency damages nerves, and nerve recovery lags behind the blood count; damage present for a long time may not fully reverse."
+            },
+            {
+              "id": "C",
+              "text": "“I will keep getting the injections even though I feel better.”",
+              "correct": false,
+              "rationale": "Correct understanding. Injections continue for life."
+            },
+            {
+              "id": "D",
+              "text": "“I should report new tingling or trouble with balance.”",
+              "correct": false,
+              "rationale": "Accurate. New neurologic symptoms can mean the B12 level is falling again."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask why the B12 was low in the first place. If the gut cannot absorb it, diet cannot replace it."
+              }
+            ],
+            "verdict": "A. “Now that my blood count is normal, I can switch to B12 from my diet.”"
+          },
+          "takeaway": "Pernicious anemia means no intrinsic factor: B12 injections for life, even when the blood count is normal.",
+          "strategy": "Ask why the B12 was low in the first place. If the gut cannot absorb it, diet cannot replace it.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Connect lab tests with clinical purposes"
+        },
+        {
+          "id": "ig33-n03",
+          "type": "sata",
+          "category": "application",
+          "topic": "Connect lab tests with clinical purposes",
+          "stem": "The nurse teaches a patient starting oral ferrous sulfate for iron deficiency anemia. Select all of the statements that indicate understanding.",
+          "options": [
+            {
+              "id": "A",
+              "text": "“I will take it with milk so it does not upset my stomach.”",
+              "correct": false,
+              "rationale": "Calcium binds iron and lowers absorption. If iron upsets the stomach, taking it with a small amount of food is better than milk, antacids or tea."
+            },
+            {
+              "id": "B",
+              "text": "“I will take the iron with orange juice.”",
+              "correct": true,
+              "rationale": "Vitamin C keeps iron in the form the gut absorbs best, so it raises absorption."
+            },
+            {
+              "id": "C",
+              "text": "“I will drink the liquid form through a straw.”",
+              "correct": true,
+              "rationale": "Liquid iron stains teeth, so a straw and rinsing afterward protect them."
+            },
+            {
+              "id": "D",
+              "text": "“I will add fiber and fluids, since iron can constipate.”",
+              "correct": true,
+              "rationale": "Constipation is the most common side effect, so fiber and fluids help the patient keep taking it."
+            },
+            {
+              "id": "E",
+              "text": "“My stools may turn dark green or black.”",
+              "correct": true,
+              "rationale": "Expected with oral iron. The difference from a GI bleed: iron stools are not tarry or sticky and the patient does not become dizzy or weak."
+            },
+            {
+              "id": "F",
+              "text": "“I can stop once I feel less tired.”",
+              "correct": false,
+              "rationale": "Energy returns before iron stores refill. Iron usually continues for months after the hemoglobin normalizes to rebuild ferritin."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Sort each statement by absorption: what helps it, what blocks it, and what is an expected effect."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "A, F do not fit."
+              }
+            ],
+            "verdict": "B, C, D, E."
+          },
+          "takeaway": "Iron: vitamin C helps, calcium blocks, black stools are expected, and it continues after the patient feels better.",
+          "strategy": "Sort each statement by absorption: what helps it, what blocks it, and what is an expected effect.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Connect lab tests with clinical purposes"
+        },
+        {
+          "id": "ig33-n04",
+          "type": "multiple_choice",
+          "category": "application",
+          "topic": "Describe major blood components and their functions",
+          "difficulty": "difficult",
+          "stem": "A patient with chronic kidney disease receives epoetin alfa. Which finding at today's visit is most important for the nurse to report before the next dose?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Fatigue that has improved over the past month",
+              "correct": false,
+              "rationale": "Less fatigue is the expected benefit of more red cells carrying oxygen."
+            },
+            {
+              "id": "B",
+              "text": "Blood pressure of 178/102 mm Hg with a new headache",
+              "correct": true,
+              "rationale": "Epoetin alfa acts like the erythropoietin a damaged kidney no longer makes, so the marrow makes more red cells. More cells thicken the blood and raise blood pressure, and the risk of clots, stroke and heart attack rises. A new headache with a pressure this high needs to be reported; the dose is often held until pressure is controlled."
+            },
+            {
+              "id": "C",
+              "text": "Hemoglobin of 10.4 g/dL, up from 9.1 g/dL",
+              "correct": false,
+              "rationale": "A gradual rise to about 10 to 11 g/dL is the goal. This is the drug working."
+            },
+            {
+              "id": "D",
+              "text": "Mild redness at the last injection site",
+              "correct": false,
+              "rationale": "A minor local reaction is not a reason to hold the drug."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask what more red cells do to the blood and the pressure. The danger of this drug is too much effect, not too little."
+              }
+            ],
+            "verdict": "B. Blood pressure of 178/102 mm Hg with a new headache"
+          },
+          "takeaway": "Epoetin works by making more red cells, so watch for high blood pressure and clots, and report a hemoglobin that rises too high or too fast.",
+          "strategy": "Ask what more red cells do to the blood and the pressure. The danger of this drug is too much effect, not too little.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Describe major blood components and their functions"
+        },
+        {
+          "id": "ig33-n05",
+          "type": "sata",
+          "category": "application",
+          "topic": "Recognize hematologic abnormalities from assessments",
+          "stem": "A patient with hemophilia A falls and now has a hot, swollen, painful knee. Select all of the actions the nurse anticipates.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Immobilize and elevate the knee",
+              "correct": true,
+              "rationale": "Rest and elevation limit bleeding and swelling; moving a bleeding joint makes it worse."
+            },
+            {
+              "id": "B",
+              "text": "Give pain medication by intramuscular injection",
+              "correct": false,
+              "rationale": "An IM injection can bleed into the muscle and form a hematoma."
+            },
+            {
+              "id": "C",
+              "text": "Give factor VIII as prescribed",
+              "correct": true,
+              "rationale": "Hemophilia A is a lack of factor VIII. Replacing the missing factor is what stops the bleeding into the joint."
+            },
+            {
+              "id": "D",
+              "text": "Apply ice to the knee",
+              "correct": true,
+              "rationale": "Cold narrows the vessels and slows bleeding."
+            },
+            {
+              "id": "E",
+              "text": "Apply a warm compress to ease stiffness",
+              "correct": false,
+              "rationale": "Heat widens the vessels and increases bleeding into the joint."
+            },
+            {
+              "id": "F",
+              "text": "Give aspirin for the joint pain",
+              "correct": false,
+              "rationale": "Aspirin blocks platelets and adds a second bleeding problem. Acetaminophen is the usual choice."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Every option either slows bleeding or adds to it. Keep the ones that slow it."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "B, E, F do not fit."
+              }
+            ],
+            "verdict": "A, C, D."
+          },
+          "takeaway": "Bleeding into a joint with hemophilia: replace the factor, ice, rest, elevate. No aspirin, no heat, no IM injections.",
+          "strategy": "Every option either slows bleeding or adds to it. Keep the ones that slow it.",
+          "tags": [
+            "application",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize hematologic abnormalities from assessments"
         },
         {
           "id": "ig33-u01",

@@ -368,6 +368,8 @@ const strip = (text: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
+const capital = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+
 const answerOf = (question: QuestionType) => {
   if (Array.isArray(question.answer)) return question.answer;
   if (typeof question.answer !== "string" || !Array.isArray(question.options))
@@ -407,7 +409,7 @@ const clean = (question: QuestionType): QuestionType => ({
   pools: cleanPools(question),
   segments: question.segments?.map((segment) => ({
     ...segment,
-    text: strip(segment.text),
+    text: capital(strip(segment.text)),
     rationale: strip(segment.rationale),
   })),
   rows: question.rows?.map((row) => ({
