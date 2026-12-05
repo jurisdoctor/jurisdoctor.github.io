@@ -5957,6 +5957,497 @@
           "objective": "Recognize oncologic emergencies and prioritize the initial nursing response"
         },
         {
+          "id": "ig18-n06",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Differentiate tumor grade from cancer stage",
+          "stem": "A pathology report lists T2 N1 M0. What does this describe?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The stage: a tumor with distant metastasis",
+              "correct": false,
+              "rationale": "M0 means no distant metastasis. M1 would mean distant spread."
+            },
+            {
+              "id": "B",
+              "text": "The grade: how abnormal the cells look",
+              "correct": false,
+              "rationale": "Grade is written G1 to G4 and describes the cells under the microscope, not size or spread."
+            },
+            {
+              "id": "C",
+              "text": "The stage: a tumor of moderate size that has reached nearby lymph nodes but has not spread to distant sites",
+              "correct": true,
+              "rationale": "TNM is the staging system. T describes the primary tumor's size and extent, N the regional lymph nodes (N1 means some nodes are involved), and M distant metastasis (M0 means none). Stage guides treatment."
+            },
+            {
+              "id": "D",
+              "text": "The tumor's cell type",
+              "correct": false,
+              "rationale": "Cell type comes from the name, such as carcinoma or sarcoma, not from TNM."
+            }
+          ],
+          "answer": "C",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Read each letter: T is the tumor, N is the nodes, M is metastasis. Zero means none."
+              }
+            ],
+            "verdict": "C. The stage: a tumor of moderate size that has reached nearby lymph nodes but has not spread to distant sites"
+          },
+          "takeaway": "Grade is the cells (G1 to G4); stage is the spread (TNM).",
+          "strategy": "Read each letter: T is the tumor, N is the nodes, M is metastasis. Zero means none.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Differentiate tumor grade from cancer stage"
+        },
+        {
+          "id": "ig18-n07",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Explain how cancer develops, invades nearby tissue, and spreads",
+          "stem": "A malignant tumor arises from connective tissue such as bone, muscle or fat. What is this type of cancer called?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Carcinoma",
+              "correct": false,
+              "rationale": "Carcinoma arises from epithelial tissue, such as skin and the linings of organs and glands."
+            },
+            {
+              "id": "B",
+              "text": "Sarcoma",
+              "correct": true,
+              "rationale": "Sarcomas come from connective and supporting tissue: bone, cartilage, fat and muscle. An osteosarcoma is a sarcoma of bone."
+            },
+            {
+              "id": "C",
+              "text": "Leukemia",
+              "correct": false,
+              "rationale": "Leukemia arises from the blood forming cells in the marrow."
+            },
+            {
+              "id": "D",
+              "text": "Lymphoma",
+              "correct": false,
+              "rationale": "Lymphoma arises from lymphoid tissue."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Match the tissue to the name: carcinoma covers, sarcoma supports."
+              }
+            ],
+            "verdict": "B. Sarcoma"
+          },
+          "takeaway": "Carcinoma: epithelium. Sarcoma: connective tissue. Leukemia: blood forming cells. Lymphoma: lymphoid tissue.",
+          "strategy": "Match the tissue to the name: carcinoma covers, sarcoma supports.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Explain how cancer develops, invades nearby tissue, and spreads"
+        },
+        {
+          "id": "ig18-n08",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Compare the goals and common types of cancer treatment",
+          "stem": "Which type of cancer surgery removes as much of a tumor as possible when the whole tumor cannot be removed?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Reconstructive",
+              "correct": false,
+              "rationale": "Reconstructive surgery restores function or appearance after treatment."
+            },
+            {
+              "id": "B",
+              "text": "Prophylactic",
+              "correct": false,
+              "rationale": "Prophylactic surgery removes at risk tissue before cancer forms."
+            },
+            {
+              "id": "C",
+              "text": "Debulking",
+              "correct": true,
+              "rationale": "Debulking removes part of a tumor that cannot be fully removed. It eases symptoms and helps radiation or chemotherapy work, because fewer cancer cells are left to treat."
+            },
+            {
+              "id": "D",
+              "text": "Curative",
+              "correct": false,
+              "rationale": "Curative surgery removes all visible and microscopic cancer."
+            }
+          ],
+          "answer": "C",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Match the goal: before cancer, all of it, part of it, or repair afterward."
+              }
+            ],
+            "verdict": "C. Debulking"
+          },
+          "takeaway": "Prophylactic, diagnostic, curative, debulking, palliative, reconstructive (restorative).",
+          "strategy": "Match the goal: before cancer, all of it, part of it, or repair afterward.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Compare the goals and common types of cancer treatment"
+        },
+        {
+          "id": "ig18-n09",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Identify common treatment side effects and appropriate nursing interventions",
+          "stem": "When are infection and bleeding risks usually highest after a dose of chemotherapy?",
+          "options": [
+            {
+              "id": "A",
+              "text": "About 7 to 10 days after the dose",
+              "correct": true,
+              "rationale": "This is the nadir, the lowest point of the blood counts. Chemotherapy stops the marrow from replacing cells, and the counts reach their lowest point as the existing cells reach the end of their life. Neutropenia (infection), thrombocytopenia (bleeding) and anemia (fatigue) are worst then."
+            },
+            {
+              "id": "B",
+              "text": "About 4 weeks after the dose",
+              "correct": false,
+              "rationale": "By then the marrow has usually begun to recover; cycles are spaced to allow that recovery."
+            },
+            {
+              "id": "C",
+              "text": "Within 24 hours after the dose",
+              "correct": false,
+              "rationale": "Existing blood cells are still circulating in the first day. Counts fall as cells die and are not replaced."
+            },
+            {
+              "id": "D",
+              "text": "During the infusion",
+              "correct": false,
+              "rationale": "Blood counts have not fallen yet during the infusion."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Counts fall as old cells die without replacements, so the lowest point comes after a delay, not right away."
+              }
+            ],
+            "verdict": "A. About 7 to 10 days after the dose"
+          },
+          "takeaway": "The nadir is about 7 to 10 days after chemotherapy: highest infection and bleeding risk.",
+          "strategy": "Counts fall as old cells die without replacements, so the lowest point comes after a delay, not right away.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Identify common treatment side effects and appropriate nursing interventions"
+        },
+        {
+          "id": "ig18-n10",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Recognize oncologic emergencies and prioritize the initial nursing response",
+          "difficulty": "difficult",
+          "stem": "Select all of the oncologic emergencies that are paired with their hallmark finding.",
+          "options": [
+            {
+              "id": "A",
+              "text": "SIADH: high serum sodium",
+              "correct": false,
+              "rationale": "Too much ADH holds water and dilutes the sodium, so it is low."
+            },
+            {
+              "id": "B",
+              "text": "Superior vena cava syndrome: swelling of the face and neck",
+              "correct": true,
+              "rationale": "The blocked vein cannot drain the head and arms, so the face, neck and arms swell and the neck veins distend."
+            },
+            {
+              "id": "C",
+              "text": "Tumor lysis syndrome: high potassium and low calcium",
+              "correct": true,
+              "rationale": "Dying cells release potassium, phosphate and uric acid; phosphate binds calcium, so calcium falls."
+            },
+            {
+              "id": "D",
+              "text": "Spinal cord compression: new or worsening back pain",
+              "correct": true,
+              "rationale": "Back pain comes first, before weakness or loss of bladder control."
+            },
+            {
+              "id": "E",
+              "text": "Hypercalcemia: diarrhea",
+              "correct": false,
+              "rationale": "High calcium slows the gut, so constipation is the hallmark, with fatigue, polyuria and confusion."
+            },
+            {
+              "id": "F",
+              "text": "DIC: bleeding from several sites at once",
+              "correct": true,
+              "rationale": "Widespread clotting uses up platelets and clotting factors, so the patient bleeds from IV sites, gums and urine."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "For each pair, ask whether the finding follows from the mechanism."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "A, E do not fit."
+              }
+            ],
+            "verdict": "B, C, D, F."
+          },
+          "takeaway": "SVC: face swelling. Cord compression: back pain. TLS: three up, calcium down. SIADH: low sodium. Hypercalcemia: constipation. DIC: bleeding everywhere.",
+          "strategy": "For each pair, ask whether the finding follows from the mechanism.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize oncologic emergencies and prioritize the initial nursing response"
+        },
+        {
+          "id": "ig18-n11",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Distinguish cancer risk reduction, screening, and diagnostic evaluation",
+          "stem": "Select all of the findings that are warning signs of cancer.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Rapid weight gain over a few days",
+              "correct": false,
+              "rationale": "Rapid weight gain usually means fluid retention. Unexplained weight loss is the cancer warning sign."
+            },
+            {
+              "id": "B",
+              "text": "A change in bowel or bladder habits",
+              "correct": true,
+              "rationale": "The C in CAUTION."
+            },
+            {
+              "id": "C",
+              "text": "A nagging cough or hoarseness",
+              "correct": true,
+              "rationale": "The N in CAUTION."
+            },
+            {
+              "id": "D",
+              "text": "Unusual bleeding or discharge",
+              "correct": true,
+              "rationale": "The U in CAUTION."
+            },
+            {
+              "id": "E",
+              "text": "A sore that does not heal",
+              "correct": true,
+              "rationale": "The A in CAUTION."
+            },
+            {
+              "id": "F",
+              "text": "A sudden high fever with chills",
+              "correct": false,
+              "rationale": "A sudden fever with chills points to an acute infection, not a cancer warning sign."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Spell out CAUTION and check each option against a letter."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "A, F do not fit."
+              }
+            ],
+            "verdict": "B, C, D, E."
+          },
+          "takeaway": "CAUTION: change in bowel or bladder, a sore that does not heal, unusual bleeding, thickening or lump, indigestion or trouble swallowing, obvious change in a mole, nagging cough.",
+          "strategy": "Spell out CAUTION and check each option against a letter.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Distinguish cancer risk reduction, screening, and diagnostic evaluation"
+        },
+        {
+          "id": "ig18-n12",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Apply safety precautions when caring for patients receiving cancer treatment",
+          "stem": "For how long after chemotherapy should staff wear chemotherapy rated gloves and a gown when handling the patient's urine, stool and vomit?",
+          "options": [
+            {
+              "id": "A",
+              "text": "7 days",
+              "correct": false,
+              "rationale": "Longer than the standard. The usual rule is at least 48 hours."
+            },
+            {
+              "id": "B",
+              "text": "6 hours",
+              "correct": false,
+              "rationale": "Too short. The drug and its active breakdown products are still being excreted."
+            },
+            {
+              "id": "C",
+              "text": "Only during the infusion",
+              "correct": false,
+              "rationale": "The infusion ends but the drug keeps leaving the body in urine, stool and vomit."
+            },
+            {
+              "id": "D",
+              "text": "At least 48 hours",
+              "correct": true,
+              "rationale": "Most chemotherapy drugs are excreted in body fluids for about 48 hours. They are hazardous drugs that can be absorbed through skin and mucous membranes, so protection continues for at least that long."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Think about how long the body takes to excrete the drug, not how long the infusion lasts."
+              }
+            ],
+            "verdict": "D. At least 48 hours"
+          },
+          "takeaway": "Hazardous drugs: gloves and gown for body fluids for at least 48 hours.",
+          "strategy": "Think about how long the body takes to excrete the drug, not how long the infusion lasts.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Apply safety precautions when caring for patients receiving cancer treatment"
+        },
+        {
+          "id": "ig18-n13",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Apply safety precautions when caring for patients receiving cancer treatment",
+          "stem": "Which statement best describes a vesicant?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A drug that causes pain along the vein but no tissue death",
+              "correct": false,
+              "rationale": "That describes an irritant. A vesicant causes tissue death."
+            },
+            {
+              "id": "B",
+              "text": "A drug that suppresses the bone marrow",
+              "correct": false,
+              "rationale": "Marrow suppression is myelosuppression, common to most chemotherapy."
+            },
+            {
+              "id": "C",
+              "text": "A drug that causes nausea and vomiting",
+              "correct": false,
+              "rationale": "That describes an emetogenic drug."
+            },
+            {
+              "id": "D",
+              "text": "A drug that causes blistering and tissue death if it leaks out of the vein",
+              "correct": true,
+              "rationale": "A vesicant destroys tissue on contact. If it leaks out of the vein (extravasation), it can cause blisters, ulcers and necrosis. Blood return is checked often during the infusion, and the infusion is stopped at the first sign of pain, burning, swelling or no blood return."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Vesicle means blister: the name tells you what it does to tissue."
+              }
+            ],
+            "verdict": "D. A drug that causes blistering and tissue death if it leaks out of the vein"
+          },
+          "takeaway": "Vesicant: leaks out, kills tissue. Check blood return; stop at pain, swelling or no blood return.",
+          "strategy": "Vesicle means blister: the name tells you what it does to tissue.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Apply safety precautions when caring for patients receiving cancer treatment"
+        },
+        {
           "id": "ig18-m01",
           "type": "multiple_choice",
           "category": "application",
@@ -17148,6 +17639,496 @@
           "tag": "Final",
           "new": true,
           "objective": "Describe major blood components and their functions"
+        },
+        {
+          "id": "ig33-n06",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Connect lab tests with clinical purposes",
+          "stem": "Which laboratory test does the nurse use to monitor a continuous IV heparin infusion?",
+          "options": [
+            {
+              "id": "A",
+              "text": "D dimer",
+              "correct": false,
+              "rationale": "D dimer shows that clots are forming and breaking down somewhere. It screens for a clot; it does not dose heparin."
+            },
+            {
+              "id": "B",
+              "text": "aPTT",
+              "correct": true,
+              "rationale": "Heparin works on the intrinsic and common pathways, which the aPTT measures. The result is checked about every 6 hours until it is in the target range, and the infusion rate is adjusted by protocol."
+            },
+            {
+              "id": "C",
+              "text": "PT/INR",
+              "correct": false,
+              "rationale": "PT/INR measures the extrinsic pathway and is used for warfarin."
+            },
+            {
+              "id": "D",
+              "text": "Fibrinogen",
+              "correct": false,
+              "rationale": "Fibrinogen falls when clotting proteins are used up, as in DIC. It is not used to adjust heparin."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Pair each drug with its pathway: heparin goes with the aPTT, warfarin with the INR."
+              }
+            ],
+            "verdict": "B. aPTT"
+          },
+          "takeaway": "Heparin: aPTT. Warfarin: PT/INR. Enoxaparin at usual doses: no routine clotting test.",
+          "strategy": "Pair each drug with its pathway: heparin goes with the aPTT, warfarin with the INR.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Connect lab tests with clinical purposes"
+        },
+        {
+          "id": "ig33-n07",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "A patient with a new deep vein thrombosis starts heparin. Which statement accurately describes what heparin does to the existing clot?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It keeps the clot from growing and stops new clots, while the body breaks the clot down",
+              "correct": true,
+              "rationale": "Anticoagulants block clot formation, so the clot stops getting bigger and new ones do not form. The body's own fibrinolysis gradually dissolves the existing clot. Only a fibrinolytic (thrombolytic) actively dissolves a clot."
+            },
+            {
+              "id": "B",
+              "text": "It makes platelets less sticky so the clot shrinks",
+              "correct": false,
+              "rationale": "That describes antiplatelet drugs such as aspirin and clopidogrel, and they do not shrink a clot either."
+            },
+            {
+              "id": "C",
+              "text": "It dissolves the clot within the first few hours",
+              "correct": false,
+              "rationale": "Dissolving a clot is what a fibrinolytic such as alteplase does. Heparin does not break down fibrin."
+            },
+            {
+              "id": "D",
+              "text": "It replaces the clotting factors used up by the clot",
+              "correct": false,
+              "rationale": "Heparin adds no clotting factors. It speeds up antithrombin, which turns clotting factors off."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Ask whether the drug prevents a clot or breaks one down. Only one drug class breaks clots down."
+              }
+            ],
+            "verdict": "A. It keeps the clot from growing and stops new clots, while the body breaks the clot down"
+          },
+          "takeaway": "Anticoagulants prevent growth and new clots; fibrinolytics dissolve clots.",
+          "strategy": "Ask whether the drug prevents a clot or breaks one down. Only one drug class breaks clots down.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Explain clot formation and breakdown mechanisms"
+        },
+        {
+          "id": "ig33-n08",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "Which sequence lists the steps of hemostasis in the correct order?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vessel spasm, coagulation, platelet plug, fibrinolysis",
+              "correct": false,
+              "rationale": "The platelet plug comes before the fibrin mesh, which reinforces it."
+            },
+            {
+              "id": "B",
+              "text": "Vessel spasm, platelet plug, coagulation, fibrinolysis",
+              "correct": true,
+              "rationale": "The injured vessel narrows first to slow blood loss. Platelets stick and form a temporary plug. The clotting cascade then builds a fibrin mesh that strengthens the plug. Once the vessel heals, fibrinolysis dissolves the clot."
+            },
+            {
+              "id": "C",
+              "text": "Coagulation, platelet plug, vessel spasm, fibrinolysis",
+              "correct": false,
+              "rationale": "Fibrin forms on top of the platelet plug, so the plug comes first."
+            },
+            {
+              "id": "D",
+              "text": "Platelet plug, vessel spasm, fibrinolysis, coagulation",
+              "correct": false,
+              "rationale": "Vessel spasm happens first, and fibrinolysis cannot come before the clot it breaks down."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Picture a cut: the vessel narrows, platelets cover the hole, fibrin reinforces them, and the clot dissolves later."
+              }
+            ],
+            "verdict": "B. Vessel spasm, platelet plug, coagulation, fibrinolysis"
+          },
+          "takeaway": "Spasm, plug, clot, dissolve.",
+          "strategy": "Picture a cut: the vessel narrows, platelets cover the hole, fibrin reinforces them, and the clot dissolves later.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Explain clot formation and breakdown mechanisms"
+        },
+        {
+          "id": "ig33-n09",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Connect lab tests with clinical purposes",
+          "stem": "Select all of the adult laboratory values that are within the normal range.",
+          "options": [
+            {
+              "id": "A",
+              "text": "INR 1.0 in a patient not taking warfarin",
+              "correct": true,
+              "rationale": "A normal INR without warfarin is about 0.8 to 1.1. The usual warfarin goal is 2 to 3."
+            },
+            {
+              "id": "B",
+              "text": "Platelets 90,000/mm³",
+              "correct": false,
+              "rationale": "Below 150,000/mm³ is thrombocytopenia; bleeding precautions are needed."
+            },
+            {
+              "id": "C",
+              "text": "Hemoglobin 14 g/dL",
+              "correct": true,
+              "rationale": "Normal adult hemoglobin is about 12 to 18 g/dL."
+            },
+            {
+              "id": "D",
+              "text": "WBC 2,800/mm³",
+              "correct": false,
+              "rationale": "Below about 5,000/mm³ is leukopenia, which raises infection risk."
+            },
+            {
+              "id": "E",
+              "text": "Platelets 250,000/mm³",
+              "correct": true,
+              "rationale": "Normal platelets are 150,000 to 400,000/mm³."
+            },
+            {
+              "id": "F",
+              "text": "WBC 7,500/mm³",
+              "correct": true,
+              "rationale": "Normal WBC is about 5,000 to 10,000/mm³."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "E",
+            "F"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Compare each value with its normal range; the units help you tell which test it is."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "B, D do not fit."
+              }
+            ],
+            "verdict": "A, C, E, F."
+          },
+          "takeaway": "Hemoglobin 12 to 18, platelets 150,000 to 400,000, WBC 5,000 to 10,000, INR 0.8 to 1.1 (2 to 3 on warfarin).",
+          "strategy": "Compare each value with its normal range; the units help you tell which test it is.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Connect lab tests with clinical purposes"
+        },
+        {
+          "id": "ig33-n10",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Describe major blood components and their functions",
+          "stem": "A patient with type A negative blood needs packed red blood cells. Which unit is compatible?",
+          "options": [
+            {
+              "id": "A",
+              "text": "B negative",
+              "correct": false,
+              "rationale": "B cells carry the B antigen, which a type A patient's anti B antibodies attack."
+            },
+            {
+              "id": "B",
+              "text": "A positive",
+              "correct": false,
+              "rationale": "An Rh negative patient can make antibodies against Rh positive cells, so Rh positive blood is avoided."
+            },
+            {
+              "id": "C",
+              "text": "AB negative",
+              "correct": false,
+              "rationale": "AB cells carry the B antigen, and a type A patient has anti B antibodies, so a hemolytic reaction would follow."
+            },
+            {
+              "id": "D",
+              "text": "O negative",
+              "correct": true,
+              "rationale": "Type O cells have no A or B antigens, and Rh negative cells have no Rh antigen, so nothing on the cells can trigger the patient's antibodies. O negative is the universal red cell donor. A negative would also work."
+            }
+          ],
+          "answer": "D",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Look at the antigens on the donor cells. The patient can only receive cells with antigens the patient already has."
+              }
+            ],
+            "verdict": "D. O negative"
+          },
+          "takeaway": "O negative can go to anyone; AB positive can receive from anyone. Rh negative patients get Rh negative cells.",
+          "strategy": "Look at the antigens on the donor cells. The patient can only receive cells with antigens the patient already has.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Describe major blood components and their functions"
+        },
+        {
+          "id": "ig33-n11",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize carbon monoxide poisoning and nursing priorities",
+          "stem": "Why can a pulse oximeter read 99% in a patient with carbon monoxide poisoning?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The oximeter cannot tell hemoglobin carrying carbon monoxide from hemoglobin carrying oxygen",
+              "correct": true,
+              "rationale": "Carbon monoxide binds hemoglobin about 200 times more tightly than oxygen, and the bound hemoglobin is bright red, like oxygenated hemoglobin. A standard pulse oximeter reads color, so it counts it as saturated. The patient is hypoxic even though the number looks normal. A carboxyhemoglobin level from co oximetry shows the real picture."
+            },
+            {
+              "id": "B",
+              "text": "The patient's tissues are well oxygenated",
+              "correct": false,
+              "rationale": "The tissues are starved of oxygen; that is why the patient has headache, confusion and dizziness."
+            },
+            {
+              "id": "C",
+              "text": "Carbon monoxide speeds up the oximeter's reading",
+              "correct": false,
+              "rationale": "The device is not affected by the speed of anything; it reads color."
+            },
+            {
+              "id": "D",
+              "text": "Carbon monoxide raises the oxygen carried in plasma",
+              "correct": false,
+              "rationale": "It does not. It takes the seats on hemoglobin that oxygen should use."
+            }
+          ],
+          "answer": "A",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Think about what a pulse oximeter measures: the color of hemoglobin."
+              }
+            ],
+            "verdict": "A. The oximeter cannot tell hemoglobin carrying carbon monoxide from hemoglobin carrying oxygen"
+          },
+          "takeaway": "In carbon monoxide poisoning the SpO2 is falsely normal; check carboxyhemoglobin and give 100% oxygen.",
+          "strategy": "Think about what a pulse oximeter measures: the color of hemoglobin.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Recognize carbon monoxide poisoning and nursing priorities"
+        },
+        {
+          "id": "ig33-n12",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Understand nursing care before and after bone marrow tests",
+          "stem": "Select all of the actions that are part of nursing care before and after a bone marrow aspiration and biopsy at the posterior iliac crest.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Position the patient supine for the procedure",
+              "correct": false,
+              "rationale": "Lying on the back covers the posterior iliac crest."
+            },
+            {
+              "id": "B",
+              "text": "Confirm informed consent",
+              "correct": true,
+              "rationale": "This is an invasive procedure, so consent is confirmed before it starts."
+            },
+            {
+              "id": "C",
+              "text": "Position the patient prone or side lying",
+              "correct": true,
+              "rationale": "These positions expose the posterior iliac crest."
+            },
+            {
+              "id": "D",
+              "text": "Review platelets, clotting results and anticoagulant use",
+              "correct": true,
+              "rationale": "Low platelets or an anticoagulant raise the bleeding risk at the site."
+            },
+            {
+              "id": "E",
+              "text": "Offer aspirin for soreness afterward",
+              "correct": false,
+              "rationale": "Aspirin blocks platelets and adds bleeding risk. An aspirin free analgesic is used."
+            },
+            {
+              "id": "F",
+              "text": "Apply pressure to the site after the needle is removed",
+              "correct": true,
+              "rationale": "Pressure stops bleeding from the bone and tissue."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "D",
+            "F"
+          ],
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test each option",
+                "detail": "Keep the actions that prevent or detect bleeding, and the one that matches the site's location."
+              },
+              {
+                "action": "Remove the others",
+                "detail": "A, E do not fit."
+              }
+            ],
+            "verdict": "B, C, D, F."
+          },
+          "takeaway": "Bone marrow test: consent, check bleeding risk, prone or side lying, pressure after, watch for bleeding, no aspirin.",
+          "strategy": "Keep the actions that prevent or detect bleeding, and the one that matches the site's location.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Understand nursing care before and after bone marrow tests"
+        },
+        {
+          "id": "ig33-n13",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Explain clot formation and breakdown mechanisms",
+          "stem": "Which clotting factors depend on vitamin K?",
+          "options": [
+            {
+              "id": "A",
+              "text": "I, II, V and X",
+              "correct": false,
+              "rationale": "Only II and X are vitamin K dependent here; I and V are not."
+            },
+            {
+              "id": "B",
+              "text": "II, VII, IX and X",
+              "correct": true,
+              "rationale": "The liver needs vitamin K to make factors II, VII, IX and X. Warfarin blocks vitamin K's action, so these factors fall, and vitamin K reverses warfarin. Memory trick: 2 plus 7 makes 9, then one more makes 10."
+            },
+            {
+              "id": "C",
+              "text": "I, V, VIII and XIII",
+              "correct": false,
+              "rationale": "These are made without vitamin K, so warfarin does not affect them directly."
+            },
+            {
+              "id": "D",
+              "text": "III, VIII, XI and XII",
+              "correct": false,
+              "rationale": "These are not the vitamin K dependent factors. Factor VIII is the one missing in hemophilia A."
+            }
+          ],
+          "answer": "B",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Apply the rule",
+                "detail": "Remember the trick: 2 plus 7 makes 9, then one more makes 10."
+              }
+            ],
+            "verdict": "B. II, VII, IX and X"
+          },
+          "takeaway": "Vitamin K factors: II, VII, IX, X. Warfarin lowers them; vitamin K reverses it.",
+          "strategy": "Remember the trick: 2 plus 7 makes 9, then one more makes 10.",
+          "tags": [
+            "concept",
+            "new",
+            "Final"
+          ],
+          "tag": "Final",
+          "new": true,
+          "objective": "Explain clot formation and breakdown mechanisms"
         },
         {
           "id": "ig33-01",

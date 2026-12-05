@@ -5,8 +5,8 @@
     "schemaVersion": 3,
     "set": "Exam 3",
     "notes": "Exam 3 practice questions for Iggy chapters 16, 19, 31, 27, 29, 30, 32, 45, 58 and 59, Potter chapter 46, Enteral Nutrition, plus the Cardiac Assessment and Infusion Therapy skills. Built from the lecture PowerPoints and the skill course, with readings as support. Batch 16 added per section 4 regular items in the instructor's short style and 2 hard items in long NCLEX format, each with a \"cjmm\" field. NGN style items are kept near 15% of each section. An independent NCLEX accuracy review fixed flagged items (reviewedBatch 18). All text says \"patient\", never \"client\". Batch 18 adds 4 NCLEX style items per section (now ordinary regular or hard items) and a \"tag\" field \"case-study\" (one unfolding 6 item case per section; show its items in caseStep order within the caseGroup). Case study items are counted apart from the standalone 15% NGN share. Bowtie pools and cloze blanks are shuffled so correct choices are spread across positions. The jeopardy tag marks exactly one question per review game clue, in game order (jeopardyOrder). Batch 20 (hardenedBatch) replaced throwaway distractors with near misses, varied SATA correct counts from 1 to all, and gave every item a cjmm step; ids unchanged. Batch 21: every question has a \"category\" field, concept or application, and each section lists concept questions first, then application. Concept questions (ids ending in -cNN, tag \"concept\") were added for every core concept of every objective, and every core concept also has at least one regular application question. Difficult items are kept only as harder versions of concepts the regular items already cover, at most 2 per concept; repeats and duplicates were removed (removed.json lists each with its reason). NGN items are 15 to 20% of each section and are spaced evenly through it. The \"new\" marker was removed from every question. Reference ranges were removed from all rationales. Jeopardy and case study items are unchanged.",
-    "questionCount": 1070,
-    "chapterQuestionCount": 917,
+    "questionCount": 1103,
+    "chapterQuestionCount": 947,
     "skillCount": 2,
     "chaptersIncluded": [
       1016,
@@ -31,9 +31,9 @@
       "skills"
     ],
     "questionTypes": {
-      "sata": 180,
-      "matrix": 114,
-      "multiple_choice": 674,
+      "sata": 189,
+      "matrix": 119,
+      "multiple_choice": 693,
       "highlight": 39,
       "ordered_response": 10,
       "cloze": 32,
@@ -146,7 +146,7 @@
           1,
           2
         ],
-        "questionCount": 1010
+        "questionCount": 1043
       }
     ],
     "chapterGroups": [
@@ -532,7 +532,7 @@
       "sk-infusion-n04",
       "sk-infusion-n05"
     ],
-    "nclexCount": 207,
+    "nclexCount": 212,
     "nclexIds": [
       "ig16-c06",
       "ig16-c07",
@@ -740,7 +740,12 @@
       "ig27-n05",
       "ig59-n05",
       "ig45-n05",
-      "sk-cardiac-n05"
+      "sk-cardiac-n05",
+      "ig27-c17",
+      "ig27-c19",
+      "ig30-c11",
+      "ig31-c20",
+      "ig45-c17"
     ],
     "ngnIds": [
       "ig16-c06",
@@ -949,9 +954,14 @@
       "ig27-n05",
       "ig59-n05",
       "ig45-n05",
-      "sk-cardiac-n05"
+      "sk-cardiac-n05",
+      "ig27-c17",
+      "ig27-c19",
+      "ig30-c11",
+      "ig31-c20",
+      "ig45-c17"
     ],
-    "ngnCount": 207,
+    "ngnCount": 212,
     "ngnTypes": [
       "bowtie",
       "cloze",
@@ -1200,7 +1210,42 @@
       "sk-infusion-n04",
       "sk-infusion-n05"
     ],
-    "newCount": 70
+    "newCount": 70,
+    "conceptGapIds": [
+      "ig16-c13",
+      "ig16-c14",
+      "ig19-c07",
+      "ig19-c08",
+      "ig27-c17",
+      "ig27-c18",
+      "ig27-c19",
+      "ig27-c20",
+      "ig30-c10",
+      "ig30-c11",
+      "ig30-c12",
+      "ig30-c13",
+      "ig31-c18",
+      "ig31-c19",
+      "ig31-c20",
+      "ig31-c21",
+      "ig32-c09",
+      "ig32-c10",
+      "ig32-c11",
+      "p46-c16",
+      "p46-c17",
+      "ig58-c11",
+      "ig58-c12",
+      "ig59-c07",
+      "ig45-c16",
+      "ig45-c17",
+      "ig45-c18",
+      "ig45-c19",
+      "ig45-c20",
+      "en-c18",
+      "sk-infusion-c18",
+      "sk-infusion-c19",
+      "sk-infusion-c20"
+    ]
   },
   "chapters": [
     {
@@ -2279,6 +2324,126 @@
           "objective": "Distinguish active from passive immunity using examples",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig16-c13",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Compare innate and adaptive immunity",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What do human leukocyte antigens (HLAs) do in the immune response?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They are antibodies, made by plasma cells, that neutralize bacteria",
+              "correct": false,
+              "rationale": "Antibodies are immunoglobulins made by plasma cells, not HLAs."
+            },
+            {
+              "id": "B",
+              "text": "They are chemicals that dilate blood vessels during inflammation",
+              "correct": false,
+              "rationale": "Vessel dilation comes from mediators such as histamine and kinins."
+            },
+            {
+              "id": "C",
+              "text": "They mark cells as self so immune cells can spot non self",
+              "correct": true,
+              "rationale": "HLAs are surface proteins unique to each person. Immune cells compare them at each encounter: a match reads as self, a mismatch as non self."
+            },
+            {
+              "id": "D",
+              "text": "They are white blood cells that engulf debris",
+              "correct": false,
+              "rationale": "Engulfing debris is phagocytosis by neutrophils and macrophages."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "HLAs mark cells as self. Immune cells attack cells with unfamiliar HLAs as non self. Tissue types are matched for transplants for this reason, and self tolerance keeps the system off healthy tissue.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "HLAs mark cells as self."
+              },
+              {
+                "action": "Choose",
+                "detail": "They mark cells as self so immune cells can spot non self."
+              }
+            ],
+            "verdict": "C. They mark cells as self so immune cells can spot non self."
+          },
+          "objective": "Compare innate and adaptive immunity",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig16-c14",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Compare innate and adaptive immunity",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What is the role of complement in the immune response?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A type of lymphocyte that makes memory cells after a first exposure to an antigen",
+              "correct": false,
+              "rationale": "Memory cells come from B and T lymphocytes."
+            },
+            {
+              "id": "B",
+              "text": "The scar tissue that forms in the repair stage",
+              "correct": false,
+              "rationale": "Scar is collagen laid down where cells cannot regenerate."
+            },
+            {
+              "id": "C",
+              "text": "A hormone that raises body temperature",
+              "correct": false,
+              "rationale": "Fever results from cytokines acting on the brain's temperature center."
+            },
+            {
+              "id": "D",
+              "text": "Plasma proteins that, once activated, coat invaders and damage their membranes",
+              "correct": true,
+              "rationale": "Complement proteins circulate inactive. Once activated, they help destroy invaders directly and coat them so phagocytes can engulf them more easily."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Complement is about 20 inactive plasma proteins. Activated, they strengthen defense by coating invaders for phagocytosis and damaging their membranes.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Complement is about 20 inactive plasma proteins."
+              },
+              {
+                "action": "Choose",
+                "detail": "Plasma proteins that, once activated, coat invaders and damage their membranes."
+              }
+            ],
+            "verdict": "D. Plasma proteins that, once activated, coat invaders and damage their membranes."
+          },
+          "objective": "Compare innate and adaptive immunity",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig16-m01",
@@ -6872,7 +7037,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 14,
+      "conceptCount": 16,
       "applicationCount": 54
     },
     {
@@ -7302,6 +7467,126 @@
           "objective": "Connect immune responses with nursing assessment",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig19-c07",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Differentiate inflammation from infection",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which situation shows inflammation without infection?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A sprained ankle that becomes red, warm, and swollen",
+              "correct": true,
+              "rationale": "Injury triggers the inflammatory response even when no organism is present."
+            },
+            {
+              "id": "B",
+              "text": "A surgical wound draining thick yellow pus, with a temperature of 38.6 °C",
+              "correct": false,
+              "rationale": "Pus and fever suggest infection."
+            },
+            {
+              "id": "C",
+              "text": "A cough with green sputum and a positive culture",
+              "correct": false,
+              "rationale": "A positive culture shows an organism is present."
+            },
+            {
+              "id": "D",
+              "text": "A urinary tract infection with burning and frequency",
+              "correct": false,
+              "rationale": "A urinary tract infection is an infection."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Inflammation is the body's protective response to injury or irritation. It can occur without infection, as with sprains, blisters, allergies, and myocardial infarction.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Inflammation is the body's protective response to injury or irritation."
+              },
+              {
+                "action": "Choose",
+                "detail": "A sprained ankle that becomes red, warm, and swollen."
+              }
+            ],
+            "verdict": "A. A sprained ankle that becomes red, warm, and swollen."
+          },
+          "objective": "Differentiate inflammation from infection",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig19-c08",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Connect immune responses with nursing assessment",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "When assessing a patient for infection, what gives the most useful picture of the patient's status?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A single temperature reading compared with the textbook normal range for adults",
+              "correct": false,
+              "rationale": "One reading misses change, and an older adult may be febrile at a lower temperature."
+            },
+            {
+              "id": "B",
+              "text": "Comparing findings with the patient's own baseline and following the trend",
+              "correct": true,
+              "rationale": "A single value can look normal for one patient and abnormal for another. Change from the patient's baseline and the direction of the trend reveal infection and deterioration earlier."
+            },
+            {
+              "id": "C",
+              "text": "The white blood cell count alone",
+              "correct": false,
+              "rationale": "Leukocytosis may be absent, especially in older adults."
+            },
+            {
+              "id": "D",
+              "text": "The patient's report of feeling well",
+              "correct": false,
+              "rationale": "Subjective report matters, but it does not replace objective trends."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Assess infection by comparing findings with the patient's baseline and following trends in temperature, heart rate, respiratory rate, BP, and mental status.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Assess infection by comparing findings with the patient's baseline and following trends in temperature, heart rate, respiratory rate, BP, and mental status."
+              },
+              {
+                "action": "Choose",
+                "detail": "Comparing findings with the patient's own baseline and following the trend."
+              }
+            ],
+            "verdict": "B. Comparing findings with the patient's own baseline and following the trend."
+          },
+          "objective": "Connect immune responses with nursing assessment",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig19-m01",
@@ -11156,7 +11441,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 6,
+      "conceptCount": 8,
       "applicationCount": 46
     },
     {
@@ -12733,6 +13018,324 @@
           "objective": "Recognize common laboratory and diagnostic tests used to evaluate the cardiovascular system.",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig27-c17",
+          "type": "matrix",
+          "category": "concept",
+          "topic": "Review the basic anatomy, blood flow, and valves of the heart.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "For each layer, indicate its description.",
+          "columns": [
+            "Endocardium",
+            "Myocardium",
+            "Pericardium"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "The muscle layer that contracts to pump blood",
+              "answer": "Myocardium",
+              "rationale": "The myocardium is the heart muscle."
+            },
+            {
+              "id": "r2",
+              "text": "The smooth inner lining of the chambers and valves",
+              "answer": "Endocardium",
+              "rationale": "The endocardium lines the inside of the heart."
+            },
+            {
+              "id": "r3",
+              "text": "The sac that surrounds the heart, with fluid between its layers",
+              "answer": "Pericardium",
+              "rationale": "The pericardium encloses the heart; fluid between its layers reduces friction."
+            },
+            {
+              "id": "r4",
+              "text": "The layer that becomes inflamed in pericarditis and can cause a friction rub",
+              "answer": "Pericardium",
+              "rationale": "Inflamed pericardial layers rub together, producing a friction rub."
+            }
+          ],
+          "answer": {
+            "r1": "Myocardium",
+            "r2": "Endocardium",
+            "r3": "Pericardium",
+            "r4": "Pericardium"
+          },
+          "scoring": "0/1",
+          "takeaway": "From inside out: endocardium, myocardium (the muscle), epicardium, then the pericardial space and pericardium.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "From inside out: endocardium, myocardium (the muscle), epicardium, then the pericardial space and pericardium."
+              },
+              {
+                "action": "Myocardium",
+                "detail": "The myocardium is the heart muscle."
+              },
+              {
+                "action": "Endocardium",
+                "detail": "The endocardium lines the inside of the heart."
+              },
+              {
+                "action": "Pericardium",
+                "detail": "The pericardium encloses the heart; fluid between its layers reduces friction."
+              },
+              {
+                "action": "Pericardium",
+                "detail": "Inflamed pericardial layers rub together, producing a friction rub."
+              }
+            ],
+            "verdict": "The muscle layer that contracts to pump blood: Myocardium; The smooth inner lining of the chambers and valves: Endocardium; The sac that surrounds the heart, with fluid between its layers: Pericardium; The layer that becomes inflamed in pericarditis and can cause a friction rub: Pericardium."
+          },
+          "objective": "Review the basic anatomy, blood flow, and valves of the heart.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig27-c18",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Identify important cardiovascular changes associated with aging.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which finding defines orthostatic hypotension?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A systolic pressure that rises with standing",
+              "correct": false,
+              "rationale": "A slight rise in diastolic pressure on standing is normal."
+            },
+            {
+              "id": "B",
+              "text": "A systolic pressure below 90 mm Hg at rest",
+              "correct": false,
+              "rationale": "That is hypotension at rest, not a positional change."
+            },
+            {
+              "id": "C",
+              "text": "A drop of 20 mm Hg systolic or 10 mm Hg diastolic on standing",
+              "correct": true,
+              "rationale": "Orthostatic hypotension is a fall in BP with position change, often with dizziness and a rising pulse. It is common with aging and fluid loss."
+            },
+            {
+              "id": "D",
+              "text": "A difference of 10 mm Hg or more in systolic pressure between the right and left arms",
+              "correct": false,
+              "rationale": "That compares arms, not positions."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Orthostatic hypotension is a drop of 20 mm Hg systolic or 10 mm Hg diastolic with position change. Less sensitive baroreceptors make it common in older adults.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Orthostatic hypotension is a drop of 20 mm Hg systolic or 10 mm Hg diastolic with position change."
+              },
+              {
+                "action": "Choose",
+                "detail": "A drop of 20 mm Hg systolic or 10 mm Hg diastolic on standing."
+              }
+            ],
+            "verdict": "C. A drop of 20 mm Hg systolic or 10 mm Hg diastolic on standing."
+          },
+          "objective": "Identify important cardiovascular changes associated with aging.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig27-c19",
+          "type": "matrix",
+          "category": "concept",
+          "topic": "Perform a focused cardiovascular history and physical assessment.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "For each peripheral finding, indicate what it most suggests.",
+          "columns": [
+            "Chronic low oxygen",
+            "Poor peripheral blood flow",
+            "Adequate perfusion"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "Nail angle flattened to 180 degrees with a spongy base",
+              "answer": "Chronic low oxygen",
+              "rationale": "Clubbing develops from long term oxygen deprivation."
+            },
+            {
+              "id": "r2",
+              "text": "Capillary refill longer than 3 seconds with cool, pale fingers",
+              "answer": "Poor peripheral blood flow",
+              "rationale": "Slow refill and cool, pale skin show reduced peripheral flow."
+            },
+            {
+              "id": "r3",
+              "text": "Warm, pink skin with brisk capillary refill",
+              "answer": "Adequate perfusion",
+              "rationale": "Warm skin and brisk refill show good perfusion."
+            },
+            {
+              "id": "r4",
+              "text": "Bluish tongue and lips",
+              "answer": "Chronic low oxygen",
+              "rationale": "Central cyanosis reflects low arterial oxygen; in chronic disease it accompanies long term hypoxia."
+            },
+            {
+              "id": "r5",
+              "text": "Bluish nail beds with a pink tongue",
+              "answer": "Poor peripheral blood flow",
+              "rationale": "Peripheral cyanosis comes from slow flow or vasoconstriction."
+            }
+          ],
+          "answer": {
+            "r1": "Chronic low oxygen",
+            "r2": "Poor peripheral blood flow",
+            "r3": "Adequate perfusion",
+            "r4": "Chronic low oxygen",
+            "r5": "Poor peripheral blood flow"
+          },
+          "scoring": "0/1",
+          "takeaway": "Capillary refill, skin temperature, color, and nail shape show perfusion. Clubbing and central cyanosis point to low oxygen; slow refill and peripheral cyanosis point to poor flow.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Capillary refill, skin temperature, color, and nail shape show perfusion."
+              },
+              {
+                "action": "Chronic low oxygen",
+                "detail": "Clubbing develops from long term oxygen deprivation."
+              },
+              {
+                "action": "Poor peripheral blood flow",
+                "detail": "Slow refill and cool, pale skin show reduced peripheral flow."
+              },
+              {
+                "action": "Adequate perfusion",
+                "detail": "Warm skin and brisk refill show good perfusion."
+              },
+              {
+                "action": "Chronic low oxygen",
+                "detail": "Central cyanosis reflects low arterial oxygen; in chronic disease it accompanies long term hypoxia."
+              },
+              {
+                "action": "Poor peripheral blood flow",
+                "detail": "Peripheral cyanosis comes from slow flow or vasoconstriction."
+              }
+            ],
+            "verdict": "Nail angle flattened to 180 degrees with a spongy base: Chronic low oxygen; Capillary refill longer than 3 seconds with cool, pale fingers: Poor peripheral blood flow; Warm, pink skin with brisk capillary refill: Adequate perfusion; Bluish tongue and lips: Chronic low oxygen; Bluish nail beds with a pink tongue: Poor peripheral blood flow."
+          },
+          "objective": "Perform a focused cardiovascular history and physical assessment.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig27-c20",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Recognize common laboratory and diagnostic tests used to evaluate the cardiovascular system.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which actions are part of nursing care after a cardiac catheterization? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Check the insertion site for bleeding or hematoma with each vital sign check",
+              "correct": true,
+              "rationale": "Bleeding is a key complication at the arterial access site."
+            },
+            {
+              "id": "B",
+              "text": "Have the patient walk within 15 minutes of return",
+              "correct": false,
+              "rationale": "Bed rest of 2 to 6 hours is usual, depending on the closure device."
+            },
+            {
+              "id": "C",
+              "text": "Apply a warm pack to the site if it bleeds",
+              "correct": false,
+              "rationale": "Bleeding gets firm, steady pressure and a call for help."
+            },
+            {
+              "id": "D",
+              "text": "Check the pulse, color, and temperature of the extremity below the site",
+              "correct": true,
+              "rationale": "Distal checks detect clotting or arterial compromise."
+            },
+            {
+              "id": "E",
+              "text": "Keep the affected extremity straight during bed rest as ordered",
+              "correct": true,
+              "rationale": "Bending the limb can disrupt the closure and cause bleeding."
+            },
+            {
+              "id": "F",
+              "text": "Encourage fluids and monitor urine output",
+              "correct": true,
+              "rationale": "Contrast acts as an osmotic diuretic and can injure the kidneys."
+            }
+          ],
+          "answer": [
+            "A",
+            "D",
+            "E",
+            "F"
+          ],
+          "takeaway": "After catheterization: frequent vital signs, site checks for bleeding or hematoma, distal pulse, color, and temperature, limb straight during bed rest, fluids for the contrast, and firm pressure if the site bleeds.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "After catheterization: frequent vital signs, site checks for bleeding or hematoma, distal pulse, color, and temperature, limb straight during bed rest, fluids for the contrast, and firm pressure if the site bleeds."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Bleeding is a key complication at the arterial access site. D: Distal checks detect clotting or arterial compromise. E: Bending the limb can disrupt the closure and cause bleeding. F: Contrast acts as an osmotic diuretic and can injure the kidneys."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Bed rest of 2 to 6 hours is usual, depending on the closure device. C: Bleeding gets firm, steady pressure and a call for help."
+              }
+            ],
+            "verdict": "A, D, E and F."
+          },
+          "objective": "Recognize common laboratory and diagnostic tests used to evaluate the cardiovascular system.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig27-m01",
@@ -19912,7 +20515,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 20,
+      "conceptCount": 24,
       "applicationCount": 83
     },
     {
@@ -25676,6 +26279,290 @@
           "addedBatch": 21
         },
         {
+          "id": "ig30-c10",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Explain the basic mechanisms that regulate blood pressure and contribute to hypertension.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "How does retaining sodium and water raise blood pressure?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It dilates the arterioles throughout the body and lowers the workload of the heart",
+              "correct": false,
+              "rationale": "Dilation lowers resistance and blood pressure."
+            },
+            {
+              "id": "B",
+              "text": "It slows the heart rate",
+              "correct": false,
+              "rationale": "Sodium retention does not slow the heart."
+            },
+            {
+              "id": "C",
+              "text": "It lowers peripheral resistance",
+              "correct": false,
+              "rationale": "Lower resistance would lower blood pressure."
+            },
+            {
+              "id": "D",
+              "text": "It expands blood volume, which raises cardiac output",
+              "correct": true,
+              "rationale": "Water follows retained sodium, so blood volume rises. More volume returning to the heart increases cardiac output and blood pressure."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Fluid volume is a main regulator of BP: sodium and water retention expands volume and raises cardiac output. Diuretics and sodium limits work by reversing this.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Fluid volume is a main regulator of BP: sodium and water retention expands volume and raises cardiac output."
+              },
+              {
+                "action": "Choose",
+                "detail": "It expands blood volume, which raises cardiac output."
+              }
+            ],
+            "verdict": "D. It expands blood volume, which raises cardiac output."
+          },
+          "objective": "Explain the basic mechanisms that regulate blood pressure and contribute to hypertension.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig30-c11",
+          "type": "matrix",
+          "category": "concept",
+          "topic": "Differentiate primary and secondary hypertension and identify major risk factors.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "For each risk factor for hypertension, indicate whether it can be changed.",
+          "columns": [
+            "Modifiable",
+            "Nonmodifiable"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "High sodium intake",
+              "answer": "Modifiable",
+              "rationale": "Diet can be changed."
+            },
+            {
+              "id": "r2",
+              "text": "Family history of hypertension",
+              "answer": "Nonmodifiable",
+              "rationale": "Family history cannot be changed."
+            },
+            {
+              "id": "r3",
+              "text": "Physical inactivity",
+              "answer": "Modifiable",
+              "rationale": "Activity can be increased."
+            },
+            {
+              "id": "r4",
+              "text": "Increasing age",
+              "answer": "Nonmodifiable",
+              "rationale": "Age cannot be changed."
+            },
+            {
+              "id": "r5",
+              "text": "Excess alcohol use",
+              "answer": "Modifiable",
+              "rationale": "Alcohol intake can be reduced."
+            },
+            {
+              "id": "r6",
+              "text": "Overweight",
+              "answer": "Modifiable",
+              "rationale": "Weight can be reduced."
+            }
+          ],
+          "answer": {
+            "r1": "Modifiable",
+            "r2": "Nonmodifiable",
+            "r3": "Modifiable",
+            "r4": "Nonmodifiable",
+            "r5": "Modifiable",
+            "r6": "Modifiable"
+          },
+          "scoring": "0/1",
+          "takeaway": "Modifiable risks for hypertension: high sodium, overweight, inactivity, smoking, excess alcohol, chronic stress, high lipids. Nonmodifiable: family history, age, and population related risk.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Modifiable risks for hypertension: high sodium, overweight, inactivity, smoking, excess alcohol, chronic stress, high lipids."
+              },
+              {
+                "action": "Modifiable",
+                "detail": "Diet can be changed."
+              },
+              {
+                "action": "Nonmodifiable",
+                "detail": "Family history cannot be changed."
+              },
+              {
+                "action": "Modifiable",
+                "detail": "Activity can be increased."
+              },
+              {
+                "action": "Nonmodifiable",
+                "detail": "Age cannot be changed."
+              },
+              {
+                "action": "Modifiable",
+                "detail": "Alcohol intake can be reduced."
+              },
+              {
+                "action": "Modifiable",
+                "detail": "Weight can be reduced."
+              }
+            ],
+            "verdict": "High sodium intake: Modifiable; Family history of hypertension: Nonmodifiable; Physical inactivity: Modifiable; Increasing age: Nonmodifiable; Excess alcohol use: Modifiable; Overweight: Modifiable."
+          },
+          "objective": "Differentiate primary and secondary hypertension and identify major risk factors.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig30-c12",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize common manifestations, complications, and priority nursing assessments for hypertension.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which effect does a blood pressure cuff that is too small for the patient's arm have on the reading?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It reads falsely high",
+              "correct": true,
+              "rationale": "A small cuff needs more pressure to compress the artery, so the reading is falsely high. A cuff that is too large reads falsely low."
+            },
+            {
+              "id": "B",
+              "text": "It reads falsely low",
+              "correct": false,
+              "rationale": "That is the effect of a cuff that is too large."
+            },
+            {
+              "id": "C",
+              "text": "It has no effect if the patient is seated",
+              "correct": false,
+              "rationale": "Cuff size affects the reading in any position."
+            },
+            {
+              "id": "D",
+              "text": "It affects only the diastolic number",
+              "correct": false,
+              "rationale": "Both numbers are affected."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Accurate BP needs the right cuff size, a seated, supported patient with the arm at heart level after rest, no caffeine or smoking beforehand, and repeated readings.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Accurate BP needs the right cuff size, a seated, supported patient with the arm at heart level after rest, no caffeine or smoking beforehand, and repeated readings."
+              },
+              {
+                "action": "Choose",
+                "detail": "It reads falsely high."
+              }
+            ],
+            "verdict": "A. It reads falsely high."
+          },
+          "objective": "Recognize common manifestations, complications, and priority nursing assessments for hypertension.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig30-c13",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize common manifestations, complications, and priority nursing assessments for hypertension.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Why do antihypertensive drugs raise the risk of orthostatic hypotension?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They raise blood volume, so blood pools more in the legs and the heart has to pump a heavier load",
+              "correct": false,
+              "rationale": "Most antihypertensives lower volume or resistance; they do not raise volume."
+            },
+            {
+              "id": "B",
+              "text": "They blunt the vessel and heart rate response that normally holds BP up on standing",
+              "correct": true,
+              "rationale": "When a patient stands, blood pools in the legs. Many antihypertensives block the vasoconstriction or heart rate rise that normally compensates, so BP drops, causing dizziness and falls."
+            },
+            {
+              "id": "C",
+              "text": "They speed the heart rate so much that the ventricles cannot fill between beats",
+              "correct": false,
+              "rationale": "Many antihypertensives slow, not speed, the heart rate."
+            },
+            {
+              "id": "D",
+              "text": "They cause the kidneys to retain sodium and water whenever the patient is upright",
+              "correct": false,
+              "rationale": "Diuretics remove sodium and water rather than retaining it."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Antihypertensives weaken the normal compensation for standing, so BP can drop with position change. Teach the patient to rise slowly, sit before standing, and report dizziness.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Antihypertensives weaken the normal compensation for standing, so BP can drop with position change."
+              },
+              {
+                "action": "Choose",
+                "detail": "They blunt the vessel and heart rate response that normally holds BP up on standing."
+              }
+            ],
+            "verdict": "B. They blunt the vessel and heart rate response that normally holds BP up on standing."
+          },
+          "objective": "Recognize common manifestations, complications, and priority nursing assessments for hypertension.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
           "id": "ig30-m01",
           "type": "multiple_choice",
           "category": "application",
@@ -29518,7 +30405,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 11,
+      "conceptCount": 15,
       "applicationCount": 45
     },
     {
@@ -30708,6 +31595,301 @@
           "objective": "Select standard and transmission based precautions",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig31-c18",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Identify patient factors that increase infection risk",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which patient factors increase the risk of infection? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Older age",
+              "correct": true,
+              "rationale": "Immune function declines with age."
+            },
+            {
+              "id": "B",
+              "text": "Normal nutrition and intact skin",
+              "correct": false,
+              "rationale": "Good nutrition and intact skin protect against infection."
+            },
+            {
+              "id": "C",
+              "text": "An indwelling urinary catheter",
+              "correct": true,
+              "rationale": "Invasive devices bypass natural barriers."
+            },
+            {
+              "id": "D",
+              "text": "Long term corticosteroid therapy",
+              "correct": true,
+              "rationale": "Steroids suppress immune responses."
+            },
+            {
+              "id": "E",
+              "text": "A pressure injury on the sacrum",
+              "correct": true,
+              "rationale": "Broken skin is a portal of entry."
+            },
+            {
+              "id": "F",
+              "text": "Diabetes with high blood glucose",
+              "correct": true,
+              "rationale": "High glucose impairs white cell function and healing."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "takeaway": "Infection risk rises with age extremes, chronic illness such as diabetes, immunosuppression, broken skin, invasive devices, and malnutrition.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Infection risk rises with age extremes, chronic illness such as diabetes, immunosuppression, broken skin, invasive devices, and malnutrition."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Immune function declines with age. C: Invasive devices bypass natural barriers. D: Steroids suppress immune responses. E: Broken skin is a portal of entry. F: High glucose impairs white cell function and healing."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Good nutrition and intact skin protect against infection."
+              }
+            ],
+            "verdict": "A, C, D, E and F."
+          },
+          "objective": "Identify patient factors that increase infection risk",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig31-c19",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Assess for infection and recognize clinical deterioration",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which change is often the earliest and most often missed sign that a patient with an infection is deteriorating?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A rising blood pressure",
+              "correct": false,
+              "rationale": "BP tends to fall, not rise, as sepsis develops."
+            },
+            {
+              "id": "B",
+              "text": "A falling heart rate",
+              "correct": false,
+              "rationale": "Heart rate usually rises with deterioration."
+            },
+            {
+              "id": "C",
+              "text": "A rising respiratory rate",
+              "correct": true,
+              "rationale": "The respiratory rate often climbs before BP falls, and it is the vital sign most often skipped or estimated."
+            },
+            {
+              "id": "D",
+              "text": "Feet that feel warmer to the touch than earlier in the shift",
+              "correct": false,
+              "rationale": "Cool, mottled skin, not warmer feet, signals worsening perfusion."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Deterioration often shows first as a rising respiratory rate, new confusion, a rising heart rate with falling BP, and falling urine output. Compare every finding with the patient's baseline.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Deterioration often shows first as a rising respiratory rate, new confusion, a rising heart rate with falling BP, and falling urine output."
+              },
+              {
+                "action": "Choose",
+                "detail": "A rising respiratory rate."
+              }
+            ],
+            "verdict": "C. A rising respiratory rate."
+          },
+          "objective": "Assess for infection and recognize clinical deterioration",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig31-c20",
+          "type": "matrix",
+          "category": "concept",
+          "topic": "Recognize early cues of sepsis and septic shock",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "For each finding, indicate whether it is a quick Sequential Organ Failure Assessment (qSOFA) criterion.",
+          "columns": [
+            "qSOFA criterion",
+            "Not a qSOFA criterion"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "Respiratory rate of 22/min or higher",
+              "answer": "qSOFA criterion",
+              "rationale": "Rapid breathing is one of the three criteria."
+            },
+            {
+              "id": "r2",
+              "text": "Systolic BP of 100 mm Hg or lower",
+              "answer": "qSOFA criterion",
+              "rationale": "Low systolic pressure is one of the three criteria."
+            },
+            {
+              "id": "r3",
+              "text": "Any change in mental status",
+              "answer": "qSOFA criterion",
+              "rationale": "Altered mentation is one of the three criteria."
+            },
+            {
+              "id": "r4",
+              "text": "Temperature above 38 °C",
+              "answer": "Not a qSOFA criterion",
+              "rationale": "Temperature is not part of qSOFA, and sepsis can occur without fever."
+            },
+            {
+              "id": "r5",
+              "text": "Heart rate above 90/min",
+              "answer": "Not a qSOFA criterion",
+              "rationale": "Heart rate is a SIRS criterion, not a qSOFA criterion."
+            }
+          ],
+          "answer": {
+            "r1": "qSOFA criterion",
+            "r2": "qSOFA criterion",
+            "r3": "qSOFA criterion",
+            "r4": "Not a qSOFA criterion",
+            "r5": "Not a qSOFA criterion"
+          },
+          "scoring": "0/1",
+          "takeaway": "qSOFA: respiratory rate 22/min or higher, systolic BP 100 mm Hg or lower, altered mentation. A score of 2 or more flags high risk; a low score does not rule out sepsis.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "qSOFA: respiratory rate 22/min or higher, systolic BP 100 mm Hg or lower, altered mentation."
+              },
+              {
+                "action": "qSOFA criterion",
+                "detail": "Rapid breathing is one of the three criteria."
+              },
+              {
+                "action": "qSOFA criterion",
+                "detail": "Low systolic pressure is one of the three criteria."
+              },
+              {
+                "action": "qSOFA criterion",
+                "detail": "Altered mentation is one of the three criteria."
+              },
+              {
+                "action": "Not a qSOFA criterion",
+                "detail": "Temperature is not part of qSOFA, and sepsis can occur without fever."
+              },
+              {
+                "action": "Not a qSOFA criterion",
+                "detail": "Heart rate is a SIRS criterion, not a qSOFA criterion."
+              }
+            ],
+            "verdict": "Respiratory rate of 22/min or higher: qSOFA criterion; Systolic BP of 100 mm Hg or lower: qSOFA criterion; Any change in mental status: qSOFA criterion; Temperature above 38 °C: Not a qSOFA criterion; Heart rate above 90/min: Not a qSOFA criterion."
+          },
+          "objective": "Recognize early cues of sepsis and septic shock",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig31-c21",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Describe immediate nursing actions when sepsis is suspected",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "When reporting suspected sepsis with SBAR, what belongs in the R?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The patient's admitting diagnosis and history",
+              "correct": false,
+              "rationale": "Diagnosis and history belong in B, background."
+            },
+            {
+              "id": "B",
+              "text": "The current vital signs, mental status, urine output, and the change from the patient's baseline",
+              "correct": false,
+              "rationale": "Findings belong in A, assessment."
+            },
+            {
+              "id": "C",
+              "text": "The patient's name and the reason for the call",
+              "correct": false,
+              "rationale": "That is S, situation."
+            },
+            {
+              "id": "D",
+              "text": "What the nurse needs, such as a bedside evaluation now and orders for cultures and fluids",
+              "correct": true,
+              "rationale": "R is the recommendation: what the nurse needs the provider to do and how soon."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "SBAR: situation (who and why you are calling), background (history), assessment (current findings), recommendation (what you need and how soon). Suspected sepsis needs escalation without delay.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "SBAR: situation (who and why you are calling), background (history), assessment (current findings), recommendation (what you need and how soon)."
+              },
+              {
+                "action": "Choose",
+                "detail": "What the nurse needs, such as a bedside evaluation now and orders for cultures and fluids."
+              }
+            ],
+            "verdict": "D. What the nurse needs, such as a bedside evaluation now and orders for cultures and fluids."
+          },
+          "objective": "Describe immediate nursing actions when sepsis is suspected",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig31-m01",
@@ -38140,7 +39322,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 17,
+      "conceptCount": 21,
       "applicationCount": 87
     },
     {
@@ -38731,6 +39913,201 @@
           "objective": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig32-c09",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which groups are most likely to have atypical or silent myocardial ischemia? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Older adults",
+              "correct": true,
+              "rationale": "Older adults often have atypical symptoms such as fatigue, dyspnea, or confusion."
+            },
+            {
+              "id": "B",
+              "text": "Healthy young adults with no risk factors",
+              "correct": false,
+              "rationale": "Classic pain is more typical when ischemia occurs in this group."
+            },
+            {
+              "id": "C",
+              "text": "Patients with diabetes",
+              "correct": true,
+              "rationale": "Diabetic neuropathy can blunt chest pain."
+            },
+            {
+              "id": "D",
+              "text": "Patients with cognitive impairment",
+              "correct": true,
+              "rationale": "They may not recognize or report pain."
+            },
+            {
+              "id": "E",
+              "text": "Patients with slowly developing collateral circulation",
+              "correct": true,
+              "rationale": "Collateral vessels around a slow blockage can reduce pain."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Older adults and patients with diabetes or cognitive impairment often have silent or atypical ischemia: indigestion, fatigue, dyspnea, dizziness, or jaw or back pain instead of classic chest pain.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Older adults and patients with diabetes or cognitive impairment often have silent or atypical ischemia: indigestion, fatigue, dyspnea, dizziness, or jaw or back pain instead of classic chest pain."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Older adults often have atypical symptoms such as fatigue, dyspnea, or confusion. C: Diabetic neuropathy can blunt chest pain. D: They may not recognize or report pain. E: Collateral vessels around a slow blockage can reduce pain."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Classic pain is more typical when ischemia occurs in this group."
+              }
+            ],
+            "verdict": "A, C, D and E."
+          },
+          "objective": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig32-c10",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "How does a STEMI differ from an NSTEMI on the 12 lead ECG?",
+          "options": [
+            {
+              "id": "A",
+              "text": "STEMI shows ST elevation in 2 contiguous leads; NSTEMI shows ST depression or T wave inversion",
+              "correct": true,
+              "rationale": "ST elevation reflects full thickness injury. NSTEMI changes reflect ischemia; troponin confirms infarction in both."
+            },
+            {
+              "id": "B",
+              "text": "A STEMI shows a normal ECG; an NSTEMI shows ST elevation",
+              "correct": false,
+              "rationale": "This reverses the two."
+            },
+            {
+              "id": "C",
+              "text": "Both show identical ECG changes, and the two are told apart only by the patient's symptoms and pain pattern",
+              "correct": false,
+              "rationale": "The ECG pattern is what separates them."
+            },
+            {
+              "id": "D",
+              "text": "A STEMI is diagnosed by troponin alone without an ECG",
+              "correct": false,
+              "rationale": "The ECG defines STEMI; troponin confirms injury."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "STEMI: ST elevation in 2 contiguous leads, a time sensitive emergency for reperfusion. NSTEMI: ST depression or T wave inversion with a rising troponin.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "STEMI: ST elevation in 2 contiguous leads, a time sensitive emergency for reperfusion."
+              },
+              {
+                "action": "Choose",
+                "detail": "STEMI shows ST elevation in 2 contiguous leads; NSTEMI shows ST depression or T wave inversion."
+              }
+            ],
+            "verdict": "A. STEMI shows ST elevation in 2 contiguous leads; NSTEMI shows ST depression or T wave inversion."
+          },
+          "objective": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig32-c11",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What is the main purpose of a statin in coronary artery disease?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dissolve clots in the coronary arteries",
+              "correct": false,
+              "rationale": "Clot dissolving drugs are thrombolytics."
+            },
+            {
+              "id": "B",
+              "text": "Lower LDL cholesterol and stabilize plaque",
+              "correct": true,
+              "rationale": "Statins lower LDL and help stabilize plaque, reducing the risk of rupture and infarction."
+            },
+            {
+              "id": "C",
+              "text": "Slow the heart rate to cut oxygen demand",
+              "correct": false,
+              "rationale": "That is the action of beta blockers."
+            },
+            {
+              "id": "D",
+              "text": "Dilate the coronary arteries during an angina attack",
+              "correct": false,
+              "rationale": "That is the action of nitrates."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Statins lower LDL and stabilize plaque. Teach patients to report unexplained muscle pain or weakness.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Statins lower LDL and stabilize plaque."
+              },
+              {
+                "action": "Choose",
+                "detail": "Lower LDL cholesterol and stabilize plaque."
+              }
+            ],
+            "verdict": "B. Lower LDL cholesterol and stabilize plaque."
+          },
+          "objective": "Recognize common risk factors, manifestations, diagnostic tests, and treatment approaches for CAD.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig32-m01",
@@ -42399,7 +43776,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 8,
+      "conceptCount": 11,
       "applicationCount": 42
     },
     {
@@ -43564,6 +44941,148 @@
           "objective": "Evaluate nursing care outcomes",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "p46-c16",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Select dignity supporting interventions",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which actions support dignity during urinary care? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Explain care before exposing or touching the patient",
+              "correct": true,
+              "rationale": "Explaining first respects the patient and reduces anxiety."
+            },
+            {
+              "id": "B",
+              "text": "Leave the patient on the bedpan until the end of the shift",
+              "correct": false,
+              "rationale": "Leaving a patient waiting causes discomfort and skin injury."
+            },
+            {
+              "id": "C",
+              "text": "Close the door and curtain and drape the patient",
+              "correct": true,
+              "rationale": "Privacy protects modesty."
+            },
+            {
+              "id": "D",
+              "text": "Use respectful words such as brief or pad",
+              "correct": true,
+              "rationale": "Infantilizing words such as diaper harm dignity."
+            },
+            {
+              "id": "E",
+              "text": "Encourage the patient to do as much self care as is safe",
+              "correct": true,
+              "rationale": "Participation supports independence."
+            },
+            {
+              "id": "F",
+              "text": "Ask about the patient's usual routine and preferences",
+              "correct": true,
+              "rationale": "Keeping the routine respects the person."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "takeaway": "Dignity supporting care: explain first, provide privacy and draping, use respectful language, keep the patient's routine and preferred method when safe, and encourage self care.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Dignity supporting care: explain first, provide privacy and draping, use respectful language, keep the patient's routine and preferred method when safe, and encourage self care."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Explaining first respects the patient and reduces anxiety. C: Privacy protects modesty. D: Infantilizing words such as diaper harm dignity. E: Participation supports independence. F: Keeping the routine respects the person."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Leaving a patient waiting causes discomfort and skin injury."
+              }
+            ],
+            "verdict": "A, C, D, E and F."
+          },
+          "objective": "Select dignity supporting interventions",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "p46-c17",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Select dignity supporting interventions",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What is the best way to protect perineal skin in a patient with urinary incontinence?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Scrub the area with soap and hot water once a day, then dry it with a towel and leave it uncovered",
+              "correct": false,
+              "rationale": "Scrubbing and soap damage fragile skin, and once a day leaves urine on the skin too long."
+            },
+            {
+              "id": "B",
+              "text": "Leave the skin open to air without cleaning",
+              "correct": false,
+              "rationale": "Urine left on the skin causes breakdown."
+            },
+            {
+              "id": "C",
+              "text": "Clean gently after each episode with a pH balanced cleanser, then apply a moisture barrier",
+              "correct": true,
+              "rationale": "Prompt, gentle cleansing removes urine, and a barrier protects the skin from moisture and irritation."
+            },
+            {
+              "id": "D",
+              "text": "Insert an indwelling catheter",
+              "correct": false,
+              "rationale": "Incontinence alone is not an indication for a catheter."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Protect skin with prompt, gentle cleansing with a pH balanced cleanser, a moisture barrier, moisture wicking pads changed promptly, and daily skin inspection.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Protect skin with prompt, gentle cleansing with a pH balanced cleanser, a moisture barrier, moisture wicking pads changed promptly, and daily skin inspection."
+              },
+              {
+                "action": "Choose",
+                "detail": "Clean gently after each episode with a pH balanced cleanser, then apply a moisture barrier."
+              }
+            ],
+            "verdict": "C. Clean gently after each episode with a pH balanced cleanser, then apply a moisture barrier."
+          },
+          "objective": "Select dignity supporting interventions",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "p46-m01",
@@ -50044,7 +51563,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 16,
+      "conceptCount": 18,
       "applicationCount": 76
     },
     {
@@ -50986,6 +52505,141 @@
           "objective": "Evaluate outcomes and teach patients when to report changes and how to follow the care plan",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig58-c11",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Explain urinary system functions and factors that support normal elimination",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which urinary changes are expected with aging? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "The bladder holds less urine",
+              "correct": true,
+              "rationale": "Bladder capacity decreases with age."
+            },
+            {
+              "id": "B",
+              "text": "Incontinence becomes a normal, untreatable part of aging",
+              "correct": false,
+              "rationale": "Incontinence is common but not normal, and often treatable."
+            },
+            {
+              "id": "C",
+              "text": "The kidneys concentrate urine less well, increasing nighttime urination",
+              "correct": true,
+              "rationale": "Reduced concentrating ability causes nocturia."
+            },
+            {
+              "id": "D",
+              "text": "Sphincter and pelvic muscles weaken",
+              "correct": true,
+              "rationale": "Weaker muscles raise incontinence risk."
+            },
+            {
+              "id": "E",
+              "text": "The thirst sense becomes dulled",
+              "correct": true,
+              "rationale": "Older adults may drink too little."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Aging reduces bladder capacity, urine concentration, sphincter tone, and thirst, so urgency, nocturia, and dehydration are common. Incontinence is not a normal part of aging.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Aging reduces bladder capacity, urine concentration, sphincter tone, and thirst, so urgency, nocturia, and dehydration are common."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Bladder capacity decreases with age. C: Reduced concentrating ability causes nocturia. D: Weaker muscles raise incontinence risk. E: Older adults may drink too little."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Incontinence is common but not normal, and often treatable."
+              }
+            ],
+            "verdict": "A, C, D and E."
+          },
+          "objective": "Explain urinary system functions and factors that support normal elimination",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig58-c12",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Prioritize nursing interventions, including catheter safety, specimen collection, dignity, and skin protection",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What is incontinence associated dermatitis?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A urinary tract infection that spreads outward from the bladder to the perineal skin",
+              "correct": false,
+              "rationale": "It is a skin injury from moisture, not an infection spreading from the bladder."
+            },
+            {
+              "id": "B",
+              "text": "An allergy to incontinence pads",
+              "correct": false,
+              "rationale": "Contact allergy is possible but is not what this term means."
+            },
+            {
+              "id": "C",
+              "text": "A pressure injury over the heels",
+              "correct": false,
+              "rationale": "Pressure injuries come from pressure, not moisture."
+            },
+            {
+              "id": "D",
+              "text": "Skin inflammation and breakdown caused by prolonged contact with urine or stool",
+              "correct": true,
+              "rationale": "Moisture and irritants from urine and stool damage the skin. Prompt cleansing and barrier products prevent it."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Incontinence associated dermatitis is skin damage from urine or stool. Prevent it with prompt gentle cleansing, a moisture barrier, and moisture wicking products.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Incontinence associated dermatitis is skin damage from urine or stool."
+              },
+              {
+                "action": "Choose",
+                "detail": "Skin inflammation and breakdown caused by prolonged contact with urine or stool."
+              }
+            ],
+            "verdict": "D. Skin inflammation and breakdown caused by prolonged contact with urine or stool."
+          },
+          "objective": "Prioritize nursing interventions, including catheter safety, specimen collection, dignity, and skin protection",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig58-m01",
@@ -56121,7 +57775,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 12,
+      "conceptCount": 14,
       "applicationCount": 59
     },
     {
@@ -56552,6 +58206,81 @@
           "objective": "Assess urinary patterns, symptoms, intake and output, and key diagnostic findings.",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig59-c07",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Evaluate outcomes and teach patients when to report changes and how to follow the care plan.",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which teaching points apply to a patient treated at home for pyelonephritis? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Take the antibiotic exactly as prescribed and finish the full course",
+              "correct": true,
+              "rationale": "Stopping early allows relapse and resistance."
+            },
+            {
+              "id": "B",
+              "text": "Stop the antibiotic once the flank pain is gone",
+              "correct": false,
+              "rationale": "Feeling better does not mean the infection is cleared."
+            },
+            {
+              "id": "C",
+              "text": "Report fever, flank pain, or vomiting that returns or worsens",
+              "correct": true,
+              "rationale": "These signal worsening or spreading infection."
+            },
+            {
+              "id": "D",
+              "text": "Drink fluids as directed",
+              "correct": true,
+              "rationale": "Fluids help flush the urinary tract unless restricted."
+            },
+            {
+              "id": "E",
+              "text": "Keep follow up urine testing as ordered",
+              "correct": true,
+              "rationale": "Follow up confirms the infection has cleared."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Teach: finish the full antibiotic course, report side effects instead of stopping, drink fluids as directed, report fever, flank pain, or vomiting, and keep follow up testing.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Teach: finish the full antibiotic course, report side effects instead of stopping, drink fluids as directed, report fever, flank pain, or vomiting, and keep follow up testing."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Stopping early allows relapse and resistance. C: These signal worsening or spreading infection. D: Fluids help flush the urinary tract unless restricted. E: Follow up confirms the infection has cleared."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Feeling better does not mean the infection is cleared."
+              }
+            ],
+            "verdict": "A, C, D and E."
+          },
+          "objective": "Evaluate outcomes and teach patients when to report changes and how to follow the care plan.",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig59-m01",
@@ -61310,7 +63039,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 6,
+      "conceptCount": 7,
       "applicationCount": 54
     },
     {
@@ -62595,6 +64324,329 @@
           "objective": "Explain nursing responsibilities and patient education for GI diagnostic procedures, including preparation, monitoring, and post procedure care",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "ig45-c16",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Obtain a focused GI health history, including nutritional habits, bowel patterns, and common GI symptoms",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Why does the nurse ask about regular NSAID use in a GI history?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They reduce protective prostaglandins and raise the risk of ulcer and GI bleeding",
+              "correct": true,
+              "rationale": "NSAIDs reduce protective prostaglandins in the stomach, increasing ulcer and bleeding risk."
+            },
+            {
+              "id": "B",
+              "text": "NSAIDs cause watery diarrhea in most patients who take them for more than a few days",
+              "correct": false,
+              "rationale": "Diarrhea is not the main GI concern."
+            },
+            {
+              "id": "C",
+              "text": "NSAIDs turn stool green",
+              "correct": false,
+              "rationale": "NSAIDs do not change stool color unless bleeding occurs."
+            },
+            {
+              "id": "D",
+              "text": "NSAIDs speed up gastric emptying",
+              "correct": false,
+              "rationale": "This is not the concern."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Regular NSAID or aspirin use raises the risk of peptic ulcer and GI bleeding. Ask about it in every GI history.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Regular NSAID or aspirin use raises the risk of peptic ulcer and GI bleeding."
+              },
+              {
+                "action": "Choose",
+                "detail": "They reduce protective prostaglandins and raise the risk of ulcer and GI bleeding."
+              }
+            ],
+            "verdict": "A. They reduce protective prostaglandins and raise the risk of ulcer and GI bleeding."
+          },
+          "objective": "Obtain a focused GI health history, including nutritional habits, bowel patterns, and common GI symptoms",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig45-c17",
+          "type": "matrix",
+          "category": "concept",
+          "topic": "Assess abdominal pain using the PQRSTU framework and recognize associated GI symptoms",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "For each term, indicate its meaning.",
+          "columns": [
+            "Dysphagia",
+            "Dyspepsia",
+            "Jaundice"
+          ],
+          "rows": [
+            {
+              "id": "r1",
+              "text": "Difficulty swallowing",
+              "answer": "Dysphagia",
+              "rationale": "Dysphagia raises the risk of aspiration."
+            },
+            {
+              "id": "r2",
+              "text": "Epigastric burning or discomfort, often called heartburn",
+              "answer": "Dyspepsia",
+              "rationale": "Dyspepsia is indigestion."
+            },
+            {
+              "id": "r3",
+              "text": "Yellow skin and sclera from bilirubin buildup",
+              "answer": "Jaundice",
+              "rationale": "Jaundice reflects liver or biliary disease."
+            },
+            {
+              "id": "r4",
+              "text": "Best seen in the sclera and hard palate on darker skin",
+              "answer": "Jaundice",
+              "rationale": "These sites show yellowing more reliably on darker skin."
+            }
+          ],
+          "answer": {
+            "r1": "Dysphagia",
+            "r2": "Dyspepsia",
+            "r3": "Jaundice",
+            "r4": "Jaundice"
+          },
+          "scoring": "0/1",
+          "takeaway": "Dysphagia is difficulty swallowing, dyspepsia is epigastric burning, and jaundice is yellowing from bilirubin, best assessed in the sclera and hard palate.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Dysphagia is difficulty swallowing, dyspepsia is epigastric burning, and jaundice is yellowing from bilirubin, best assessed in the sclera and hard palate."
+              },
+              {
+                "action": "Dysphagia",
+                "detail": "Dysphagia raises the risk of aspiration."
+              },
+              {
+                "action": "Dyspepsia",
+                "detail": "Dyspepsia is indigestion."
+              },
+              {
+                "action": "Jaundice",
+                "detail": "Jaundice reflects liver or biliary disease."
+              },
+              {
+                "action": "Jaundice",
+                "detail": "These sites show yellowing more reliably on darker skin."
+              }
+            ],
+            "verdict": "Difficulty swallowing: Dysphagia; Epigastric burning or discomfort, often called heartburn: Dyspepsia; Yellow skin and sclera from bilirubin buildup: Jaundice; Best seen in the sclera and hard palate on darker skin: Jaundice."
+          },
+          "objective": "Assess abdominal pain using the PQRSTU framework and recognize associated GI symptoms",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig45-c18",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Demonstrate the correct sequence and techniques for abdominal assessment, including inspection, auscultation, percussion, and palpation",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What does dullness on percussion of the abdomen usually indicate?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Air filled bowel",
+              "correct": false,
+              "rationale": "Air filled bowel produces tympany, a hollow sound."
+            },
+            {
+              "id": "B",
+              "text": "A solid organ, a mass, or fluid beneath the area",
+              "correct": true,
+              "rationale": "Dullness is a thudlike sound over solid organs such as the liver, a full bladder, a mass, or fluid."
+            },
+            {
+              "id": "C",
+              "text": "Normal peristalsis",
+              "correct": false,
+              "rationale": "Peristalsis is heard on auscultation, not percussion."
+            },
+            {
+              "id": "D",
+              "text": "Turbulent blood flow through a narrowed segment of the abdominal aorta",
+              "correct": false,
+              "rationale": "Turbulent flow is heard as a bruit with a stethoscope, not found by percussion."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Tympany is the hollow sound over air filled bowel; dullness is the thudlike sound over solid organs, masses, or fluid.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Tympany is the hollow sound over air filled bowel; dullness is the thudlike sound over solid organs, masses, or fluid."
+              },
+              {
+                "action": "Choose",
+                "detail": "A solid organ, a mass, or fluid beneath the area."
+              }
+            ],
+            "verdict": "B. A solid organ, a mass, or fluid beneath the area."
+          },
+          "objective": "Demonstrate the correct sequence and techniques for abdominal assessment, including inspection, auscultation, percussion, and palpation",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig45-c19",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Demonstrate the correct sequence and techniques for abdominal assessment, including inspection, auscultation, percussion, and palpation",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "How deep does the nurse press during light palpation of the abdomen, and what is it for?",
+          "options": [
+            {
+              "id": "A",
+              "text": "More than 2 inches, to feel the kidneys",
+              "correct": false,
+              "rationale": "That describes deep palpation, usually done by the provider."
+            },
+            {
+              "id": "B",
+              "text": "Only the skin surface, to check temperature",
+              "correct": false,
+              "rationale": "Temperature is checked by touch, not palpation depth."
+            },
+            {
+              "id": "C",
+              "text": "About 0.5 to 1 inch, to detect tenderness and large masses",
+              "correct": true,
+              "rationale": "Light palpation is gentle and comes first. Deep palpation, more than 1 inch, assesses organ size and shape."
+            },
+            {
+              "id": "D",
+              "text": "As deep as the patient can tolerate, to find the source of pain",
+              "correct": false,
+              "rationale": "Painful areas are examined last and gently."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Light palpation (0.5 to 1 inch) finds tenderness and large masses; deep palpation (more than 1 inch) assesses organ size and shape. Examine painful areas last.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Light palpation (0.5 to 1 inch) finds tenderness and large masses; deep palpation (more than 1 inch) assesses organ size and shape."
+              },
+              {
+                "action": "Choose",
+                "detail": "About 0.5 to 1 inch, to detect tenderness and large masses."
+              }
+            ],
+            "verdict": "C. About 0.5 to 1 inch, to detect tenderness and large masses."
+          },
+          "objective": "Demonstrate the correct sequence and techniques for abdominal assessment, including inspection, auscultation, percussion, and palpation",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "ig45-c20",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Differentiate normal and abnormal GI assessment findings and identify findings that require further evaluation",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "What does a bruit heard over the abdominal aorta suggest?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Normal bowel sounds",
+              "correct": false,
+              "rationale": "Bowel sounds are gurgles and clicks, not a vascular swish."
+            },
+            {
+              "id": "B",
+              "text": "Constipation",
+              "correct": false,
+              "rationale": "Constipation does not cause a bruit."
+            },
+            {
+              "id": "C",
+              "text": "A buildup of fluid in the peritoneal cavity that shifts when the patient changes position",
+              "correct": false,
+              "rationale": "Fluid causes dullness and a fluid wave, not a bruit."
+            },
+            {
+              "id": "D",
+              "text": "Turbulent flow from a possible aneurysm or narrowing; do not palpate the area",
+              "correct": true,
+              "rationale": "A swishing bruit over the aorta can signal an aneurysm or arterial narrowing. A pulsating mass is never palpated and is reported."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "A bruit is a swishing sound of turbulent flow. Over the aorta it suggests an aneurysm or narrowing; do not palpate a pulsating mass, and report it.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "A bruit is a swishing sound of turbulent flow."
+              },
+              {
+                "action": "Choose",
+                "detail": "Turbulent flow from a possible aneurysm or narrowing; do not palpate the area."
+              }
+            ],
+            "verdict": "D. Turbulent flow from a possible aneurysm or narrowing; do not palpate the area."
+          },
+          "objective": "Differentiate normal and abnormal GI assessment findings and identify findings that require further evaluation",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "ig45-m01",
@@ -70456,7 +72508,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 17,
+      "conceptCount": 22,
       "applicationCount": 91
     },
     {
@@ -71803,6 +73855,81 @@
           "objective": "Provide oral, nasal and site care, teach the patient and document",
           "cjmm": "Recognize cues",
           "addedBatch": 21
+        },
+        {
+          "id": "en-c18",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Provide oral, nasal and site care, teach the patient and document",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which items belong in the documentation of enteral feeding care? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Placement checks and the external tube length",
+              "correct": true,
+              "rationale": "Documentation shows placement was verified."
+            },
+            {
+              "id": "B",
+              "text": "The nurse's opinion of the provider's order",
+              "correct": false,
+              "rationale": "Personal opinions do not belong in the record."
+            },
+            {
+              "id": "C",
+              "text": "Formula type, rate or volume, and the time given",
+              "correct": true,
+              "rationale": "Delivery must be recorded."
+            },
+            {
+              "id": "D",
+              "text": "Water flushes, counted as intake",
+              "correct": true,
+              "rationale": "Flushes are part of fluid intake."
+            },
+            {
+              "id": "E",
+              "text": "Site condition and tolerance findings",
+              "correct": true,
+              "rationale": "Site and tolerance findings guide the plan."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "takeaway": "Document placement checks, formula, rate and volume, flushes, site condition, and tolerance, and report complications at handoff.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Document placement checks, formula, rate and volume, flushes, site condition, and tolerance, and report complications at handoff."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Documentation shows placement was verified. C: Delivery must be recorded. D: Flushes are part of fluid intake. E: Site and tolerance findings guide the plan."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Personal opinions do not belong in the record."
+              }
+            ],
+            "verdict": "A, C, D and E."
+          },
+          "objective": "Provide oral, nasal and site care, teach the patient and document",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
         },
         {
           "id": "en-m01",
@@ -78834,7 +80961,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 18,
+      "conceptCount": 19,
       "applicationCount": 80
     }
   ],
@@ -85466,6 +87593,229 @@
           "addedBatch": 21
         },
         {
+          "id": "sk-infusion-c18",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Vascular Access Devices",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which sites are avoided for a short peripheral IV in an adult? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "The arm on the side of a mastectomy",
+              "correct": true,
+              "rationale": "Lymph drainage is impaired, raising the risk of lymphedema and infection."
+            },
+            {
+              "id": "B",
+              "text": "A soft, straight forearm vein",
+              "correct": false,
+              "rationale": "Soft, straight forearm veins are preferred."
+            },
+            {
+              "id": "C",
+              "text": "An arm with a dialysis fistula",
+              "correct": true,
+              "rationale": "IVs and BP readings are never done on a fistula arm."
+            },
+            {
+              "id": "D",
+              "text": "A site below a recent infiltration or phlebitis",
+              "correct": true,
+              "rationale": "Fluid could leak through the damaged vein."
+            },
+            {
+              "id": "E",
+              "text": "The antecubital fossa",
+              "correct": true,
+              "rationale": "Bending the elbow kinks the catheter and dislodges it."
+            },
+            {
+              "id": "F",
+              "text": "The lower extremities",
+              "correct": true,
+              "rationale": "Leg sites raise the risk of clots and infection in adults."
+            }
+          ],
+          "answer": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "takeaway": "Start at the most distal suitable forearm site. Avoid the mastectomy side, a fistula arm, paralyzed limbs, sites below prior infiltration or phlebitis, the antecubital fossa for short IVs, and the legs in adults.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Start at the most distal suitable forearm site."
+              },
+              {
+                "action": "Keep",
+                "detail": "A: Lymph drainage is impaired, raising the risk of lymphedema and infection. C: IVs and BP readings are never done on a fistula arm. D: Fluid could leak through the damaged vein. E: Bending the elbow kinks the catheter and dislodges it. F: Leg sites raise the risk of clots and infection in adults."
+              },
+              {
+                "action": "Reject",
+                "detail": "B: Soft, straight forearm veins are preferred."
+              }
+            ],
+            "verdict": "A, C, D, E and F."
+          },
+          "objective": "Vascular Access Devices",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "sk-infusion-c19",
+          "type": "multiple_choice",
+          "category": "concept",
+          "topic": "Recognize Complications",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which position is used when air embolism is suspected?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Left side with the head lower than the feet",
+              "correct": true,
+              "rationale": "Left lateral Trendelenburg traps air in the right atrium away from the pulmonary artery, along with clamping the line, 100% oxygen, and calling for help."
+            },
+            {
+              "id": "B",
+              "text": "Right side with the head of the bed raised to 45 degrees",
+              "correct": false,
+              "rationale": "This position does not trap the air."
+            },
+            {
+              "id": "C",
+              "text": "High Fowler position",
+              "correct": false,
+              "rationale": "Upright positioning is used for fluid overload, not air embolism."
+            },
+            {
+              "id": "D",
+              "text": "Prone with the legs elevated",
+              "correct": false,
+              "rationale": "This position is not used."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Air embolism: sudden dyspnea, chest pain, and hypotension. Clamp the line, place the patient on the left side with the head down, give 100% oxygen, and call the Rapid Response Team.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Air embolism: sudden dyspnea, chest pain, and hypotension."
+              },
+              {
+                "action": "Choose",
+                "detail": "Left side with the head lower than the feet."
+              }
+            ],
+            "verdict": "A. Left side with the head lower than the feet."
+          },
+          "objective": "Recognize Complications",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
+          "id": "sk-infusion-c20",
+          "type": "sata",
+          "category": "concept",
+          "topic": "Recognize Complications",
+          "exam": 3,
+          "tags": [
+            "concept"
+          ],
+          "tag": "concept",
+          "stem": "Which findings suggest fluid overload during IV therapy? Select all that apply.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dry mucous membranes",
+              "correct": false,
+              "rationale": "Dry mucous membranes suggest dehydration."
+            },
+            {
+              "id": "B",
+              "text": "Crackles in the lungs",
+              "correct": true,
+              "rationale": "Fluid backs up into the lungs."
+            },
+            {
+              "id": "C",
+              "text": "Jugular venous distention",
+              "correct": true,
+              "rationale": "Rising venous pressure distends the neck veins."
+            },
+            {
+              "id": "D",
+              "text": "Flat neck veins",
+              "correct": false,
+              "rationale": "Flat neck veins suggest low volume."
+            },
+            {
+              "id": "E",
+              "text": "Rapid weight gain",
+              "correct": true,
+              "rationale": "Weight is the best measure of retained fluid."
+            },
+            {
+              "id": "F",
+              "text": "Dyspnea",
+              "correct": true,
+              "rationale": "Fluid in the alveoli impairs breathing."
+            }
+          ],
+          "answer": [
+            "B",
+            "C",
+            "E",
+            "F"
+          ],
+          "takeaway": "Fluid overload: crackles, dyspnea, JVD, high BP, edema, rapid weight gain. Slow or stop the fluid, sit the patient upright, and notify the provider. Older adults are at the highest risk.",
+          "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Recall the rule",
+                "detail": "Fluid overload: crackles, dyspnea, JVD, high BP, edema, rapid weight gain."
+              },
+              {
+                "action": "Keep",
+                "detail": "B: Fluid backs up into the lungs. C: Rising venous pressure distends the neck veins. E: Weight is the best measure of retained fluid. F: Fluid in the alveoli impairs breathing."
+              },
+              {
+                "action": "Reject",
+                "detail": "A: Dry mucous membranes suggest dehydration. D: Flat neck veins suggest low volume."
+              }
+            ],
+            "verdict": "B, C, E and F."
+          },
+          "objective": "Recognize Complications",
+          "cjmm": "Recognize cues",
+          "addedBatch": 25
+        },
+        {
           "id": "sk-infusion-m12",
           "type": "multiple_choice",
           "category": "application",
@@ -91642,7 +93992,7 @@
           "addedBatch": 24
         }
       ],
-      "conceptCount": 21,
+      "conceptCount": 24,
       "applicationCount": 71
     }
   ]

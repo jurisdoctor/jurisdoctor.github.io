@@ -5,9 +5,9 @@
     "schemaVersion": 3,
     "set": "exam2-set2",
     "notes": "Exam 2 question bank, rebuilt 2026-11 for concept coverage. Every core concept of every deck objective is tested by at least one application level question; section sizes vary with the content. Regular items are -m01 onward; items marked \"difficulty\": \"difficult\" are -x01 onward. Every question stands alone (no case groups). \"objective\" names the deck objective, \"concept\" the core concept tested, \"note\" flags a deck vs textbook conflict. Temperatures are Celsius only.",
-    "questionCount": 766,
-    "chapterQuestionCount": 736,
-    "skillCount": 30,
+    "questionCount": 790,
+    "chapterQuestionCount": 758,
+    "skillCount": 32,
     "chaptersIncluded": [
       27,
       38,
@@ -33,14 +33,16 @@
     ],
     "questionTypes": {
       "bowtie": 17,
+      "cloze": 12,
       "highlight": 30,
       "matrix": 67,
-      "multiple_choice": 568,
+      "multiple_choice": 580,
       "ordered_response": 17,
       "sata": 67
     },
     "itemTypes": [
       "bowtie",
+      "cloze",
       "highlight",
       "matrix",
       "multiple_choice",
@@ -150,7 +152,7 @@
         "skills": [
           14
         ],
-        "questionCount": 766
+        "questionCount": 790
       }
     ],
     "chapterGroups": [
@@ -180,7 +182,7 @@
       "questionIds": [],
       "caseStudyIds": []
     },
-    "difficultCount": 300,
+    "difficultCount": 324,
     "difficultIds": [
       "ch27-x01",
       "ch27-x02",
@@ -481,7 +483,31 @@
       "sk14-x07",
       "sk14-x08",
       "sk14-x09",
-      "sk14-x10"
+      "sk14-x10",
+      "ch27-x35",
+      "ch27-x36",
+      "ch38-x38",
+      "ch38-x39",
+      "ch42-x46",
+      "ch42-x47",
+      "ch42-x48",
+      "ch42-x49",
+      "ig15-x39",
+      "ig15-x40",
+      "ig20-x38",
+      "ig20-x39",
+      "ig21-x34",
+      "ig21-x35",
+      "ig22-x29",
+      "ig22-x30",
+      "ig35-x36",
+      "ig35-x37",
+      "ig38-x37",
+      "ig38-x38",
+      "ig39-x33",
+      "ig39-x34",
+      "sk14-x11",
+      "sk14-x12"
     ],
     "nclexCount": 0,
     "nclexIds": [],
@@ -776,7 +802,29 @@
         "ig39-x31",
         "ig39-x32",
         "ch49-x17",
-        "ch49-x18"
+        "ch49-x18",
+        "ch27-x35",
+        "ch27-x36",
+        "ch38-x38",
+        "ch38-x39",
+        "ch42-x46",
+        "ch42-x47",
+        "ch42-x48",
+        "ch42-x49",
+        "ig15-x39",
+        "ig15-x40",
+        "ig20-x38",
+        "ig20-x39",
+        "ig21-x34",
+        "ig21-x35",
+        "ig22-x29",
+        "ig22-x30",
+        "ig35-x36",
+        "ig35-x37",
+        "ig38-x37",
+        "ig38-x38",
+        "ig39-x33",
+        "ig39-x34"
       ],
       "New": [
         "ch27-x30",
@@ -838,7 +886,31 @@
         "sk14-x07",
         "sk14-x08",
         "sk14-x09",
-        "sk14-x10"
+        "sk14-x10",
+        "ch27-x35",
+        "ch27-x36",
+        "ch38-x38",
+        "ch38-x39",
+        "ch42-x46",
+        "ch42-x47",
+        "ch42-x48",
+        "ch42-x49",
+        "ig15-x39",
+        "ig15-x40",
+        "ig20-x38",
+        "ig20-x39",
+        "ig21-x34",
+        "ig21-x35",
+        "ig22-x29",
+        "ig22-x30",
+        "ig35-x36",
+        "ig35-x37",
+        "ig38-x37",
+        "ig38-x38",
+        "ig39-x33",
+        "ig39-x34",
+        "sk14-x11",
+        "sk14-x12"
       ],
       "Final": [
         "ch27-x23",
@@ -4478,6 +4550,193 @@
           "concept": "Electrical shock to a patient",
           "cjmmStep": "take action",
           "new": true
+        },
+        {
+          "id": "ch27-x35",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "A 2 year old is most at risk for [[1]], because toddlers explore by putting objects in their mouths.\n\nA 16 year old who just got a driver's license is most at risk for [[2]], because adolescents tend to take risks and feel invulnerable.\n\nAn 84 year old with slowed reflexes and poor night vision is most at risk for [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "motor vehicle injury",
+                  "correct": false,
+                  "rationale": "Car seats matter at every age, but the developmental hazard named in the sentence is oral exploration."
+                },
+                {
+                  "id": "B",
+                  "text": "sports injury",
+                  "correct": false,
+                  "rationale": "Organized sports are not part of a 2 year old's day."
+                },
+                {
+                  "id": "C",
+                  "text": "poisoning",
+                  "correct": true,
+                  "rationale": "Toddlers are mobile, curious and oral. Medicines, cleaning products and small objects within reach are the leading hazards."
+                },
+                {
+                  "id": "D",
+                  "text": "falls from height",
+                  "correct": false,
+                  "rationale": "Falls are a risk for toddlers, but the clue given is putting objects in the mouth."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "motor vehicle injury",
+                  "correct": true,
+                  "rationale": "New drivers who take risks and feel invulnerable have the highest rate of crashes, often with speed, phones or substances involved."
+                },
+                {
+                  "id": "B",
+                  "text": "falls in the home",
+                  "correct": false,
+                  "rationale": "Home falls peak at the two ends of life, not in adolescence."
+                },
+                {
+                  "id": "C",
+                  "text": "poisoning",
+                  "correct": false,
+                  "rationale": "Poisoning peaks in toddlers. The clue here is a new license and risk taking."
+                },
+                {
+                  "id": "D",
+                  "text": "choking",
+                  "correct": false,
+                  "rationale": "Choking peaks in infants and toddlers."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "drowning",
+                  "correct": false,
+                  "rationale": "Drowning is not linked to the cues given."
+                },
+                {
+                  "id": "B",
+                  "text": "falls",
+                  "correct": true,
+                  "rationale": "Slowed reflexes, poor night vision and weaker balance make falls the leading cause of injury in older adults."
+                },
+                {
+                  "id": "C",
+                  "text": "poisoning",
+                  "correct": false,
+                  "rationale": "Medication errors can poison older adults, but the cues given point to falls."
+                },
+                {
+                  "id": "D",
+                  "text": "sports injury",
+                  "correct": false,
+                  "rationale": "Nothing in the sentence points to sports."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "B"
+          },
+          "scoring": "0/1",
+          "takeaway": "Toddlers: poisoning and choking; adolescents: motor vehicle crashes and risk taking; older adults: falls.",
+          "strategy": "Several hazards apply to every age. The clue in each sentence names the developmental trait that leads to the injury.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Read the clue",
+                "detail": "Oral exploration, risk taking, slowed reflexes."
+              },
+              {
+                "action": "Match the hazard",
+                "detail": "Poisoning, crashes, falls."
+              }
+            ],
+            "verdict": "Poisoning, motor vehicle injury, falls."
+          },
+          "objective": "Identify patient, environmental, and health care related factors that increase the risk for injury",
+          "concept": "Developmental stage shapes injury risk",
+          "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ch27-x36",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse teaches a family about preventing carbon monoxide poisoning at home. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"We will run the generator in the garage with the door open during a power outage.\"",
+              "correct": true,
+              "rationale": "Carbon monoxide builds up in a garage even with the door open and seeps into the house. Generators are run outdoors, well away from windows and doors."
+            },
+            {
+              "id": "B",
+              "text": "\"We will put a carbon monoxide detector near the bedrooms and test it monthly.\"",
+              "correct": false,
+              "rationale": "Detectors near sleeping areas wake the family before carbon monoxide reaches a dangerous level. Monthly testing is correct."
+            },
+            {
+              "id": "C",
+              "text": "\"We will have the furnace and chimney checked every fall.\"",
+              "correct": false,
+              "rationale": "Yearly inspection finds cracked heat exchangers and blocked flues before the heating season."
+            },
+            {
+              "id": "D",
+              "text": "\"We will never use the grill inside, even when it rains.\"",
+              "correct": false,
+              "rationale": "Charcoal and gas grills produce carbon monoxide and are used only outdoors."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Prevent carbon monoxide poisoning with detectors near bedrooms, yearly furnace checks, and generators and grills used only outdoors.",
+          "strategy": "An open garage door sounds like enough ventilation. Carbon monoxide still collects there and enters the house.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe statement."
+              },
+              {
+                "action": "Look for an indoor fuel source",
+                "detail": "A generator in the garage."
+              }
+            ],
+            "verdict": "\"We will run the generator in the garage with the door open during a power outage.\""
+          },
+          "objective": "Use clinical judgment to recognize hazards and respond appropriately to safety concerns",
+          "concept": "Carbon monoxide prevention at home",
+          "cjmmStep": "evaluate outcomes",
+          "new": true
         }
       ]
     },
@@ -7944,7 +8203,7 @@
               "id": "A",
               "text": "Two to three finger widths fit between the crutch pad and the axilla",
               "correct": true,
-              "rationale": "A gap of about 2 inches keeps the pad off the nerves and vessels in the axilla."
+              "rationale": "A gap of about 4 to 5 cm, two to three finger widths, keeps the pad off the nerves and vessels in the axilla."
             },
             {
               "id": "B",
@@ -8184,6 +8443,197 @@
           "objective": "Select nursing interventions that promote mobility and help prevent complications associated with prolonged immobility.",
           "concept": "Three point gait for non weight bearing",
           "cjmmStep": "generate solutions",
+          "new": true
+        },
+        {
+          "id": "ch38-x38",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "A patient with right sided weakness from a stroke needs more support than a straight cane offers. The nurse expects the physical therapist to recommend a [[1]]. The patient holds it in the [[2]] hand. The handle is set so it sits at the level of the patient's [[3]] when the arms hang relaxed.",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "pair of axillary crutches",
+                  "correct": false,
+                  "rationale": "Crutches need strong arms on both sides and good balance, which one sided weakness does not allow."
+                },
+                {
+                  "id": "B",
+                  "text": "straight cane held on the weak side",
+                  "correct": false,
+                  "rationale": "The stem says the patient needs more support than a straight cane, and a cane is never held on the weak side."
+                },
+                {
+                  "id": "C",
+                  "text": "quad cane",
+                  "correct": true,
+                  "rationale": "A quad cane's four point base gives the most support of any cane and is used for one sided weakness after a stroke."
+                },
+                {
+                  "id": "D",
+                  "text": "four wheeled rolling walker",
+                  "correct": false,
+                  "rationale": "A rollator suits higher functioning patients with good balance; it can roll forward under weight."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "left",
+                  "correct": true,
+                  "rationale": "The cane goes on the strong side, so it moves with the weak right leg and widens the base of support."
+                },
+                {
+                  "id": "B",
+                  "text": "dominant",
+                  "correct": false,
+                  "rationale": "Hand dominance does not decide the side; strength does."
+                },
+                {
+                  "id": "C",
+                  "text": "either",
+                  "correct": false,
+                  "rationale": "The side matters; it goes opposite the weak leg."
+                },
+                {
+                  "id": "D",
+                  "text": "right",
+                  "correct": false,
+                  "rationale": "Holding the cane on the weak side narrows the base and makes the patient lean onto the weak leg."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "wrist crease",
+                  "correct": true,
+                  "rationale": "With the handle at the wrist crease, the elbow bends 15 to 30 degrees, letting the arm push down for support."
+                },
+                {
+                  "id": "B",
+                  "text": "elbow",
+                  "correct": false,
+                  "rationale": "A handle at the elbow is far too high to bear weight through."
+                },
+                {
+                  "id": "C",
+                  "text": "fingertips",
+                  "correct": false,
+                  "rationale": "A handle at the fingertips is too low, so the patient stoops to reach it."
+                },
+                {
+                  "id": "D",
+                  "text": "waist",
+                  "correct": false,
+                  "rationale": "A handle at the waist is too high, forcing the shoulder up and the elbow into a sharp bend."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "A"
+          },
+          "scoring": "0/1",
+          "takeaway": "Quad cane for one sided weakness, held on the strong side, handle at the wrist crease with the elbow bent 15 to 30 degrees.",
+          "strategy": "It is tempting to put the cane on the weak side to prop it up. The strong side carries the cane so the weak leg and cane move together.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Pick the device",
+                "detail": "Most support of the canes: quad."
+              },
+              {
+                "action": "Pick the side",
+                "detail": "Strong side."
+              },
+              {
+                "action": "Pick the height",
+                "detail": "Wrist crease."
+              }
+            ],
+            "verdict": "Quad cane, left hand, wrist crease."
+          },
+          "objective": "Select nursing interventions that promote mobility and help prevent complications associated with prolonged immobility.",
+          "concept": "Choosing and sizing a cane",
+          "cjmmStep": "generate solutions",
+          "new": true
+        },
+        {
+          "id": "ch38-x39",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse teaches a woman how to help her husband, who needs some assistance, move from bed to chair at home. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will lower the bed so his feet are flat on the floor before he stands.\"",
+              "correct": false,
+              "rationale": "A low bed lets him sit on the edge with his feet flat, which gives him a stable base to stand and pivot from."
+            },
+            {
+              "id": "B",
+              "text": "\"I will keep him close to my body and stand with my feet apart.\"",
+              "correct": false,
+              "rationale": "A load held close and a wide base of support reduce strain and improve balance."
+            },
+            {
+              "id": "C",
+              "text": "\"I will bend at my waist and twist toward the chair as I lift him.\"",
+              "correct": true,
+              "rationale": "Bending at the waist and twisting together put the highest strain on the lower back. She bends her knees, keeps her back straight and pivots with her feet."
+            },
+            {
+              "id": "D",
+              "text": "\"I will ask him to push off the bed with his hands while I guide him.\"",
+              "correct": false,
+              "rationale": "Using his own strength reduces the load on her and keeps him active."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Safe body mechanics for a transfer: bed low with his feet flat on the floor, load close, wide base, bend the knees, pivot with the feet, and use the patient's own strength.",
+          "strategy": "Each statement sounds like a normal way to help. Bending and twisting together is the classic back injury pattern.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe statement."
+              },
+              {
+                "action": "Look for bend plus twist",
+                "detail": "That combination injures the back."
+              }
+            ],
+            "verdict": "\"I will bend at my waist and twist toward the chair as I lift him.\""
+          },
+          "objective": "Apply principles of safe patient handling to reduce injury risk for both patients and health care workers.",
+          "concept": "Body mechanics for a family caregiver",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -13548,7 +13998,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "A negative Allen test, with slow color return after the ulnar artery is released, means that radial artery should not be punctured.",
+          "takeaway": "An abnormal Allen test, with slow color return after the ulnar artery is released, means that radial artery should not be punctured.",
           "strategy": "It is easy to assume the test checks the vessel about to be punctured. It checks the backup supply, the ulnar artery.",
           "elimination": {
             "strategies": [
@@ -13854,6 +14304,389 @@
           "objective": "Identify common causes and assessment findings of acidosis and alkalosis.",
           "concept": "Where GI fluid is lost decides acidosis or alkalosis",
           "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ch42-x46",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "An 86 year old living alone has had a urinary tract infection for 3 days and says she has not felt thirsty. Her heart rate is 108 and she is newly confused. The nurse recognizes [[1]]. Her lack of thirst is explained by [[2]]. The nurse expects her urine specific gravity to be [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "high potassium",
+                  "correct": false,
+                  "rationale": "Nothing in the cues points to potassium, and high potassium tends to slow the heart."
+                },
+                {
+                  "id": "B",
+                  "text": "normal aging",
+                  "correct": false,
+                  "rationale": "A fast heart rate and new confusion are changes, not baseline aging."
+                },
+                {
+                  "id": "C",
+                  "text": "fluid volume excess",
+                  "correct": false,
+                  "rationale": "Excess shows as weight gain, edema and crackles, with a bounding pulse rather than confusion and tachycardia from low volume."
+                },
+                {
+                  "id": "D",
+                  "text": "a fluid volume deficit",
+                  "correct": true,
+                  "rationale": "Infection raises fluid needs, and a fast heart rate with new confusion in an older adult points to dehydration."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "overhydration",
+                  "correct": false,
+                  "rationale": "Overhydration would suppress thirst, but her findings show a deficit."
+                },
+                {
+                  "id": "B",
+                  "text": "her normal kidney function",
+                  "correct": false,
+                  "rationale": "Kidney function does not create the sensation of thirst; thirst is sensed in the brain, and that response weakens with age."
+                },
+                {
+                  "id": "C",
+                  "text": "a side effect of the infection",
+                  "correct": false,
+                  "rationale": "Infection usually increases fluid needs; it does not explain missing thirst."
+                },
+                {
+                  "id": "D",
+                  "text": "a blunted thirst response with aging",
+                  "correct": true,
+                  "rationale": "Older adults sense thirst less, so they drink too little before they feel the need."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "above 1.030",
+                  "correct": true,
+                  "rationale": "The kidneys conserve water when volume is low, concentrating the urine."
+                },
+                {
+                  "id": "B",
+                  "text": "below 1.005",
+                  "correct": false,
+                  "rationale": "Very dilute urine fits fluid excess or an inability to concentrate, not a deficit."
+                },
+                {
+                  "id": "C",
+                  "text": "unchanged from baseline",
+                  "correct": false,
+                  "rationale": "A deficit raises specific gravity."
+                },
+                {
+                  "id": "D",
+                  "text": "1.010",
+                  "correct": false,
+                  "rationale": "This is within normal range and does not fit dehydration."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "D",
+            "2": "D",
+            "3": "A"
+          },
+          "scoring": "0/1",
+          "takeaway": "Older adults have a blunted thirst response; infection, tachycardia and new confusion point to a fluid deficit with concentrated urine.",
+          "strategy": "Her statement that she is not thirsty sounds reassuring. In older adults thirst arrives late, so its absence does not rule out dehydration.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Name the imbalance",
+                "detail": "Tachycardia and confusion with infection."
+              },
+              {
+                "action": "Explain the missing thirst",
+                "detail": "Blunted with aging."
+              },
+              {
+                "action": "Predict the urine",
+                "detail": "Concentrated, above 1.030."
+              }
+            ],
+            "verdict": "A fluid volume deficit, blunted thirst with aging, above 1.030."
+          },
+          "objective": "3. Differentiate dehydration and fluid overload based on causes, assessment findings, and interventions.",
+          "concept": "Dehydration in an older adult: thirst is not a reliable cue",
+          "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ch42-x47",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "A patient with heart failure is on a 1,500 mL per day fluid restriction. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will spread my fluids through the day and save some for my evening pills.\"",
+              "correct": false,
+              "rationale": "Spacing fluids prevents running out early and leaves room for medications."
+            },
+            {
+              "id": "B",
+              "text": "\"I will weigh myself every morning and call if I gain more than 1 kg in a day.\"",
+              "correct": false,
+              "rationale": "Daily weights detect fluid retention before swelling appears."
+            },
+            {
+              "id": "C",
+              "text": "\"Soup, gelatin and ice cream all count toward my 1,500 mL.\"",
+              "correct": false,
+              "rationale": "Foods that are liquid at room temperature count as fluid intake."
+            },
+            {
+              "id": "D",
+              "text": "\"I can have all the ice chips I want, since they are not really a drink.\"",
+              "correct": true,
+              "rationale": "Ice chips melt to about half their volume in water and count toward the restriction. Unlimited ice chips can push the patient past 1,500 mL."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Fluid restrictions include ice chips (about half their volume), soups, gelatin and ice cream; spread fluids through the day and weigh daily.",
+          "strategy": "Ice chips seem too small to count, and they are often used to relieve thirst. They still melt into water that counts.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the incorrect belief."
+              },
+              {
+                "action": "Check what counts",
+                "detail": "Anything liquid at room temperature, including ice."
+              }
+            ],
+            "verdict": "\"I can have all the ice chips I want, since they are not really a drink.\""
+          },
+          "objective": "3. Differentiate dehydration and fluid overload based on causes, assessment findings, and interventions.",
+          "concept": "Fluid restriction teaching",
+          "cjmmStep": "evaluate outcomes",
+          "new": true
+        },
+        {
+          "id": "ch42-x48",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "A patient with severe COPD has a baseline ABG of pH 7.37, PaCO2 54 mm Hg and HCO3 31 mEq/L. During a pneumonia she becomes drowsy, and her ABG is now pH 7.24, PaCO2 78 mm Hg and HCO3 32 mEq/L. The new gas shows [[1]]. The pH dropped because [[2]]. The nurse anticipates [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "metabolic alkalosis",
+                  "correct": false,
+                  "rationale": "Her pH is low, not high."
+                },
+                {
+                  "id": "B",
+                  "text": "metabolic acidosis",
+                  "correct": false,
+                  "rationale": "Metabolic acidosis would lower the HCO3, which stayed high."
+                },
+                {
+                  "id": "C",
+                  "text": "acute respiratory acidosis on top of chronic CO2 retention",
+                  "correct": true,
+                  "rationale": "Her CO2 rose sharply from her own baseline and the pH fell, even though her HCO3 was already high from chronic compensation."
+                },
+                {
+                  "id": "D",
+                  "text": "fully compensated respiratory acidosis",
+                  "correct": false,
+                  "rationale": "That describes her baseline. A pH of 7.24 is not compensated."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "the kidneys cannot raise bicarbonate fast enough to match a sudden CO2 rise",
+                  "correct": true,
+                  "rationale": "Renal compensation takes days. A rise in CO2 over hours outruns it, so the pH falls."
+                },
+                {
+                  "id": "B",
+                  "text": "she is losing bicarbonate in her stool",
+                  "correct": false,
+                  "rationale": "Nothing points to a bicarbonate loss; her HCO3 did not fall."
+                },
+                {
+                  "id": "C",
+                  "text": "her kidneys have stopped working",
+                  "correct": false,
+                  "rationale": "Her HCO3 is still high, showing the kidneys are doing their usual work; they are just slow."
+                },
+                {
+                  "id": "D",
+                  "text": "she is breathing too fast",
+                  "correct": false,
+                  "rationale": "Fast breathing lowers CO2. Her CO2 rose, so she is not ventilating enough."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "IV sodium bicarbonate",
+                  "correct": false,
+                  "rationale": "Bicarbonate does not fix the cause, which is CO2 she cannot exhale."
+                },
+                {
+                  "id": "B",
+                  "text": "a paper bag for rebreathing",
+                  "correct": false,
+                  "rationale": "Rebreathing adds CO2, the opposite of what she needs."
+                },
+                {
+                  "id": "C",
+                  "text": "a sedative to help her rest",
+                  "correct": false,
+                  "rationale": "Sedation slows breathing further and worsens CO2 retention."
+                },
+                {
+                  "id": "D",
+                  "text": "noninvasive ventilation such as BiPAP",
+                  "correct": true,
+                  "rationale": "Pressure support helps her exhale CO2 when she is too tired to ventilate on her own and may avoid intubation."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "D"
+          },
+          "scoring": "0/1",
+          "takeaway": "In COPD, judge the ABG against the patient's baseline: a sudden CO2 rise with a falling pH is acute on chronic respiratory acidosis and may need noninvasive ventilation.",
+          "strategy": "Her HCO3 is high, which makes compensation look complete. Compare with her baseline; the CO2 rose and the pH fell in hours.",
+          "elimination": {
+            "strategies": [
+              "Assessment before intervention",
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Compare with baseline",
+                "detail": "CO2 up 24, pH down to 7.24."
+              },
+              {
+                "action": "Explain the timing",
+                "detail": "Kidneys need days."
+              },
+              {
+                "action": "Support ventilation",
+                "detail": "BiPAP."
+              }
+            ],
+            "verdict": "Acute respiratory acidosis on chronic retention; slow renal compensation; noninvasive ventilation."
+          },
+          "objective": "Prioritize nursing interventions for patients with acid base imbalances.",
+          "concept": "Acute on chronic respiratory acidosis",
+          "cjmmStep": "prioritize hypotheses",
+          "new": true
+        },
+        {
+          "id": "ch42-x49",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "A nursing student explains ABG interpretation to the nurse. Which statement by the student needs correction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I look at the pH first to decide between acidosis and alkalosis.\"",
+              "correct": false,
+              "rationale": "The pH is the first step, and 7.35 to 7.45 is normal."
+            },
+            {
+              "id": "B",
+              "text": "\"A high PaCO2 means metabolic acidosis because carbon dioxide is an acid.\"",
+              "correct": true,
+              "rationale": "Carbon dioxide is controlled by the lungs, so a high PaCO2 means respiratory acidosis. Metabolic problems show in the HCO3."
+            },
+            {
+              "id": "C",
+              "text": "\"If the pH is normal, I check which side of 7.40 it is on before deciding there is no problem.\"",
+              "correct": false,
+              "rationale": "A normal pH with abnormal CO2 and HCO3 can be full compensation, and the side of 7.40 names the primary problem."
+            },
+            {
+              "id": "D",
+              "text": "\"I read the PaO2 separately, because it tells me about oxygenation, not acid base.\"",
+              "correct": false,
+              "rationale": "Oxygenation is a separate question from acid base status."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "pH first; CO2 is the respiratory value and HCO3 the metabolic one; with a normal pH, use 7.40; read PaO2 separately.",
+          "strategy": "The incorrect statement uses a true fact, that CO2 acts as an acid, to reach the wrong system. Ask which organ controls the value.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the error."
+              },
+              {
+                "action": "Assign each value to an organ",
+                "detail": "CO2 to the lungs, HCO3 to the kidneys."
+              }
+            ],
+            "verdict": "\"A high PaCO2 means metabolic acidosis because carbon dioxide is an acid.\""
+          },
+          "objective": "Differentiate respiratory and metabolic acid base disturbances.",
+          "concept": "Common ABG interpretation errors",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -19157,7 +19990,7 @@
               "id": "D",
               "text": "He is anxious and breathing fast, which is causing the tingling",
               "correct": false,
-              "rationale": "Anxiety can cause tingling, which makes this tempting. A cramp when the cuff inflates is a Trousseau sign, an objective finding of low calcium."
+              "rationale": "Anxiety and fast breathing can cause tingling, which makes this tempting. Six units of citrated blood are a more direct and likely cause of low ionized calcium and the Trousseau sign."
             }
           ],
           "answer": "A",
@@ -23582,6 +24415,163 @@
           "concept": "Extravasation of a vesicant",
           "cjmmStep": "take action",
           "new": true
+        },
+        {
+          "id": "ig15-x39",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "Cefazolin 1 g in 100 mL is ordered to infuse over 30 minutes. The nurse sets the pump at [[1]].\n\nVancomycin 1 g in 250 mL is ordered to infuse over 2 hours. The nurse sets the pump at [[2]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "100 mL/hr",
+                  "correct": false,
+                  "rationale": "This would take a full hour to give 100 mL, twice the ordered time."
+                },
+                {
+                  "id": "B",
+                  "text": "300 mL/hr",
+                  "correct": false,
+                  "rationale": "This would finish in 20 minutes, faster than ordered."
+                },
+                {
+                  "id": "C",
+                  "text": "50 mL/hr",
+                  "correct": false,
+                  "rationale": "This divides by the wrong time and would take 2 hours."
+                },
+                {
+                  "id": "D",
+                  "text": "200 mL/hr",
+                  "correct": true,
+                  "rationale": "100 mL in 30 minutes is 100 mL in half an hour, which is 200 mL per hour."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "250 mL/hr",
+                  "correct": false,
+                  "rationale": "This would finish in 1 hour, half the ordered time. The pump rate must match the prescribed duration."
+                },
+                {
+                  "id": "B",
+                  "text": "62.5 mL/hr",
+                  "correct": false,
+                  "rationale": "This divides by 4 hours and would take twice as long as ordered."
+                },
+                {
+                  "id": "C",
+                  "text": "125 mL/hr",
+                  "correct": true,
+                  "rationale": "250 mL divided by 2 hours is 125 mL per hour."
+                },
+                {
+                  "id": "D",
+                  "text": "500 mL/hr",
+                  "correct": false,
+                  "rationale": "This multiplies instead of dividing and would run the dose in 30 minutes."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "D",
+            "2": "C"
+          },
+          "scoring": "0/1",
+          "takeaway": "mL per hour equals total volume divided by hours; convert minutes to hours first.",
+          "strategy": "Thirty minutes tempts you to set 100 mL/hr for 100 mL. Always convert the time to hours before dividing.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Convert time",
+                "detail": "30 minutes is 0.5 hour."
+              },
+              {
+                "action": "Divide",
+                "detail": "100 ÷ 0.5 = 200; 250 ÷ 2 = 125."
+              }
+            ],
+            "verdict": "200 mL/hr, 125 mL/hr."
+          },
+          "objective": "IV Solution Types",
+          "concept": "Pump rates for intermittent infusions",
+          "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig15-x40",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse observes a student starting a peripheral IV. Which action by the student needs correction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Clipping hair at the site with scissors before cleansing",
+              "correct": false,
+              "rationale": "Clipping removes hair without nicking the skin."
+            },
+            {
+              "id": "B",
+              "text": "Letting the chlorhexidine dry completely before inserting the catheter",
+              "correct": false,
+              "rationale": "Chlorhexidine must dry to work; wet antiseptic is less effective."
+            },
+            {
+              "id": "C",
+              "text": "Pushing the needle back into the catheter after a missed attempt to try again",
+              "correct": true,
+              "rationale": "Reinserting the needle into the catheter can shear off a piece of the catheter, which can travel as an embolus. A new catheter is used for each attempt."
+            },
+            {
+              "id": "D",
+              "text": "Releasing the tourniquet once blood returns in the flash chamber",
+              "correct": false,
+              "rationale": "The tourniquet comes off once the catheter is in the vein, so it does not stay on and impair flow."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Never reinsert the stylet into a catheter; clip hair rather than shave, let chlorhexidine dry, and release the tourniquet after flashback.",
+          "strategy": "Rethreading the needle saves a new catheter, which looks economical. It risks shearing the catheter into the bloodstream.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe step."
+              },
+              {
+                "action": "Look for device damage",
+                "detail": "Reinserting the needle shears the catheter."
+              }
+            ],
+            "verdict": "Pushing the needle back into the catheter after a missed attempt to try again."
+          },
+          "objective": "Safety Protocols",
+          "concept": "Peripheral IV insertion errors",
+          "cjmmStep": "evaluate outcomes",
+          "new": true
         }
       ]
     },
@@ -26629,6 +27619,193 @@
           "objective": "10. Explain priority nursing care, treatment, patient education, and prevention strategies for common vision disorders",
           "concept": "Glaucoma eyedrops and contact lenses",
           "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig39-x33",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "An 81 year old who smokes reports that the center of what she reads looks blurred and straight lines look wavy, while her side vision is clear. The nurse recognizes signs of [[1]]. The more common, slowly progressing form is [[2]]. A sudden drop in her vision would suggest [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "retinal detachment",
+                  "correct": false,
+                  "rationale": "Detachment causes flashes, floaters and a curtain, usually suddenly."
+                },
+                {
+                  "id": "B",
+                  "text": "open angle glaucoma",
+                  "correct": false,
+                  "rationale": "Glaucoma takes peripheral vision first, not central."
+                },
+                {
+                  "id": "C",
+                  "text": "macular degeneration",
+                  "correct": true,
+                  "rationale": "Loss of central vision with distortion of straight lines, and intact peripheral vision, describes damage to the macula."
+                },
+                {
+                  "id": "D",
+                  "text": "cataract",
+                  "correct": false,
+                  "rationale": "Cataracts blur the whole field and dull colors rather than distorting central lines."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "dry macular degeneration",
+                  "correct": true,
+                  "rationale": "Dry AMD is the more common type and progresses slowly as waste builds up under the retina."
+                },
+                {
+                  "id": "B",
+                  "text": "angle closure glaucoma",
+                  "correct": false,
+                  "rationale": "This is a different disorder and an emergency."
+                },
+                {
+                  "id": "C",
+                  "text": "wet macular degeneration",
+                  "correct": false,
+                  "rationale": "Wet AMD is less common and progresses quickly."
+                },
+                {
+                  "id": "D",
+                  "text": "presbyopia",
+                  "correct": false,
+                  "rationale": "Presbyopia is loss of near focus with age, not macular damage."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "a cataract maturing",
+                  "correct": false,
+                  "rationale": "Cataracts worsen gradually."
+                },
+                {
+                  "id": "B",
+                  "text": "dry macular degeneration",
+                  "correct": false,
+                  "rationale": "Dry AMD declines gradually."
+                },
+                {
+                  "id": "C",
+                  "text": "normal aging",
+                  "correct": false,
+                  "rationale": "A sudden drop in vision is never normal aging."
+                },
+                {
+                  "id": "D",
+                  "text": "wet macular degeneration",
+                  "correct": true,
+                  "rationale": "In wet AMD, fragile new vessels leak fluid and blood under the macula, causing a sudden drop in vision."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "D"
+          },
+          "scoring": "0/1",
+          "takeaway": "Macular degeneration takes central vision and distorts straight lines; dry is common and slow, wet is less common and fast. Smoking speeds progression.",
+          "strategy": "Glaucoma is the classic older adult eye disease, so it tempts. Glaucoma takes the sides; macular degeneration takes the center.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Locate the loss",
+                "detail": "Central, with wavy lines."
+              },
+              {
+                "action": "Match speed to type",
+                "detail": "Slow is dry; sudden is wet."
+              }
+            ],
+            "verdict": "Macular degeneration, dry, wet."
+          },
+          "objective": "10. Explain priority nursing care, treatment, patient education, and prevention strategies for common vision disorders",
+          "concept": "Dry and wet macular degeneration",
+          "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ig39-x34",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse watches a patient instill his glaucoma drops. Which action needs correction?",
+          "options": [
+            {
+              "id": "A",
+              "text": "He tilts his head back and pulls down the lower lid to form a pocket",
+              "correct": false,
+              "rationale": "The drop goes into the pocket of the lower lid, not onto the cornea."
+            },
+            {
+              "id": "B",
+              "text": "He presses gently on the inner corner of his eye for 1 to 2 minutes afterward",
+              "correct": false,
+              "rationale": "Pressure on the inner corner limits drainage into the nose and reduces systemic absorption."
+            },
+            {
+              "id": "C",
+              "text": "He touches the dropper tip to his eyelid to steady it",
+              "correct": true,
+              "rationale": "Touching the tip to the eye or lid contaminates the bottle and can spread infection. He holds the tip just above the eye without touching it."
+            },
+            {
+              "id": "D",
+              "text": "He waits 5 minutes before putting in his second type of drop",
+              "correct": false,
+              "rationale": "Waiting keeps the second drop from washing out the first."
+            }
+          ],
+          "answer": "C",
+          "takeaway": "Eye drops: head back, drop into the lower lid pocket, tip never touches the eye, press the inner corner, wait 5 minutes between drugs.",
+          "strategy": "Steadying the dropper looks careful. Touching the tip contaminates the whole bottle.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the error."
+              },
+              {
+                "action": "Look for contamination",
+                "detail": "Tip touching the lid."
+              }
+            ],
+            "verdict": "He touches the dropper tip to his eyelid to steady it."
+          },
+          "objective": "10. Explain priority nursing care, treatment, patient education, and prevention strategies for common vision disorders",
+          "concept": "Eye drop technique",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -35705,7 +36882,7 @@
           ],
           "answer": "B",
           "takeaway": "Normal accommodation: pupils constrict and eyes converge when focusing near.",
-          "strategy": "Light makes pupils constrict, so students expect looking at a dark far wall and then a pen to make them dilate. Near focus constricts them.",
+          "strategy": "Dilation sounds like the eye opening up to focus. Near focus does the opposite: the pupils constrict and the eyes converge.",
           "elimination": {
             "strategies": [
               "Treat each option as true or false"
@@ -35735,7 +36912,7 @@
             "Hard",
             "New"
           ],
-          "stem": "The nurse strokes the sole of a 70 year old patient's foot from the heel up the outer edge and across the ball. Which finding does the nurse report?",
+          "stem": "The nurse strokes the sole of a 70 year old man's foot from the heel up the outer edge and across the ball. Which finding does the nurse report?",
           "options": [
             {
               "id": "A",
@@ -35784,6 +36961,193 @@
           "objective": "Identify neurologic changes requiring intervention",
           "concept": "A positive Babinski sign in an adult",
           "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ig35-x36",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "A patient understands questions and follows commands but struggles to find words and speaks in short, halting phrases. This is [[1]] aphasia, linked to damage in [[2]].\n\nAnother patient speaks fluently but uses wrong or made up words and cannot follow simple commands. This is [[3]] aphasia.",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "expressive",
+                  "correct": true,
+                  "rationale": "Expressive aphasia affects producing language while understanding stays intact."
+                },
+                {
+                  "id": "B",
+                  "text": "global",
+                  "correct": false,
+                  "rationale": "Global aphasia affects both understanding and speaking."
+                },
+                {
+                  "id": "C",
+                  "text": "fluent",
+                  "correct": false,
+                  "rationale": "This patient's speech is halting, not fluent."
+                },
+                {
+                  "id": "D",
+                  "text": "receptive",
+                  "correct": false,
+                  "rationale": "Receptive aphasia affects understanding; this patient follows commands."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Wernicke area in the temporal lobe",
+                  "correct": false,
+                  "rationale": "Wernicke area handles understanding language."
+                },
+                {
+                  "id": "B",
+                  "text": "Broca area in the frontal lobe",
+                  "correct": true,
+                  "rationale": "Broca area in the dominant frontal lobe controls speech production."
+                },
+                {
+                  "id": "C",
+                  "text": "the occipital lobe",
+                  "correct": false,
+                  "rationale": "The occipital lobe processes vision."
+                },
+                {
+                  "id": "D",
+                  "text": "the cerebellum",
+                  "correct": false,
+                  "rationale": "Cerebellar damage slurs speech (dysarthria) but does not cause aphasia."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "receptive",
+                  "correct": true,
+                  "rationale": "Receptive aphasia produces fluent but meaningless speech with poor understanding."
+                },
+                {
+                  "id": "B",
+                  "text": "anomic",
+                  "correct": false,
+                  "rationale": "Anomic aphasia causes word finding trouble, but understanding stays intact; this patient cannot follow simple commands."
+                },
+                {
+                  "id": "C",
+                  "text": "global",
+                  "correct": false,
+                  "rationale": "Global aphasia includes severe loss of speech output as well."
+                },
+                {
+                  "id": "D",
+                  "text": "expressive",
+                  "correct": false,
+                  "rationale": "Expressive aphasia is halting with good understanding."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "A",
+            "2": "B",
+            "3": "A"
+          },
+          "scoring": "0/1",
+          "takeaway": "Expressive (Broca, frontal): understands but cannot produce speech; receptive (Wernicke, temporal): fluent but meaningless speech, poor understanding.",
+          "strategy": "Fluent speech sounds like good language function. Following commands is the better test of understanding.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Test understanding",
+                "detail": "Does the patient follow commands?"
+              },
+              {
+                "action": "Test output",
+                "detail": "Halting or fluent?"
+              }
+            ],
+            "verdict": "Expressive, Broca area in the frontal lobe, receptive."
+          },
+          "objective": "Assess level of consciousness, language, speech, movement, and sensation",
+          "concept": "Expressive versus receptive aphasia",
+          "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ig35-x37",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "A patient is scheduled for an EEG tomorrow morning. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will wash my hair tonight and not use conditioner or gel.\"",
+              "correct": false,
+              "rationale": "Clean hair without products lets the electrodes make good contact."
+            },
+            {
+              "id": "B",
+              "text": "\"I will ask whether to take my usual medicines before the test.\"",
+              "correct": false,
+              "rationale": "Some medicines affect brain waves, so the provider decides which to hold."
+            },
+            {
+              "id": "C",
+              "text": "\"I will avoid coffee and energy drinks before the test.\"",
+              "correct": false,
+              "rationale": "Stimulants and sedatives in the 12 to 24 hours before the test can alter the recording."
+            },
+            {
+              "id": "D",
+              "text": "\"I will skip breakfast so my stomach is empty for the test.\"",
+              "correct": true,
+              "rationale": "Fasting is avoided before an EEG because low blood glucose can change the brain waves."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Before an EEG: clean hair with no products, no stimulants or sedatives for 12 to 24 hours, do not fast, and clarify medications.",
+          "strategy": "Many tests require fasting, so skipping breakfast sounds careful. For an EEG, low glucose distorts the results.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the incorrect preparation."
+              },
+              {
+                "action": "Know the exception",
+                "detail": "EEG is not a fasting test."
+              }
+            ],
+            "verdict": "\"I will skip breakfast so my stomach is empty for the test.\""
+          },
+          "objective": "Perform a focused neurologic assessment",
+          "concept": "Preparing for an EEG",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -39037,7 +40401,7 @@
             "Hard",
             "New"
           ],
-          "stem": "Two days after a moderate traumatic brain injury, a patient's temperature rises to 38.9 °C. Other vital signs are stable. Which action does the nurse take?",
+          "stem": "Two days after a moderate traumatic brain injury, a man's temperature rises to 38.9 °C. Other vital signs are stable. Which action does the nurse take?",
           "options": [
             {
               "id": "A",
@@ -39066,7 +40430,7 @@
           ],
           "answer": "B",
           "takeaway": "After TBI, fever worsens secondary brain injury; report it, look for a source and restore normothermia.",
-          "strategy": "A low grade fever after trauma seems unremarkable. In the injured brain, every degree raises metabolic demand.",
+          "strategy": "A fever after trauma seems unremarkable. In the injured brain, every degree raises metabolic demand.",
           "elimination": {
             "strategies": [
               "Priority key word"
@@ -39118,7 +40482,7 @@
               "id": "C",
               "text": "\"You can return once you feel completely better, even without a checkup.\"",
               "correct": false,
-              "rationale": "Symptoms can lag behind recovery; return to play needs clearance from a provider trained in concussion care."
+              "rationale": "Feeling better can come before the brain has fully recovered, so return to play needs clearance from a provider trained in concussion care."
             },
             {
               "id": "D",
@@ -39149,6 +40513,197 @@
           "objective": "Apply findings to NCLEX style clinical situations",
           "concept": "Second impact syndrome after concussion",
           "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig38-x37",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "After a stroke, a patient passes a bedside swallow screen with a diet of thickened liquids. For meals, the nurse positions him [[1]]. She teaches him to [[2]] when he swallows and places food on the [[3]] side of his mouth.",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "with the head of the bed at 30 degrees",
+                  "correct": false,
+                  "rationale": "Thirty degrees is too low for eating and raises aspiration risk."
+                },
+                {
+                  "id": "B",
+                  "text": "flat on his unaffected side",
+                  "correct": false,
+                  "rationale": "Lying down during meals greatly increases aspiration."
+                },
+                {
+                  "id": "C",
+                  "text": "reclined with his head tilted back",
+                  "correct": false,
+                  "rationale": "Tilting the head back opens the airway to food."
+                },
+                {
+                  "id": "D",
+                  "text": "sitting upright at 90 degrees",
+                  "correct": true,
+                  "rationale": "Upright positioning uses gravity to move food down and away from the airway."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "talk between bites",
+                  "correct": false,
+                  "rationale": "Talking while eating raises the risk of food entering the airway."
+                },
+                {
+                  "id": "B",
+                  "text": "drink thin water to wash food down",
+                  "correct": false,
+                  "rationale": "Thin liquids are the hardest to control; he is ordered thickened liquids."
+                },
+                {
+                  "id": "C",
+                  "text": "tuck his chin toward his chest",
+                  "correct": true,
+                  "rationale": "A chin tuck narrows the airway entrance and helps protect it during the swallow."
+                },
+                {
+                  "id": "D",
+                  "text": "tilt his head back",
+                  "correct": false,
+                  "rationale": "Head extension opens the airway and invites aspiration."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "affected",
+                  "correct": false,
+                  "rationale": "Food on the weak side pockets in the cheek and can be aspirated."
+                },
+                {
+                  "id": "B",
+                  "text": "unaffected",
+                  "correct": true,
+                  "rationale": "Placing food on the stronger side gives better control and sensation for chewing and swallowing."
+                },
+                {
+                  "id": "C",
+                  "text": "either",
+                  "correct": false,
+                  "rationale": "The side matters with one sided weakness."
+                },
+                {
+                  "id": "D",
+                  "text": "center",
+                  "correct": false,
+                  "rationale": "Food placed in the center reaches the weak side as well, where it can pocket and be aspirated."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "D",
+            "2": "C",
+            "3": "B"
+          },
+          "scoring": "0/1",
+          "takeaway": "Dysphagia after stroke: sit upright at 90 degrees, chin tuck, food on the unaffected side, thickened liquids as ordered, no talking while eating.",
+          "strategy": "Tilting the head back seems to help food go down. It opens the airway, which is the opposite of what protects it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Position",
+                "detail": "Upright 90 degrees."
+              },
+              {
+                "action": "Protect the airway",
+                "detail": "Chin tuck."
+              },
+              {
+                "action": "Use the strong side",
+                "detail": "Food on the unaffected side."
+              }
+            ],
+            "verdict": "Sitting upright at 90 degrees, tuck his chin, unaffected."
+          },
+          "objective": "Explain impacts on perfusion and cognition",
+          "concept": "Safe feeding after a stroke with dysphagia",
+          "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig38-x38",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "A patient whose ischemic stroke was caused by atrial fibrillation is discharged on warfarin. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will keep the amount of green leafy vegetables I eat about the same each week.\"",
+              "correct": false,
+              "rationale": "Consistent vitamin K intake keeps the warfarin effect steady."
+            },
+            {
+              "id": "B",
+              "text": "\"If I miss a dose, I will take two the next day to catch up.\"",
+              "correct": true,
+              "rationale": "Doubling a dose can raise the INR and cause bleeding. The patient follows the provider's instructions for a missed dose."
+            },
+            {
+              "id": "C",
+              "text": "\"I will go for my INR blood tests as scheduled.\"",
+              "correct": false,
+              "rationale": "Regular INR checks keep the dose in the safe range."
+            },
+            {
+              "id": "D",
+              "text": "\"I will use acetaminophen instead of ibuprofen for headaches.\"",
+              "correct": false,
+              "rationale": "NSAIDs increase bleeding risk with warfarin; acetaminophen is safer at usual doses."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Warfarin: consistent vitamin K intake, regular INR checks, never double a missed dose, avoid NSAIDs, report bleeding.",
+          "strategy": "Catching up on a missed dose sounds responsible. With warfarin it risks bleeding.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe statement."
+              },
+              {
+                "action": "Look for dose changes",
+                "detail": "Doubling raises the INR."
+              }
+            ],
+            "verdict": "\"If I miss a dose, I will take two the next day to catch up.\""
+          },
+          "objective": "Apply findings to NCLEX style clinical situations",
+          "concept": "Warfarin teaching after a stroke from atrial fibrillation",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -42557,17 +44112,17 @@
               "id": "C",
               "text": "He exhales fully, then breathes in slowly and deeply and holds it for a few seconds",
               "correct": true,
-              "rationale": "A long, slow, deep breath held for 2 to 4 seconds inflates and holds open the collapsed alveoli, which prevents or reverses atelectasis."
+              "rationale": "A long, slow, deep breath held for 3 to 5 seconds inflates and holds open collapsed alveoli, which prevents or reverses atelectasis."
             },
             {
               "id": "D",
               "text": "He does 30 breaths in a row once a day in the morning",
               "correct": false,
-              "rationale": "Spirometry works through repetition across the day, about 5 to 10 breaths every hour while awake. Thirty breaths at once also invites dizziness."
+              "rationale": "Spirometry works through repetition across the day, about 10 to 15 breaths every 1 to 2 hours while awake. Thirty breaths at once also invites dizziness."
             }
           ],
           "answer": "C",
-          "takeaway": "Incentive spirometry: exhale fully, then a slow, deep breath held 2 to 4 seconds, 5 to 10 times every hour while awake.",
+          "takeaway": "Incentive spirometry: exhale fully, then a slow, deep breath held 3 to 5 seconds, 10 to 15 times every 1 to 2 hours while awake.",
           "strategy": "Making the ball jump high looks like success. A slow breath that is held is what keeps the alveoli open.",
           "elimination": {
             "strategies": [
@@ -42584,7 +44139,7 @@
               },
               {
                 "action": "Frequency",
-                "detail": "Every hour, not once a day."
+                "detail": "Every 1 to 2 hours, not once a day."
               }
             ],
             "verdict": "He exhales fully, then breathes in slowly and deeply and holds it for a few seconds."
@@ -42631,7 +44186,7 @@
           ],
           "answer": "C",
           "takeaway": "A high flow nasal cannula gives a precise FiO2 with heat and humidity, and the patient can still eat and talk.",
-          "strategy": "A Venturi mask is the usual answer for a precise FiO2, so look for it. Her dry mucosa, thick secretions and wish to eat point to heated, humidified high flow.",
+          "strategy": "A Venturi mask is the usual answer for a precise FiO2, but it covers the mouth. Her dry mucosa, thick secretions and wish to eat point to heated, humidified high flow.",
           "elimination": {
             "strategies": [
               "Treat each option as true or false"
@@ -42774,6 +44329,227 @@
           "objective": "Hypoxemia, hypoxia and oxygen therapy: devices, safety and complications",
           "concept": "Nasal cannula flow ceiling",
           "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig22-x29",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "Before each puff from a metered dose inhaler with a spacer, the patient shakes the inhaler and [[1]]. She presses the inhaler once and [[2]], then holds her breath for about [[3]]. After the last puff of a steroid inhaler, she [[4]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "coughs",
+                  "correct": false,
+                  "rationale": "Coughing is not part of the technique."
+                },
+                {
+                  "id": "B",
+                  "text": "takes a quick deep breath in",
+                  "correct": false,
+                  "rationale": "Breathing in before the puff leaves no room to inhale the medicine."
+                },
+                {
+                  "id": "C",
+                  "text": "holds her breath",
+                  "correct": false,
+                  "rationale": "Holding first does nothing to deliver the dose."
+                },
+                {
+                  "id": "D",
+                  "text": "breathes out fully",
+                  "correct": true,
+                  "rationale": "Emptying the lungs first makes room for a deep inhalation that carries the medicine down the airways."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "breathes in slowly and deeply",
+                  "correct": true,
+                  "rationale": "A slow, deep breath carries the medicine past the throat into the lungs."
+                },
+                {
+                  "id": "B",
+                  "text": "waits 1 minute before breathing in",
+                  "correct": false,
+                  "rationale": "The medicine settles in the spacer if she waits."
+                },
+                {
+                  "id": "C",
+                  "text": "breathes in as fast as possible",
+                  "correct": false,
+                  "rationale": "A fast breath deposits the medicine in the throat."
+                },
+                {
+                  "id": "D",
+                  "text": "breathes out into the spacer",
+                  "correct": false,
+                  "rationale": "Exhaling into the spacer blows the medicine out."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "1 second",
+                  "correct": false,
+                  "rationale": "One second is too short for the medicine to deposit."
+                },
+                {
+                  "id": "B",
+                  "text": "1 minute",
+                  "correct": false,
+                  "rationale": "A minute is unnecessary and uncomfortable."
+                },
+                {
+                  "id": "C",
+                  "text": "30 seconds",
+                  "correct": false,
+                  "rationale": "Thirty seconds is longer than needed and can leave her lightheaded; about 10 seconds is enough."
+                },
+                {
+                  "id": "D",
+                  "text": "10 seconds",
+                  "correct": true,
+                  "rationale": "Holding for about 10 seconds lets the medicine settle in the airways."
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "lies down for 30 minutes",
+                  "correct": false,
+                  "rationale": "Lying down is not needed."
+                },
+                {
+                  "id": "B",
+                  "text": "rinses her mouth with water and spits",
+                  "correct": true,
+                  "rationale": "Rinsing removes steroid left in the mouth and prevents thrush."
+                },
+                {
+                  "id": "C",
+                  "text": "washes the canister in water",
+                  "correct": false,
+                  "rationale": "Only the spacer or mouthpiece is cleaned; the canister stays dry."
+                },
+                {
+                  "id": "D",
+                  "text": "takes an extra puff to be sure",
+                  "correct": false,
+                  "rationale": "Extra puffs exceed the prescribed dose."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "D",
+            "2": "A",
+            "3": "D",
+            "4": "B"
+          },
+          "scoring": "0/1",
+          "takeaway": "Inhaler with spacer: shake, exhale fully, press once, breathe in slowly and deeply, hold about 10 seconds, wait between puffs, rinse after steroids.",
+          "strategy": "Fast deep breaths feel like they pull more medicine in. A slow breath carries it into the lungs instead of the throat.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Before the puff",
+                "detail": "Shake and exhale."
+              },
+              {
+                "action": "During",
+                "detail": "Slow, deep breath, hold about 10 seconds."
+              },
+              {
+                "action": "After a steroid",
+                "detail": "Rinse and spit."
+              }
+            ],
+            "verdict": "Breathes out fully, breathes in slowly and deeply, 10 seconds, rinses her mouth."
+          },
+          "objective": "Respiratory health promotion and smoking cessation support",
+          "concept": "Metered dose inhaler with a spacer",
+          "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "ig22-x30",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse teaches a patient going home on oxygen. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will use a water based lubricant if my lips get dry.\"",
+              "correct": false,
+              "rationale": "Water based products are safe with oxygen; petroleum products are not."
+            },
+            {
+              "id": "B",
+              "text": "\"I will turn my oxygen up to 5 liters whenever I feel more short of breath.\"",
+              "correct": true,
+              "rationale": "Flow is prescribed; raising it on one's own can mask worsening illness and, in some lung diseases, depress breathing. Increasing breathlessness is reported to the provider."
+            },
+            {
+              "id": "C",
+              "text": "\"I will keep the tank at least 10 feet away from the gas stove.\"",
+              "correct": false,
+              "rationale": "Distance from open flames prevents ignition."
+            },
+            {
+              "id": "D",
+              "text": "\"I will store the extra tanks upright and secured.\"",
+              "correct": false,
+              "rationale": "Secured, upright tanks cannot fall and damage the valve."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Home oxygen: flow only as prescribed, no smoking or open flames nearby, water based lubricants, tanks upright and secured.",
+          "strategy": "More oxygen sounds like the obvious fix for breathlessness. The flow is a prescription, and a change in breathing is a reason to call.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe statement."
+              },
+              {
+                "action": "Look for a change to the prescription",
+                "detail": "Turning the flow up alone."
+              }
+            ],
+            "verdict": "\"I will turn my oxygen up to 5 liters whenever I feel more short of breath.\""
+          },
+          "objective": "Hypoxemia, hypoxia and oxygen therapy: devices, safety and complications",
+          "concept": "Home oxygen: flow is a prescription",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -45637,7 +47413,7 @@
             "Hard",
             "New"
           ],
-          "stem": "During a head to toe assessment of a 58 year old with very fair skin, the nurse notes a single dark brown vertical band running from the cuticle to the tip of the left thumbnail. The patient says it appeared a few months ago. Which action does the nurse take?",
+          "stem": "During a head to toe assessment of a 58 year old woman with very fair skin, the nurse notes a single dark brown vertical band running from the cuticle to the tip of the left thumbnail. The patient says it appeared a few months ago. Which action does the nurse take?",
           "options": [
             {
               "id": "A",
@@ -45943,6 +47719,193 @@
           "objective": "Explain how genetic implications and physiologic aging of the skin, hair, and nails affect tissue integrity.",
           "concept": "Cherry angiomas are benign",
           "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ig20-x38",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "Grouped blisters in a band along one side of the trunk that stop at the midline are described as [[1]].\n\nA ring shaped lesion with a scaly edge and a clearer center is described as [[2]].\n\nRed, raised streaks in a straight line on the arm after brushing against a plant are described as [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "dermatomal",
+                  "correct": true,
+                  "rationale": "Lesions that follow the path of one sensory nerve on one side of the body are dermatomal, as in shingles."
+                },
+                {
+                  "id": "B",
+                  "text": "annular",
+                  "correct": false,
+                  "rationale": "Annular means ring shaped."
+                },
+                {
+                  "id": "C",
+                  "text": "linear",
+                  "correct": false,
+                  "rationale": "Linear lesions form a straight line, often from contact or scratching."
+                },
+                {
+                  "id": "D",
+                  "text": "generalized",
+                  "correct": false,
+                  "rationale": "Generalized lesions are spread widely over the body."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "dermatomal",
+                  "correct": false,
+                  "rationale": "Dermatomal lesions follow a nerve, not a ring."
+                },
+                {
+                  "id": "B",
+                  "text": "clustered",
+                  "correct": false,
+                  "rationale": "Clustered lesions are grouped together without forming a ring."
+                },
+                {
+                  "id": "C",
+                  "text": "annular",
+                  "correct": true,
+                  "rationale": "Annular lesions form a ring, often with central clearing, as in tinea."
+                },
+                {
+                  "id": "D",
+                  "text": "linear",
+                  "correct": false,
+                  "rationale": "Linear lesions form a line."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "dermatomal",
+                  "correct": false,
+                  "rationale": "They follow the plant's path, not a nerve."
+                },
+                {
+                  "id": "B",
+                  "text": "annular",
+                  "correct": false,
+                  "rationale": "These streaks are not ring shaped."
+                },
+                {
+                  "id": "C",
+                  "text": "linear",
+                  "correct": true,
+                  "rationale": "A straight line of lesions points to contact with something that brushed the skin, as in poison ivy."
+                },
+                {
+                  "id": "D",
+                  "text": "confluent",
+                  "correct": false,
+                  "rationale": "Confluent lesions run together into one large area."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "A",
+            "2": "C",
+            "3": "C"
+          },
+          "scoring": "0/1",
+          "takeaway": "Describe configuration: dermatomal follows a nerve, annular forms a ring, linear forms a line, clustered groups together.",
+          "strategy": "Several terms describe groups of lesions. Picture the shape each word names before matching.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Picture the shape",
+                "detail": "Band, ring, line."
+              },
+              {
+                "action": "Name it",
+                "detail": "Dermatomal, annular, linear."
+              }
+            ],
+            "verdict": "Dermatomal, annular, linear."
+          },
+          "objective": "Use knowledge of anatomy and physiology to perform a focused assessment of the skin, hair, and nails.",
+          "concept": "Describing lesion configuration",
+          "cjmmStep": "recognize cues",
+          "new": true
+        },
+        {
+          "id": "ig20-x39",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse teaches a patient how to examine her skin for cancer. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will use a hand mirror to check my back and scalp.\"",
+              "correct": false,
+              "rationale": "Mirrors let her see areas she cannot view directly."
+            },
+            {
+              "id": "B",
+              "text": "\"I will check my palms, soles and between my toes too.\"",
+              "correct": false,
+              "rationale": "Melanoma can appear on palms, soles, nail beds and between toes, especially in darker skin."
+            },
+            {
+              "id": "C",
+              "text": "\"I will compare each mole with the photos from last month.\"",
+              "correct": false,
+              "rationale": "Photos make changes in size, shape or color easier to see."
+            },
+            {
+              "id": "D",
+              "text": "\"I will wait until a mole itches or bleeds before I have it looked at.\"",
+              "correct": true,
+              "rationale": "Itching and bleeding are late signs. Any change in size, shape or color is reported without waiting for symptoms."
+            }
+          ],
+          "answer": "D",
+          "takeaway": "Skin self exams cover the whole body with mirrors and photos, and any change is reported without waiting for itching or bleeding.",
+          "strategy": "Waiting for symptoms sounds sensible, but early melanoma causes none. Change alone is the reason to report.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe plan."
+              },
+              {
+                "action": "Know the trigger",
+                "detail": "Change is the trigger, not symptoms."
+              }
+            ],
+            "verdict": "\"I will wait until a mole itches or bleeds before I have it looked at.\""
+          },
+          "objective": "Teach evidence based health promotion activities to help prevent skin, hair, and nail health problems or trauma.",
+          "concept": "Skin self examination: change is the trigger",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -49863,62 +51826,62 @@
           "new": true
         },
         {
-          "id": "ig21-x30",
+          "id": "ig21-x34",
           "type": "multiple_choice",
           "difficulty": "difficult",
           "tags": [
             "Hard",
             "New"
           ],
-          "stem": "While measuring a stage 4 pressure injury, the nurse inserts a swab at the 3 o'clock position. It passes 4 cm into a narrow channel that leads away from the wound. The rest of the wound edge is attached to the base. How does the nurse document this finding?",
+          "stem": "A stage 4 pressure injury has a tunnel at the 3 o'clock position. Which set of weekly measurements shows the tunnel is closing?",
           "options": [
             {
               "id": "A",
-              "text": "Undermining of 4 cm at 3 o'clock",
-              "correct": false,
-              "rationale": "Undermining is a wide shelf where tissue has eroded under the wound edge along a stretch of the margin. This is a single narrow channel."
+              "text": "Week 1: 4 cm at 3 o'clock; week 2: 3 cm at 3 o'clock; week 3: 1.5 cm at 3 o'clock",
+              "correct": true,
+              "rationale": "The same tunnel, measured at the same clock position, is getting shorter each week, which shows granulation filling it from the base."
             },
             {
               "id": "B",
-              "text": "Tunneling of 4 cm at 3 o'clock",
-              "correct": true,
-              "rationale": "A tunnel is a narrow channel that extends from the wound into surrounding tissue. Documenting its depth and clock position lets the next nurse see whether it is closing."
+              "text": "Week 1: 4 cm at 3 o'clock; week 2: 4 cm at 3 o'clock; week 3: 3 cm at 9 o'clock",
+              "correct": false,
+              "rationale": "A 3 cm reading at 9 o'clock is a different location, so it cannot be compared with the 3 o'clock tunnel. A new tunnel may be forming."
             },
             {
               "id": "C",
-              "text": "Wound depth of 4 cm",
+              "text": "Week 1: 4 cm at 3 o'clock; week 2: 4.5 cm at 3 o'clock; week 3: 4.5 cm at 3 o'clock",
               "correct": false,
-              "rationale": "Depth is measured at the deepest point of the wound bed itself. A channel leading away from the wound is recorded separately."
+              "rationale": "The tunnel lengthened and then held steady, which shows no healing."
             },
             {
               "id": "D",
-              "text": "Sinus tract with drainage; culture obtained",
+              "text": "Week 1: 4 cm at 3 o'clock; week 2: not measured; week 3: wound looks smaller",
               "correct": false,
-              "rationale": "Nothing in the findings mentions drainage, and swab cultures are not routine for open pressure injuries."
+              "rationale": "A wound that looks smaller on the surface can still hide an unchanged tunnel. Without measurements the tunnel's progress is unknown."
             }
           ],
-          "answer": "B",
-          "takeaway": "Tunneling is a narrow channel leading away from the wound; undermining is a broad pocket under the wound edge.",
-          "strategy": "Undermining and tunneling are both hidden spaces measured with a swab, so the terms get swapped. The shape decides: narrow channel or wide shelf.",
+          "answer": "A",
+          "takeaway": "Track a tunnel by its depth at the same clock position over time; decreasing depth at the same position shows healing.",
+          "strategy": "A smaller looking wound or a lower number at another position looks like progress. Only the same tunnel, measured the same way, can be compared.",
           "elimination": {
             "strategies": [
               "Treat each option as true or false"
             ],
             "steps": [
               {
-                "action": "Look at the shape",
-                "detail": "Narrow channel, one direction."
+                "action": "Compare like with like",
+                "detail": "Same clock position each week."
               },
               {
-                "action": "Record it fully",
-                "detail": "Type, depth and clock position."
+                "action": "Look for a steady decrease",
+                "detail": "4, then 3, then 1.5 cm."
               }
             ],
-            "verdict": "Tunneling of 4 cm at 3 o'clock."
+            "verdict": "Week 1: 4 cm, week 2: 3 cm, week 3: 1.5 cm, all at 3 o'clock."
           },
           "objective": "Interpret wound characteristics and documentation findings to monitor healing or deterioration",
-          "concept": "Tunneling versus undermining",
-          "cjmmStep": "recognize cues",
+          "concept": "Serial tunnel measurements show healing",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         },
         {
@@ -50010,7 +51973,7 @@
             },
             {
               "id": "D",
-              "text": "The rash is not contagious, so no contact precautions are needed",
+              "text": "The blisters cannot spread infection to other people",
               "correct": false,
               "rationale": "Fluid in the blisters can spread varicella to people who have never had chickenpox or the vaccine, so lesions stay covered until crusted."
             }
@@ -50096,6 +52059,193 @@
           "objective": "Differentiate common skin disorders based on clinical presentation and nursing priorities",
           "concept": "Candidiasis in a skin fold",
           "cjmmStep": "analyze cues",
+          "new": true
+        },
+        {
+          "id": "ig21-x35",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "On the first day after surgery, thin, watery, pale red drainage on the incision dressing is documented as [[1]]. On day 3, the drainage is thick, yellow and foul smelling, which the nurse documents as [[2]] and reports because it suggests [[3]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "purulent",
+                  "correct": false,
+                  "rationale": "Purulent drainage is thick and opaque, not watery."
+                },
+                {
+                  "id": "B",
+                  "text": "serous",
+                  "correct": false,
+                  "rationale": "Serous drainage is clear or pale yellow plasma without blood."
+                },
+                {
+                  "id": "C",
+                  "text": "serosanguineous",
+                  "correct": true,
+                  "rationale": "Serosanguineous drainage is plasma mixed with a small amount of blood, expected early after surgery."
+                },
+                {
+                  "id": "D",
+                  "text": "sanguineous",
+                  "correct": false,
+                  "rationale": "Sanguineous drainage is bright red blood, not thin and pale."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "purulent",
+                  "correct": true,
+                  "rationale": "Thick, yellow, foul smelling drainage is pus."
+                },
+                {
+                  "id": "B",
+                  "text": "serosanguineous",
+                  "correct": false,
+                  "rationale": "Serosanguineous drainage is thin and pink."
+                },
+                {
+                  "id": "C",
+                  "text": "sanguineous",
+                  "correct": false,
+                  "rationale": "Sanguineous drainage is bloody."
+                },
+                {
+                  "id": "D",
+                  "text": "serous",
+                  "correct": false,
+                  "rationale": "Serous drainage is thin and clear."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "fresh bleeding",
+                  "correct": false,
+                  "rationale": "Fresh bleeding would be bright red."
+                },
+                {
+                  "id": "B",
+                  "text": "wound infection",
+                  "correct": true,
+                  "rationale": "Pus is made of white cells and bacteria, a sign of infection that needs the provider's attention."
+                },
+                {
+                  "id": "C",
+                  "text": "dehydration",
+                  "correct": false,
+                  "rationale": "Wound drainage does not reflect hydration status."
+                },
+                {
+                  "id": "D",
+                  "text": "normal healing",
+                  "correct": false,
+                  "rationale": "Healing drainage becomes thinner and lighter over days, not thicker and foul."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "C",
+            "2": "A",
+            "3": "B"
+          },
+          "scoring": "0/1",
+          "takeaway": "Drainage moves from sanguineous to serosanguineous to serous as a wound heals; purulent drainage signals infection.",
+          "strategy": "Serous and serosanguineous sound alike. The pink tint from a little blood decides it.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Read color and thickness",
+                "detail": "Thin pink, then thick yellow."
+              },
+              {
+                "action": "Name and interpret",
+                "detail": "Serosanguineous, then purulent, meaning infection."
+              }
+            ],
+            "verdict": "Serosanguineous, purulent, wound infection."
+          },
+          "objective": "Interpret wound characteristics and documentation findings to monitor healing or deterioration",
+          "concept": "Wound drainage types",
+          "cjmmStep": "recognize cues",
+          "new": true
+        },
+        {
+          "id": "ig21-x36",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "A parent is caring for a family with head lice. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will wash the pillowcases and towels in hot water.\"",
+              "correct": false,
+              "rationale": "Hot water and drying on high heat kill lice and nits on linens."
+            },
+            {
+              "id": "B",
+              "text": "\"Combing out the nits with a fine tooth comb will cure it, so we can skip the lice medicine.\"",
+              "correct": true,
+              "rationale": "Combing removes nits but does not kill the lice. A medicated product such as permethrin is needed to cure the infestation."
+            },
+            {
+              "id": "C",
+              "text": "\"I will check the rest of the family and treat anyone who has lice.\"",
+              "correct": false,
+              "rationale": "Household and close contacts are checked and treated so the infestation does not return."
+            },
+            {
+              "id": "D",
+              "text": "\"I will clean the couch and car seats where the kids sit.\"",
+              "correct": false,
+              "rationale": "Lice can live for a time off the body, so places where the family sits or sleeps are cleaned."
+            }
+          ],
+          "answer": "B",
+          "takeaway": "Lice treatment needs a medicated product such as permethrin, plus combing, hot water laundry, treating furniture and checking contacts.",
+          "strategy": "Combing is part of the treatment, so the statement sounds partly right. On its own it does not kill the lice.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the incomplete plan."
+              },
+              {
+                "action": "Separate removal from cure",
+                "detail": "Combing removes; medication kills."
+              }
+            ],
+            "verdict": "\"Combing out the nits with a fine tooth comb will cure it, so we can skip the lice medicine.\""
+          },
+          "objective": "Differentiate common skin disorders based on clinical presentation and nursing priorities",
+          "concept": "Head lice treatment teaching",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]
@@ -51678,6 +53828,7 @@
           },
           "concept": "Beta blockers mask hypoglycemia",
           "cjmmStep": "analyze cues",
+          "objective": "recognize and treat hypoglycemia",
           "new": true
         },
         {
@@ -51736,6 +53887,7 @@
           },
           "concept": "Do not use the abbreviation U for units",
           "cjmmStep": "take action",
+          "objective": "hold, question or report",
           "new": true
         },
         {
@@ -51794,6 +53946,7 @@
           },
           "concept": "Sharps safety after an injection",
           "cjmmStep": "take action",
+          "objective": "prepare and give subcutaneous insulin",
           "new": true
         },
         {
@@ -51856,6 +54009,7 @@
           },
           "concept": "Meter quality control when a result does not fit",
           "cjmmStep": "evaluate outcomes",
+          "objective": "perform and interpret a fingerstick blood glucose",
           "new": true
         },
         {
@@ -51872,7 +54026,7 @@
               "id": "A",
               "text": "Check for ketones in the urine or blood",
               "correct": true,
-              "rationale": "A glucose above about 250 to 300 mg/dL during illness in type 1 diabetes, especially with nausea and faster breathing, can mean ketoacidosis is developing."
+              "rationale": "A glucose above 240 mg/dL during illness in type 1 diabetes, especially with nausea and faster breathing, calls for a ketone check because ketoacidosis may be developing."
             },
             {
               "id": "B",
@@ -51914,6 +54068,228 @@
           },
           "concept": "High glucose on a sick day: check ketones",
           "cjmmStep": "recognize cues",
+          "objective": "perform and interpret a fingerstick blood glucose",
+          "new": true
+        },
+        {
+          "id": "sk14-x11",
+          "type": "cloze",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "Complete each sentence by selecting from the choices below.",
+          "sentence": "Unopened vials of insulin are stored [[1]]. Once opened, most vials can be kept [[2]] and are discarded [[3]]. A vial of regular insulin that looks cloudy is [[4]].",
+          "blanks": [
+            {
+              "id": 1,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "in the refrigerator",
+                  "correct": true,
+                  "rationale": "Refrigeration keeps unopened insulin potent until the expiration date."
+                },
+                {
+                  "id": "B",
+                  "text": "on a sunny windowsill",
+                  "correct": false,
+                  "rationale": "Heat and light break insulin down."
+                },
+                {
+                  "id": "C",
+                  "text": "in the glove compartment",
+                  "correct": false,
+                  "rationale": "Cars reach temperatures that damage insulin."
+                },
+                {
+                  "id": "D",
+                  "text": "in the freezer",
+                  "correct": false,
+                  "rationale": "Freezing destroys insulin."
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "anywhere, since opened insulin does not expire",
+                  "correct": false,
+                  "rationale": "Opened insulin loses potency after a set number of days."
+                },
+                {
+                  "id": "B",
+                  "text": "in hot water to warm it",
+                  "correct": false,
+                  "rationale": "Heat damages insulin."
+                },
+                {
+                  "id": "C",
+                  "text": "at room temperature",
+                  "correct": true,
+                  "rationale": "Room temperature insulin is more comfortable to inject and stays potent for the labeled time."
+                },
+                {
+                  "id": "D",
+                  "text": "in the freezer",
+                  "correct": false,
+                  "rationale": "Freezing destroys insulin."
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "after 1 year",
+                  "correct": false,
+                  "rationale": "Opened insulin does not stay potent for a year."
+                },
+                {
+                  "id": "B",
+                  "text": "after 7 days",
+                  "correct": false,
+                  "rationale": "Seven days is shorter than most labels require."
+                },
+                {
+                  "id": "C",
+                  "text": "28 days after opening, or per the label",
+                  "correct": true,
+                  "rationale": "Most opened vials are discarded 28 days after opening; the nurse dates the vial when opening it."
+                },
+                {
+                  "id": "D",
+                  "text": "when the vial is empty, however long that takes",
+                  "correct": false,
+                  "rationale": "Potency falls after the labeled time even if insulin remains."
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "options": [
+                {
+                  "id": "A",
+                  "text": "shaken hard and given",
+                  "correct": false,
+                  "rationale": "Shaking damages insulin, and cloudy regular insulin is not used."
+                },
+                {
+                  "id": "B",
+                  "text": "rolled gently and given",
+                  "correct": false,
+                  "rationale": "Rolling is for NPH, which is normally cloudy. Cloudy regular insulin is not safe."
+                },
+                {
+                  "id": "C",
+                  "text": "discarded",
+                  "correct": true,
+                  "rationale": "Regular insulin is clear. Cloudiness means it is contaminated or degraded."
+                },
+                {
+                  "id": "D",
+                  "text": "mixed with NPH",
+                  "correct": false,
+                  "rationale": "Cloudy regular insulin is discarded, not mixed."
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "1": "A",
+            "2": "C",
+            "3": "C",
+            "4": "C"
+          },
+          "scoring": "0/1",
+          "takeaway": "Unopened insulin in the refrigerator; opened vials at room temperature, dated and discarded after about 28 days; regular insulin must be clear.",
+          "strategy": "NPH is supposed to be cloudy, so cloudiness can look normal. Regular insulin is always clear.",
+          "elimination": {
+            "strategies": [
+              "Treat each option as true or false"
+            ],
+            "steps": [
+              {
+                "action": "Unopened",
+                "detail": "Refrigerate."
+              },
+              {
+                "action": "Opened",
+                "detail": "Room temperature, dated, about 28 days."
+              },
+              {
+                "action": "Appearance",
+                "detail": "Clear regular insulin only."
+              }
+            ],
+            "verdict": "In the refrigerator, at room temperature, 28 days after opening, discarded."
+          },
+          "objective": "prepare and give subcutaneous insulin",
+          "concept": "Insulin storage",
+          "cjmmStep": "take action",
+          "new": true
+        },
+        {
+          "id": "sk14-x12",
+          "type": "multiple_choice",
+          "difficulty": "difficult",
+          "tags": [
+            "Hard",
+            "New"
+          ],
+          "stem": "The nurse teaches a patient who takes insulin how to treat low blood glucose at home. Which statement indicates a need for further teaching?",
+          "options": [
+            {
+              "id": "A",
+              "text": "\"I will eat a chocolate bar, since it will keep my sugar up longer.\"",
+              "correct": true,
+              "rationale": "The fat in chocolate slows sugar absorption, so it raises glucose too slowly. Fast acting carbohydrate such as juice or glucose tablets is used."
+            },
+            {
+              "id": "B",
+              "text": "\"I will drink 4 ounces of juice and recheck in 15 minutes.\"",
+              "correct": false,
+              "rationale": "This follows the rule of 15: 15 g of fast carbohydrate, then a recheck in 15 minutes."
+            },
+            {
+              "id": "C",
+              "text": "\"I will eat a snack with protein once my sugar is back up, if my next meal is more than an hour away.\"",
+              "correct": false,
+              "rationale": "A snack with protein and carbohydrate prevents another drop until the next meal."
+            },
+            {
+              "id": "D",
+              "text": "\"I will not drive until my sugar is back up and I feel normal.\"",
+              "correct": false,
+              "rationale": "Hypoglycemia impairs judgment and reaction time, so driving waits until glucose is normal."
+            }
+          ],
+          "answer": "A",
+          "takeaway": "Treat a low with 15 g of fast carbohydrate, recheck in 15 minutes, follow with a snack if the next meal is far off, and do not drive until recovered.",
+          "strategy": "Chocolate is sweet, so it looks like a good treatment. Its fat slows absorption when speed matters.",
+          "elimination": {
+            "strategies": [
+              "Negative polarity"
+            ],
+            "steps": [
+              {
+                "action": "Flip the question",
+                "detail": "Find the unsafe treatment."
+              },
+              {
+                "action": "Ask about speed",
+                "detail": "Fat slows absorption."
+              }
+            ],
+            "verdict": "\"I will eat a chocolate bar, since it will keep my sugar up longer.\""
+          },
+          "objective": "recognize and treat hypoglycemia",
+          "concept": "Treating hypoglycemia at home",
+          "cjmmStep": "evaluate outcomes",
           "new": true
         }
       ]

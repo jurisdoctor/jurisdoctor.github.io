@@ -396,11 +396,16 @@ const cleanPools = (question: QuestionType) => {
   );
 };
 
+const INLINE_NOTE = /^([\s\S]*?)\s*Note:\s*[“"]([\s\S]+?)[”"]\s*$/;
+
+const inlineNote = (question: QuestionType) =>
+  question.nursesNote ? null : question.stem.match(INLINE_NOTE);
+
 const clean = (question: QuestionType): QuestionType => ({
   ...question,
   answer: answerOf(question),
   scenario: question.scenario ? strip(question.scenario) : undefined,
-  stem: strip(question.stem),
+  stem: strip(inlineNote(question)?.[1] ?? question.stem),
   takeaway: strip(question.takeaway),
   strategy: question.strategy ? strip(question.strategy) : undefined,
   options: Array.isArray(question.options)
@@ -425,7 +430,10 @@ const clean = (question: QuestionType): QuestionType => ({
   terms: question.terms?.map((term) => ({ ...term, text: strip(term.text) })),
   sentence: question.sentence ? strip(question.sentence) : undefined,
   baseline: question.baseline ? strip(question.baseline) : undefined,
-  nursesNote: question.nursesNote ? strip(question.nursesNote) : undefined,
+  nursesNote: (() => {
+    const note = question.nursesNote ?? inlineNote(question)?.[2];
+    return note ? strip(note) : undefined;
+  })(),
   blanks: question.blanks?.map((blank) => ({
     ...blank,
     options: blank.options.map(tidy),
