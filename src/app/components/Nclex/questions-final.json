@@ -5618,7 +5618,7 @@
             ],
             "verdict": "C. Tumor lysis syndrome from rapid destruction of a large tumor"
           },
-          "takeaway": "Large tumor plus rapid cell kill equals tumor lysis. Get telemetry and fluids started.",
+          "takeaway": "Large tumor plus rapid cell kill equals tumor lysis. Get telemetry and fluids started. Normal range is potassium (K+) 3.5 to 5.0 mEq/L.",
           "strategy": "The combination of two treatments close together in the stem is the clue.",
           "tags": [
             "concept"
@@ -5945,7 +5945,7 @@
             ],
             "verdict": "A. To prevent kidney injury from uric acid released by dying cancer cells"
           },
-          "takeaway": "Bulky, sensitive tumor plus chemotherapy: hydrate and give allopurinol first to protect the kidneys.",
+          "takeaway": "Bulky, sensitive tumor plus chemotherapy: hydrate and give allopurinol first to protect the kidneys. Normal range is uric acid about 2.5 to 8.0 mg/dL.",
           "strategy": "Ask what happens when a large tumor dies quickly, and which organ takes the hit.",
           "tags": [
             "concept",
@@ -6834,7 +6834,7 @@
             ],
             "verdict": "B. New crackles in both lung bases"
           },
-          "takeaway": "Hypercalcemia is treated with IV normal saline, so the nurse monitors for fluid overload: crackles, jugular venous distention, edema and low urine output.",
+          "takeaway": "Hypercalcemia is treated with IV normal saline, so the nurse monitors for fluid overload: crackles, jugular venous distention, edema and low urine output. Normal range is total calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Ask what can go wrong with the treatment itself.",
           "tags": [
             "application"
@@ -7229,7 +7229,7 @@
             ],
             "verdict": "C. Cancer cells spread through the blood to the liver"
           },
-          "takeaway": "Metastasis happens when cancer cells break away, travel through blood or lymph, and grow in a distant organ. Colon cancer commonly spreads to the liver.",
+          "takeaway": "Metastasis happens when cancer cells break away, travel through blood or lymph, and grow in a distant organ. Colon cancer commonly spreads to the liver. Normal range is ALT 4 to 36 units/L and AST 0 to 35 units/L.",
           "strategy": "Use the known diagnosis first. A patient with a known cancer and a new problem in a common site of spread most likely has metastasis.",
           "tags": [
             "application"
@@ -9190,7 +9190,7 @@
             ],
             "verdict": "B. Plan rest periods between daily activities"
           },
-          "takeaway": "Match the intervention to the low cell: anemia means fatigue, so conserve energy; low platelets means bleeding precautions; neutropenia means infection precautions.",
+          "takeaway": "Match the intervention to the low cell: anemia means fatigue, so conserve energy; low platelets means bleeding precautions; neutropenia means infection precautions. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Name the low cell first, then pick the intervention for that cell. Two distractors are correct for a different cell.",
           "tags": [
             "application"
@@ -9620,7 +9620,7 @@
             ],
             "verdict": "A. Serum calcium"
           },
-          "takeaway": "Constipation, thirst and fatigue in a patient with bone metastases are early signs of hypercalcemia; check the calcium before it progresses to confusion and dysrhythmias.",
+          "takeaway": "Constipation, thirst and fatigue in a patient with bone metastases are early signs of hypercalcemia; check the calcium before it progresses to confusion and dysrhythmias. Normal range is total calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Link the history to the lab: bone metastases release calcium. Then check that the symptoms fit high calcium.",
           "tags": [
             "application"
@@ -10106,7 +10106,7 @@
             ],
             "verdict": "C. Bisacodyl rectal suppository"
           },
-          "takeaway": "At the nadir with very low platelets, avoid rectal routes, injections when possible, aspirin and NSAIDs, and anything that injures mucosa; use stool softeners and soft toothbrushes.",
+          "takeaway": "At the nadir with very low platelets, avoid rectal routes, injections when possible, aspirin and NSAIDs, and anything that injures mucosa; use stool softeners and soft toothbrushes. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Read the platelet count, then look for the option that injures a mucous membrane.",
           "tags": [
             "application"
@@ -10211,7 +10211,7 @@
             ],
             "verdict": "D. Tumor lysis syndrome; expect IV fluids, monitoring and potassium lowering"
           },
-          "takeaway": "Potassium up, phosphate up, calcium down, creatinine up, within 48 hours of treatment. That is the whole syndrome.",
+          "takeaway": "Potassium up, phosphate up, calcium down, creatinine up, within 48 hours of treatment. That is the whole syndrome. Normal range is potassium (K+) 3.5 to 5.0 mEq/L.",
           "strategy": "Four values moving in a specific pattern is a syndrome question, not four separate problems.",
           "tags": [
             "application"
@@ -10471,7 +10471,7 @@
             ],
             "verdict": "A. Implement neutropenic precautions and screen for subtle signs of infection"
           },
-          "takeaway": "No fever in neutropenia is not reassurance. It can mean the patient cannot mount one.",
+          "takeaway": "No fever in neutropenia is not reassurance. It can mean the patient cannot mount one. Normal range is WBC 5,000 to 10,000/mm³.",
           "strategy": "Match the precaution to the cell line the stem actually gave you.",
           "tags": [
             "application"
@@ -10524,7 +10524,7 @@
             ],
             "verdict": "C. Treat it as an emergency: cultures, then antibiotics within the hour"
           },
-          "takeaway": "One temperature plus neutropenia is an emergency. Looking well means nothing here.",
+          "takeaway": "One temperature plus neutropenia is an emergency. Looking well means nothing here. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Every wrong option buys time, and this is the patient with the least of it.",
           "tags": [
             "application"
@@ -10577,7 +10577,7 @@
             ],
             "verdict": "C. Measure vital signs and report a temperature of 38 °C or higher"
           },
-          "takeaway": "Delegate measuring; keep teaching, assessing and evaluating.",
+          "takeaway": "Delegate measuring; keep teaching, assessing and evaluating. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Ask whether the task needs judgment.",
           "tags": [
             "application"
@@ -10686,7 +10686,7 @@
             ],
             "verdict": "A. “This is a common effect of the drug, and acetaminophen can help.”"
           },
-          "takeaway": "Bone pain after filgrastim or pegfilgrastim is expected; treat it with acetaminophen.",
+          "takeaway": "Bone pain after filgrastim or pegfilgrastim is expected; treat it with acetaminophen. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Link the symptom to what the drug does. Marrow growing inside bone hurts.",
           "tags": [
             "application",
@@ -10743,7 +10743,7 @@
             ],
             "verdict": "B. Serum creatinine of 2.1 mg/dL, up from 0.9 mg/dL last cycle"
           },
-          "takeaway": "Cisplatin harms the kidneys: hydrate, watch urine output, and report a rising creatinine before the dose.",
+          "takeaway": "Cisplatin harms the kidneys: hydrate, watch urine output, and report a rising creatinine before the dose. Normal range is creatinine about 0.5 to 1.2 mg/dL.",
           "strategy": "Know the one organ each drug harms most, then look for the result that shows that organ is already failing.",
           "tags": [
             "application",
@@ -10821,7 +10821,7 @@
             ],
             "verdict": "A, B, C, D."
           },
-          "takeaway": "SIADH: restrict fluids, seizure precautions, daily weight, and correct sodium slowly.",
+          "takeaway": "SIADH: restrict fluids, seizure precautions, daily weight, and correct sodium slowly. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "SIADH is too much water, not too little sodium. Keep the options that remove water or protect the brain.",
           "tags": [
             "application",
@@ -10877,7 +10877,7 @@
             ],
             "verdict": "C. Dexamethasone raises blood glucose, so monitoring and insulin coverage may be needed"
           },
-          "takeaway": "Dexamethasone raises glucose: check glucose more often on treatment days in patients with diabetes.",
+          "takeaway": "Dexamethasone raises glucose: check glucose more often on treatment days in patients with diabetes. Normal range is fasting glucose 70 to 100 mg/dL.",
           "strategy": "Look at the timing. A new problem right after a drug is usually that drug.",
           "tags": [
             "application",
@@ -10977,7 +10977,7 @@
           "topic": "Identify common treatment side effects and appropriate nursing interventions",
           "difficulty": "difficult",
           "stem": "A 64 year old patient with lung cancer received chemotherapy 10 days ago and comes to the emergency department with chills and feeling unwell. Temperature is 38.4 °C, the absolute neutrophil count is 400/mm³ and the blood pressure is 98/58. Complete the statement.",
-          "takeaway": "At the nadir, fever may be the only sign.",
+          "takeaway": "At the nadir, fever may be the only sign. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Connect the timing to the count.",
           "tags": [
             "case-study"
@@ -11125,7 +11125,7 @@
             ],
             "verdict": "B. Sepsis developing from infection during neutropenia"
           },
-          "takeaway": "Neutropenic fever with falling pressure: sepsis.",
+          "takeaway": "Neutropenic fever with falling pressure: sepsis. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Name the problem that explains every cue.",
           "tags": [
             "case-study"
@@ -11204,7 +11204,7 @@
             ],
             "verdict": "C, D, E, F."
           },
-          "takeaway": "Cultures, then antibiotics within the hour, fluids, lactate.",
+          "takeaway": "Cultures, then antibiotics within the hour, fluids, lactate. Normal range is lactate below 2 mmol/L.",
           "strategy": "Never let a lab result delay the antibiotic.",
           "tags": [
             "case-study"
@@ -14109,7 +14109,7 @@
           "category": "application",
           "topic": "Herbs and natural products",
           "stem": "A patient taking warfarin tells the nurse, \"I started ginkgo to help my memory.\" The patient has new bruises on both arms. What should the nurse do first?",
-          "takeaway": "Warfarin plus ginkgo plus bruising: assess for bleeding.",
+          "takeaway": "Warfarin plus ginkgo plus bruising: assess for bleeding. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Assess the cue before teaching.",
           "tags": [
             "application"
@@ -14161,7 +14161,7 @@
           "category": "application",
           "topic": "Herbs and natural products",
           "stem": "A patient on warfarin reports taking ginkgo daily. Place the nurse's actions in order.",
-          "takeaway": "Ask, assess, notify, teach, document.",
+          "takeaway": "Ask, assess, notify, teach, document. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Gather the data you will report before calling.",
           "tags": [
             "application"
@@ -14422,7 +14422,7 @@
           "category": "application",
           "topic": "Herbs and natural products",
           "stem": "A patient with type 2 diabetes taking metformin has started ginseng. Which assessment is most important?",
-          "takeaway": "Ginseng moves glucose.",
+          "takeaway": "Ginseng moves glucose. Normal range is fasting glucose 70 to 100 mg/dL.",
           "strategy": "Match the herb to the system it affects.",
           "tags": [
             "application"
@@ -15305,7 +15305,7 @@
             ],
             "verdict": "C. Potassium level"
           },
-          "takeaway": "Licorice plus a loop diuretic plus digoxin: check potassium.",
+          "takeaway": "Licorice plus a loop diuretic plus digoxin: check potassium. Normal range is potassium (K+) 3.5 to 5.0 mEq/L.",
           "strategy": "Follow the interaction to the most dangerous effect.",
           "tags": [
             "application"
@@ -15609,7 +15609,7 @@
             ],
             "verdict": "A. The herb speeds the breakdown of tacrolimus"
           },
-          "takeaway": "St. John's wort lowers many drug levels; in transplant patients that risks rejection.",
+          "takeaway": "St. John's wort lowers many drug levels; in transplant patients that risks rejection. Normal range is creatinine about 0.5 to 1.2 mg/dL.",
           "strategy": "Link the new herb to the changed drug level before considering other causes.",
           "tags": [
             "application",
@@ -15666,7 +15666,7 @@
             ],
             "verdict": "D. Liver function tests"
           },
-          "takeaway": "Kava: think liver.",
+          "takeaway": "Kava: think liver. Normal range is ALT 4 to 36 units/L and AST 0 to 35 units/L.",
           "strategy": "Match each herb to the organ it threatens.",
           "tags": [
             "application",
@@ -16040,7 +16040,7 @@
             ],
             "verdict": "A. Oral aloe acts as a laxative, and the diarrhea adds to the potassium furosemide removes"
           },
-          "takeaway": "Oral aloe plus a loop diuretic: potassium loss from both ends. Watch K+.",
+          "takeaway": "Oral aloe plus a loop diuretic: potassium loss from both ends. Watch K+. Normal range is potassium (K+) 3.5 to 5.0 mEq/L.",
           "strategy": "Add up the routes potassium leaves the body: urine from the diuretic and stool from the herb.",
           "tags": [
             "application",
@@ -16309,7 +16309,7 @@
           "topic": "Herbs and natural products",
           "difficulty": "difficult",
           "stem": "A 70 year old patient with chronic low back pain takes hydrocodone and takes warfarin for atrial fibrillation. The patient wants to reduce the opioid and try complementary therapies. The patient drinks ginger tea and takes garlic daily, the international normalized ratio is 3.6 with a goal of 2 to 3, and new bruises are present. Complete the statement.",
-          "takeaway": "Herbs plus warfarin: high INR, bruises, needle bleeding risk.",
+          "takeaway": "Herbs plus warfarin: high INR, bruises, needle bleeding risk. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Link each cue to the same mechanism.",
           "tags": [
             "case-study"
@@ -16457,7 +16457,7 @@
             ],
             "verdict": "D. Risk for bleeding from herb and anticoagulant interaction"
           },
-          "takeaway": "Measurable bleeding risk outranks chronic problems.",
+          "takeaway": "Measurable bleeding risk outranks chronic problems. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Choose the physiological risk over the long term goal.",
           "tags": [
             "case-study"
@@ -16754,7 +16754,7 @@
             ],
             "verdict": "D. Red cells are breaking down faster than the marrow replaces them"
           },
-          "takeaway": "Jaundice plus dark urine plus falling hemoglobin is destruction, not loss.",
+          "takeaway": "Jaundice plus dark urine plus falling hemoglobin is destruction, not loss. Normal range is total bilirubin 0.3 to 1.0 mg/dL.",
           "strategy": "The reticulocyte count is the question that separates these: high means destruction or loss, low means the marrow quit.",
           "tags": [
             "concept"
@@ -16806,7 +16806,7 @@
             ],
             "verdict": "D. A production problem, with the marrow not making new red cells"
           },
-          "takeaway": "Low retics means the marrow quit. High retics means something is destroying or losing cells.",
+          "takeaway": "Low retics means the marrow quit. High retics means something is destroying or losing cells. Normal range is reticulocytes 0.5% to 2%.",
           "strategy": "This one value splits every anemia into two categories, which is why it is ordered.",
           "tags": [
             "concept"
@@ -16943,7 +16943,7 @@
             ],
             "verdict": "A, B, D, F."
           },
-          "takeaway": "Petechiae and mucosal bleeding point at platelets. Deep joint and muscle bleeding points at factors.",
+          "takeaway": "Petechiae and mucosal bleeding point at platelets. Deep joint and muscle bleeding points at factors. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "One wrong option is an outdated value and the other is normal.",
           "tags": [
             "concept"
@@ -17089,7 +17089,7 @@
             ],
             "verdict": "A, C, D, E."
           },
-          "takeaway": "Nothing rectal in a neutropenic patient. Not a thermometer, not a suppository.",
+          "takeaway": "Nothing rectal in a neutropenic patient. Not a thermometer, not a suppository. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Both wrong options introduce organisms, one through broken mucosa and one from the environment.",
           "tags": [
             "concept"
@@ -17162,7 +17162,7 @@
             ],
             "verdict": "B, C, D, F."
           },
-          "takeaway": "Aspirin in thrombocytopenia disables the few platelets the patient still has.",
+          "takeaway": "Aspirin in thrombocytopenia disables the few platelets the patient still has. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Both wrong options would cause the bleeding the rest of the list prevents.",
           "tags": [
             "concept"
@@ -17215,7 +17215,7 @@
             ],
             "verdict": "B. The reticulocyte count"
           },
-          "takeaway": "One value splits every anemia in half. Order it first and the rest of the workup narrows.",
+          "takeaway": "One value splits every anemia in half. Order it first and the rest of the workup narrows. Normal range is reticulocytes 0.5% to 2%.",
           "strategy": "The question asks which is most efficient, not which is useful. Look for the one that sorts into two groups.",
           "tags": [
             "concept"
@@ -17267,7 +17267,7 @@
             ],
             "verdict": "A. The kidneys make too little erythropoietin to drive red cell production"
           },
-          "takeaway": "The kidney is an endocrine organ. Losing it costs you red cells.",
+          "takeaway": "The kidney is an endocrine organ. Losing it costs you red cells. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Sort anemias into production, loss and destruction. The kidney belongs to production.",
           "tags": [
             "concept"
@@ -17319,7 +17319,7 @@
             ],
             "verdict": "C. Iron deficiency anemia"
           },
-          "takeaway": "Microcytic and hypochromic is iron. Macrocytic with neuropathy is B12.",
+          "takeaway": "Microcytic and hypochromic is iron. Macrocytic with neuropathy is B12. Normal range is ferritin about 10 to 300 ng/mL.",
           "strategy": "Cell size splits these: small for iron, large for B12 and folate.",
           "tags": [
             "concept"
@@ -17445,7 +17445,7 @@
             ],
             "verdict": "C, D, E, F."
           },
-          "takeaway": "No neutrophils means no pus and no localizing redness, so the fever may be the only sign you get. Treat it as an emergency.",
+          "takeaway": "No neutrophils means no pus and no localizing redness, so the fever may be the only sign you get. Treat it as an emergency. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "One wrong option reads an absent sign as safety; the other adds an exposure he cannot clear.",
           "tags": [
             "concept"
@@ -17498,7 +17498,7 @@
             ],
             "verdict": "C. The liver cannot make clotting factors; the spleen holds platelets"
           },
-          "takeaway": "The liver makes the factors and portal hypertension traps the platelets. Both at once.",
+          "takeaway": "The liver makes the factors and portal hypertension traps the platelets. Both at once. Normal ranges are platelets 150,000 to 400,000/mm³; INR 0.8 to 1.1.",
           "strategy": "No heparin in the stem rules out one option on its face, which is the detail to look for.",
           "tags": [
             "concept"
@@ -17551,7 +17551,7 @@
             ],
             "verdict": "C. Elevated D dimer"
           },
-          "takeaway": "D dimer is a breakdown product: it rises only after fibrin has formed and been dissolved.",
+          "takeaway": "D dimer is a breakdown product: it rises only after fibrin has formed and been dissolved. Normal range is D dimer negative, below about 0.5 mcg/mL.",
           "strategy": "Sort each lab into the formation side or the breakdown side before choosing.",
           "tags": [
             "concept",
@@ -17685,7 +17685,7 @@
             ],
             "verdict": "B. aPTT"
           },
-          "takeaway": "Heparin: aPTT. Warfarin: PT/INR. Enoxaparin at usual doses: no routine clotting test.",
+          "takeaway": "Heparin: aPTT. Warfarin: PT/INR. Enoxaparin at usual doses: no routine clotting test. Normal range is aPTT 30 to 40 seconds (heparin goal about 1.5 to 2.5 times control).",
           "strategy": "Pair each drug with its pathway: heparin goes with the aPTT, warfarin with the INR.",
           "tags": [
             "concept",
@@ -17986,7 +17986,7 @@
             ],
             "verdict": "A. The oximeter cannot tell hemoglobin carrying carbon monoxide from hemoglobin carrying oxygen"
           },
-          "takeaway": "In carbon monoxide poisoning the SpO2 is falsely normal; check carboxyhemoglobin and give 100% oxygen.",
+          "takeaway": "In carbon monoxide poisoning the SpO2 is falsely normal; check carboxyhemoglobin and give 100% oxygen. Normal range is carboxyhemoglobin below 3% (up to about 10% in smokers).",
           "strategy": "Think about what a pulse oximeter measures: the color of hemoglobin.",
           "tags": [
             "concept",
@@ -18063,7 +18063,7 @@
             ],
             "verdict": "B, C, D, F."
           },
-          "takeaway": "Bone marrow test: consent, check bleeding risk, prone or side lying, pressure after, watch for bleeding, no aspirin.",
+          "takeaway": "Bone marrow test: consent, check bleeding risk, prone or side lying, pressure after, watch for bleeding, no aspirin. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Keep the actions that prevent or detect bleeding, and the one that matches the site's location.",
           "tags": [
             "concept",
@@ -18175,7 +18175,7 @@
             ],
             "verdict": "A. Implement neutropenic precautions and monitor for infection even without fever"
           },
-          "takeaway": "No neutrophils, no fever. Waiting for a temperature is waiting for nothing.",
+          "takeaway": "No neutrophils, no fever. Waiting for a temperature is waiting for nothing. Normal range is WBC 5,000 to 10,000/mm³.",
           "strategy": "The afebrile detail is placed there to reassure you. It should do the opposite.",
           "tags": [
             "application"
@@ -18228,7 +18228,7 @@
             ],
             "verdict": "C. No transfusion; expect erythropoiesis stimulating therapy and iron"
           },
-          "takeaway": "Chronic anemia is tolerated far better than acute. Transfuse for symptoms, not for a threshold.",
+          "takeaway": "Chronic anemia is tolerated far better than acute. Transfuse for symptoms, not for a threshold. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "A single numeric trigger is almost always the wrong answer in transfusion decisions.",
           "tags": [
             "application"
@@ -18280,7 +18280,7 @@
             ],
             "verdict": "B. Transfusion of packed red blood cells"
           },
-          "takeaway": "Transfuse for symptoms, not for a number.",
+          "takeaway": "Transfuse for symptoms, not for a number. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Two options are correct treatments on a timescale this patient does not have.",
           "tags": [
             "application"
@@ -18332,7 +18332,7 @@
             ],
             "verdict": "A. Hold the heparin and notify the provider immediately"
           },
-          "takeaway": "Low platelets on heparin means stop the heparin. The risk is thrombosis, not hemorrhage.",
+          "takeaway": "Low platelets on heparin means stop the heparin. The risk is thrombosis, not hemorrhage. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "The instinct to transfuse a low platelet count is exactly what this condition punishes.",
           "tags": [
             "application"
@@ -18475,7 +18475,7 @@
             ],
             "verdict": "B, C, F, G."
           },
-          "takeaway": "Low platelets show first as bleeding in small vessels and mucous membranes: petechiae, gum bleeding and hematuria. A new headache can mean bleeding in the brain and is reported right away.",
+          "takeaway": "Low platelets show first as bleeding in small vessels and mucous membranes: petechiae, gum bleeding and hematuria. A new headache can mean bleeding in the brain and is reported right away. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "With a low platelet count, scan the note for any sign of bleeding in any system: skin, mouth, urine, stool and the brain.",
           "tags": [
             "application"
@@ -18527,7 +18527,7 @@
             ],
             "verdict": "B. Neutrophils low after chemotherapy, temperature 38.4 °C"
           },
-          "takeaway": "Neutropenia carries the highest infection risk, so a fever in a neutropenic patient is urgent. Therapeutic INR and aPTT values are expected findings.",
+          "takeaway": "Neutropenia carries the highest infection risk, so a fever in a neutropenic patient is urgent. Therapeutic INR and aPTT values are expected findings. Normal range is absolute neutrophil count above 1,500/mm³ (below 500/mm³ is severe neutropenia).",
           "strategy": "Sort each patient as expected or unexpected. Three results are on target for their drug; only one shows a new problem in a high risk patient.",
           "tags": [
             "application"
@@ -18600,7 +18600,7 @@
             ],
             "verdict": "B, D, E, F."
           },
-          "takeaway": "Enoxaparin usually needs no routine INR or aPTT; teaching focuses on bleeding signs, avoiding NSAIDs and supplements that add bleeding risk, and platelet checks.",
+          "takeaway": "Enoxaparin usually needs no routine INR or aPTT; teaching focuses on bleeding signs, avoiding NSAIDs and supplements that add bleeding risk, and platelet checks. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Sort each statement by which anticoagulant it belongs to. INR checks and vitamin K diet rules belong to warfarin, not enoxaparin.",
           "tags": [
             "application"
@@ -18729,7 +18729,7 @@
             ],
             "verdict": "D. Apply firm pressure to the site"
           },
-          "takeaway": "After a bone marrow aspiration, bleeding is the priority. A growing spot on the dressing means active bleeding: apply firm pressure first.",
+          "takeaway": "After a bone marrow aspiration, bleeding is the priority. A growing spot on the dressing means active bleeding: apply firm pressure first. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Spot the active problem (the spot is growing) and choose the action that stops it now.",
           "tags": [
             "application"
@@ -19153,7 +19153,7 @@
             ],
             "verdict": "B. Report the platelet drop to the provider promptly"
           },
-          "takeaway": "During heparin therapy, the nurse watches the platelet count as well as the aPTT. A large drop from baseline is reported promptly, even when the aPTT is therapeutic.",
+          "takeaway": "During heparin therapy, the nurse watches the platelet count as well as the aPTT. A large drop from baseline is reported promptly, even when the aPTT is therapeutic. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Two labs are given. Decide which one is the problem: the aPTT is in range, the platelets have fallen by more than half.",
           "tags": [
             "application"
@@ -19278,7 +19278,7 @@
             ],
             "verdict": "A. New vitamin K intake is reducing warfarin's effect"
           },
-          "takeaway": "A sudden increase in vitamin K lowers warfarin's effect and the INR. Teach consistent vitamin K intake, not avoidance, and report the change to the provider.",
+          "takeaway": "A sudden increase in vitamin K lowers warfarin's effect and the INR. Teach consistent vitamin K intake, not avoidance, and report the change to the provider. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Link the new habit to how warfarin works: more vitamin K means more clotting factors, which means a lower INR.",
           "tags": [
             "application"
@@ -19330,7 +19330,7 @@
             ],
             "verdict": "B. Hold the warfarin dose and notify the provider"
           },
-          "takeaway": "Melena plus an INR above goal on warfarin means active bleeding: hold the dose and notify the provider. Teaching and further testing come later.",
+          "takeaway": "Melena plus an INR above goal on warfarin means active bleeding: hold the dose and notify the provider. Teaching and further testing come later. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Find the active problem first. Black stools and lightheadedness show the patient is bleeding now, so the action must stop more anticoagulant and get help.",
           "tags": [
             "application"
@@ -19382,7 +19382,7 @@
             ],
             "verdict": "A. Report the findings as a possible infection"
           },
-          "takeaway": "In older adults the WBC count may not rise with infection. New confusion, a temperature rise and focal lung findings are reported even with a normal WBC.",
+          "takeaway": "In older adults the WBC count may not rise with infection. New confusion, a temperature rise and focal lung findings are reported even with a normal WBC. Normal range is WBC 5,000 to 10,000/mm³.",
           "strategy": "Weigh the cluster of cues against the one normal lab: the WBC is the unreliable piece in an older adult.",
           "tags": [
             "application"
@@ -19455,7 +19455,7 @@
             ],
             "verdict": "A, B, C, E."
           },
-          "takeaway": "B12 deficiency anemia shows as fatigue with a smooth beefy red tongue, tingling from nerve damage and a high MCV. A vegan diet without supplements is a common cause.",
+          "takeaway": "B12 deficiency anemia shows as fatigue with a smooth beefy red tongue, tingling from nerve damage and a high MCV. A vegan diet without supplements is a common cause. Normal range is MCV 80 to 100 fL.",
           "strategy": "Look for the three things that set B12 apart from other anemias: the diet, the nerve signs and the large cells.",
           "tags": [
             "application"
@@ -19660,7 +19660,7 @@
             ],
             "verdict": "A, B, C, D, G."
           },
-          "takeaway": "Benzene from gasoline, industrial emissions and cigarette smoke disrupts the marrow. Low counts in more than one cell line in an exposed worker are followed up, along with the exposures themselves.",
+          "takeaway": "Benzene from gasoline, industrial emissions and cigarette smoke disrupts the marrow. Low counts in more than one cell line in an exposed worker are followed up, along with the exposures themselves. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Highlight both the exposures and the findings that show the marrow is affected; leave out details unrelated to blood.",
           "tags": [
             "application"
@@ -19767,7 +19767,7 @@
               "rationale": "Inspection for petechiae, bruising and gum bleeding is a key part of assessing a patient with low platelets."
             }
           ],
-          "takeaway": "With a suspected hematologic problem, examine gently, do not palpate the spleen, and hold pressure on puncture sites until bleeding stops.",
+          "takeaway": "With a suspected hematologic problem, examine gently, do not palpate the spleen, and hold pressure on puncture sites until bleeding stops. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "For each action ask: could it cause bleeding or rupture in a patient with low platelets and an enlarged spleen?",
           "tags": [
             "application"
@@ -19920,7 +19920,7 @@
             ],
             "verdict": "B, D, E."
           },
-          "takeaway": "The liver makes many plasma proteins and clotting factors. In liver failure, expect bruising, mucosal bleeding and a prolonged INR.",
+          "takeaway": "The liver makes many plasma proteins and clotting factors. In liver failure, expect bruising, mucosal bleeding and a prolonged INR. Normal range is INR 0.8 to 1.1.",
           "strategy": "Start from what the liver makes: clotting factors. Every correct finding is a result of having too few of them.",
           "tags": [
             "application"
@@ -20024,7 +20024,7 @@
             ],
             "verdict": "B. Chest pressure while walking to the bathroom"
           },
-          "takeaway": "With severe anemia, pallor, fatigue and cold intolerance are expected; chest pain or pressure means the heart is short of oxygen and is escalated right away.",
+          "takeaway": "With severe anemia, pallor, fatigue and cold intolerance are expected; chest pain or pressure means the heart is short of oxygen and is escalated right away. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Every option fits anemia, so ask which one threatens an organ. Chest pressure signals the heart is starved of oxygen.",
           "tags": [
             "application"
@@ -20090,7 +20090,7 @@
             ],
             "verdict": "B, D, E."
           },
-          "takeaway": "Ask about home, work and hobby exposures: lead from old paint impairs hemoglobin production, and benzene from gasoline, industry and cigarette smoke harms the marrow.",
+          "takeaway": "Ask about home, work and hobby exposures: lead from old paint impairs hemoglobin production, and benzene from gasoline, industry and cigarette smoke harms the marrow. Normal range is WBC 5,000 to 10,000/mm³.",
           "strategy": "Match each history detail to a known blood toxin: lead or benzene. Anything that is not a source of either is not the answer.",
           "tags": [
             "application"
@@ -20143,7 +20143,7 @@
             ],
             "verdict": "C. Give the prescribed acetaminophen and apply an ice pack"
           },
-          "takeaway": "After a bone marrow biopsy in a patient with low platelets, avoid NSAIDs and aspirin, keep the pressure dressing on, use ice and a non platelet drug for pain, and watch for a growing stain.",
+          "takeaway": "After a bone marrow biopsy in a patient with low platelets, avoid NSAIDs and aspirin, keep the pressure dressing on, use ice and a non platelet drug for pain, and watch for a growing stain. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Two cues decide it: the low platelet count rules out the NSAID, and the unchanged spot with normal vital signs means there is nothing new to report.",
           "tags": [
             "application"
@@ -20196,7 +20196,7 @@
             ],
             "verdict": "A. Stop the heparin infusion"
           },
-          "takeaway": "An aPTT far above target with new bleeding means stop the heparin first, then notify the provider, who may order protamine. Pressure and rechecks come after.",
+          "takeaway": "An aPTT far above target with new bleeding means stop the heparin first, then notify the provider, who may order protamine. Pressure and rechecks come after. Normal range is aPTT 30 to 40 seconds (heparin goal about 1.5 to 2.5 times control).",
           "strategy": "Every option is reasonable, so ask which one stops the harm at its source. The vital signs are normal, so this is not yet a resuscitation; removing the drug is.",
           "tags": [
             "application"
@@ -20249,7 +20249,7 @@
             ],
             "verdict": "A. Heart rate 118/min at rest and dizziness when standing"
           },
-          "takeaway": "In anemia, pallor, fatigue, pica and dark stools on oral iron are expected. A fast resting heart rate with orthostatic dizziness means compensation is failing and needs follow up now.",
+          "takeaway": "In anemia, pallor, fatigue, pica and dark stools on oral iron are expected. A fast resting heart rate with orthostatic dizziness means compensation is failing and needs follow up now. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Three options are classic findings of iron deficiency or its treatment. The decision is which one shows the body is decompensating; a trap is the dark stool, which is expected on iron.",
           "tags": [
             "application"
@@ -20355,7 +20355,7 @@
             ],
             "verdict": "A. Low albumin lowers the pull that holds fluid in vessels"
           },
-          "takeaway": "Albumin is the main plasma protein holding fluid in the vessels by oncotic pressure. Low albumin, as in liver disease or malnutrition, causes edema.",
+          "takeaway": "Albumin is the main plasma protein holding fluid in the vessels by oncotic pressure. Low albumin, as in liver disease or malnutrition, causes edema. Normal range is albumin 3.5 to 5.0 g/dL.",
           "strategy": "Link the abnormal lab to its job. Albumin holds water in the vessels, so low albumin lets it escape.",
           "tags": [
             "application"
@@ -20459,7 +20459,7 @@
               ]
             }
           ],
-          "takeaway": "Warfarin blocks vitamin K dependent factors 2, 7, 9 and 10. A high INR without bleeding: hold warfarin, notify, and expect oral vitamin K if ordered. Protamine is for heparin.",
+          "takeaway": "Warfarin blocks vitamin K dependent factors 2, 7, 9 and 10. A high INR without bleeding: hold warfarin, notify, and expect oral vitamin K if ordered. Protamine is for heparin. Normal range is INR 0.8 to 1.1 (usual warfarin goal 2 to 3).",
           "strategy": "Tie the antidote to the mechanism: warfarin blocks vitamin K, so vitamin K reverses it.",
           "tags": [
             "application"
@@ -20583,7 +20583,7 @@
             ],
             "verdict": "B. “Yes, your marrow is making new red cells faster.”"
           },
-          "takeaway": "Reticulocytes are young red cells. A rising count within days of starting iron, B12 or folate shows the marrow is responding; hemoglobin rises later.",
+          "takeaway": "Reticulocytes are young red cells. A rising count within days of starting iron, B12 or folate shows the marrow is responding; hemoglobin rises later. Normal range is reticulocytes 0.5% to 2%.",
           "strategy": "Know which lab moves first: the reticulocyte count, then hemoglobin.",
           "tags": [
             "application"
@@ -20636,7 +20636,7 @@
             ],
             "verdict": "D. A patient with a platelet count of 18,000/mm³ who reports a new severe headache and has vomited once"
           },
-          "takeaway": "Very low platelets plus a new headache: think brain bleed.",
+          "takeaway": "Very low platelets plus a new headache: think brain bleed. Normal range is platelets 150,000 to 400,000/mm³.",
           "strategy": "Choose the unexpected, acute finding over the expected or borderline one.",
           "tags": [
             "application"
@@ -20767,7 +20767,7 @@
             ],
             "verdict": "A, D, E, F."
           },
-          "takeaway": "Anemia: fast heart, flow murmur, exertional dyspnea, pallor. Not cyanosis.",
+          "takeaway": "Anemia: fast heart, flow murmur, exertional dyspnea, pallor. Not cyanosis. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Ask whether each finding comes from too little oxygen carrying capacity or from too little oxygen in the lungs.",
           "tags": [
             "application",
@@ -20905,7 +20905,7 @@
             ],
             "verdict": "C. Too little vitamin K for clotting factor production"
           },
-          "takeaway": "NPO plus antibiotics plus a long PT with normal platelets: think vitamin K.",
+          "takeaway": "NPO plus antibiotics plus a long PT with normal platelets: think vitamin K. Normal range is PT 11 to 12.5 seconds.",
           "strategy": "Use the normal values to rule out the tempting answers.",
           "tags": [
             "application",
@@ -21018,7 +21018,7 @@
             ],
             "verdict": "A. “Now that my blood count is normal, I can switch to B12 from my diet.”"
           },
-          "takeaway": "Pernicious anemia means no intrinsic factor: B12 injections for life, even when the blood count is normal.",
+          "takeaway": "Pernicious anemia means no intrinsic factor: B12 injections for life, even when the blood count is normal. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Ask why the B12 was low in the first place. If the gut cannot absorb it, diet cannot replace it.",
           "tags": [
             "application",
@@ -21152,7 +21152,7 @@
             ],
             "verdict": "B. Blood pressure of 178/102 mm Hg with a new headache"
           },
-          "takeaway": "Epoetin works by making more red cells, so watch for high blood pressure and clots, and report a hemoglobin that rises too high or too fast.",
+          "takeaway": "Epoetin works by making more red cells, so watch for high blood pressure and clots, and report a hemoglobin that rises too high or too fast. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Ask what more red cells do to the blood and the pressure. The danger of this drug is too much effect, not too little.",
           "tags": [
             "application",
@@ -21328,7 +21328,7 @@
           "topic": "Connect lab tests with clinical purposes",
           "difficulty": "difficult",
           "stem": "A 72 year old patient takes ibuprofen 800 mg three times daily and aspirin 81 mg daily for arthritis and heart protection, and is admitted with two weeks of fatigue, shortness of breath on exertion and black stools. Laboratory results return: hemoglobin 7.2 g/dL, mean corpuscular volume 72 fL, ferritin low, platelets 260,000/mm³. Complete the statement.",
-          "takeaway": "Small cells plus melena: iron lost through the gut.",
+          "takeaway": "Small cells plus melena: iron lost through the gut. Normal range is MCV 80 to 100 fL.",
           "strategy": "In an adult, iron deficiency means find the bleeding.",
           "tags": [
             "case-study"
@@ -21476,7 +21476,7 @@
             ],
             "verdict": "B. Ongoing blood loss with reduced oxygen delivery"
           },
-          "takeaway": "Compensating for blood loss: circulation comes first.",
+          "takeaway": "Compensating for blood loss: circulation comes first. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Pick the problem that threatens perfusion now.",
           "tags": [
             "case-study"
@@ -21555,7 +21555,7 @@
             ],
             "verdict": "B, C, E, F."
           },
-          "takeaway": "Find and stop the bleeding, prepare blood, prevent falls.",
+          "takeaway": "Find and stop the bleeding, prepare blood, prevent falls. Normal range is hemoglobin about 12 to 18 g/dL.",
           "strategy": "Choose actions that address the cause and the risk now.",
           "tags": [
             "case-study"

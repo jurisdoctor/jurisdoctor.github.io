@@ -3890,7 +3890,7 @@
             "r6": "Supported by the data"
           },
           "scoring": "0/1",
-          "takeaway": "Before any restraint, the nurse checks pain, toileting, hunger, thirst, medication effects and the environment, because an unmet need is often the cause of the behavior.",
+          "takeaway": "Before any restraint, the nurse checks pain, toileting, hunger, thirst, medication effects and the environment, because an unmet need is often the cause of the behavior. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Influenza aches make pain a likely suspect, but his own rating rules it out. The sodium level is the cue that makes thirst more than a guess.",
           "elimination": {
             "strategies": [
@@ -3954,7 +3954,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "When a patient's condition changes, the nurse reassesses fall risk, and an admission score of low risk no longer applies once confusion and a hypnotic appear.",
+          "takeaway": "When a patient's condition changes, the nurse reassesses fall risk, and an admission score of low risk no longer applies once confusion and a hypnotic appear. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The tug at the IV tape is the most concrete new behavior, so the line looks urgent. Ask which harm is most likely and most serious in the next few hours: he has twice tried to stand.",
           "elimination": {
             "strategies": [
@@ -4042,7 +4042,7 @@
             "F",
             "G"
           ],
-          "takeaway": "Restraint alternatives target the causes of behavior, such as toileting, thirst and disorientation, and add observation tools that keep the patient free to move.",
+          "takeaway": "Restraint alternatives target the causes of behavior, such as toileting, thirst and disorientation, and add observation tools that keep the patient free to move. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Four side rails and a second sleep dose sound protective, but both restrict movement. Pick the measures that meet a need or bring help quickly while leaving him free.",
           "elimination": {
             "strategies": [
@@ -4197,7 +4197,7 @@
             "r6": "Plan is working"
           },
           "scoring": "0/1",
-          "takeaway": "A post fall huddle asks which interventions worked and what needs to change, and both added restriction and added sedation are changes to undo.",
+          "takeaway": "A post fall huddle asks which interventions worked and what needs to change, and both added restriction and added sedation are changes to undo. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Bed rest after a fall looks like a cautious success because he has not fallen again. Immobility worsens weakness, so a plan that keeps him in bed needs to change.",
           "elimination": {
             "strategies": [
@@ -5234,7 +5234,7 @@
             "r6": "Not tolerating activity"
           },
           "scoring": "0/1",
-          "takeaway": "Activity tolerance is judged by heart rate, breathing, oxygenation, dyspnea, fatigue, pain, dizziness, and how quickly the patient recovers afterward.",
+          "takeaway": "Activity tolerance is judged by heart rate, breathing, oxygenation, dyspnea, fatigue, pain, dizziness, and how quickly the patient recovers afterward. Normal range is SpO2 95% to 100%.",
           "strategy": "A higher heart rate at the end of the walk looks like intolerance. The deciding cue is recovery: a rate that returns toward baseline is tolerance, and one still high after 10 minutes is not.",
           "elimination": {
             "strategies": [
@@ -6249,7 +6249,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "Immobility decreases lung expansion, weakens the cough and lets secretions collect, leading to atelectasis and pneumonia; upright positioning and coughing and deep breathing reverse it.",
+          "takeaway": "Immobility decreases lung expansion, weakens the cough and lets secretions collect, leading to atelectasis and pneumonia; upright positioning and coughing and deep breathing reverse it. Normal range is SpO2 95% to 100%.",
           "strategy": "The compression devices are a correct immobility measure, which makes them tempting. Match each action to the problem in front of you: his findings are respiratory.",
           "elimination": {
             "strategies": [
@@ -6480,7 +6480,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Prone positioning is first line therapy for critically ill patients with severe acute respiratory distress syndrome, such as from COVID 19.",
+          "takeaway": "Prone positioning is first line therapy for critically ill patients with severe acute respiratory distress syndrome, such as from COVID 19. Normal range is SpO2 95% to 100%.",
           "strategy": "High Fowler's tempts because sitting up helps most patients breathe. The cues are critical illness, a ventilator and severe distress syndrome, which call for prone.",
           "elimination": {
             "strategies": [
@@ -6619,7 +6619,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "After repositioning, reassess alignment, comfort, pressure areas, skin, tubes and lines, and breathing; check the equipment before changing treatment.",
+          "takeaway": "After repositioning, reassess alignment, comfort, pressure areas, skin, tubes and lines, and breathing; check the equipment before changing treatment. Normal range is SpO2 95% to 100%.",
           "strategy": "Increasing the oxygen feels like the safest response to a falling saturation. Check the equipment first, because the stem shows tubing pinned under his shoulder.",
           "elimination": {
             "strategies": [
@@ -6677,7 +6677,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Evaluate respiratory interventions by the original cues: breath sounds in the bases, cough strength, and oxygenation without added support.",
+          "takeaway": "Evaluate respiratory interventions by the original cues: breath sounds in the bases, cough strength, and oxygenation without added support. Normal range is SpO2 95% to 100%.",
           "strategy": "The 96% on oxygen looks like success. Compare with the baseline, which was on room air with diminished bases; the added oxygen hides the unchanged lungs.",
           "elimination": {
             "strategies": [
@@ -7121,7 +7121,7 @@
             "B",
             "D"
           ],
-          "takeaway": "Clot prevention is fitted to the patient: hydration only as appropriate and activity only as allowed, with leg exercises available when both are limited.",
+          "takeaway": "Clot prevention is fitted to the patient: hydration only as appropriate and activity only as allowed, with leg exercises available when both are limited. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Fluids are a standard clot prevention step, so they look right. The low sodium and fluid restriction rule them out, and the bed rest rules out dangling and walking, which leaves leg exercises and the compression device.",
           "elimination": {
             "strategies": [
@@ -7370,7 +7370,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Prone positioning is first line therapy for severe ARDS to improve oxygenation; reassess oxygenation, skin, tubes and lines after any repositioning.",
+          "takeaway": "Prone positioning is first line therapy for severe ARDS to improve oxygenation; reassess oxygenation, skin, tubes and lines after any repositioning. Normal range is SpO2 95% to 100%.",
           "strategy": "Every option is a legitimate check after proning. The question asks what shows the purpose is met.",
           "elimination": {
             "strategies": [
@@ -7600,7 +7600,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "A warm, red, swollen calf after immobility suggests DVT: rest the leg, notify the provider, never massage, and watch for signs of pulmonary embolism.",
+          "takeaway": "A warm, red, swollen calf after immobility suggests DVT: rest the leg, notify the provider, never massage, and watch for signs of pulmonary embolism. Normal range is SpO2 95% to 100%.",
           "strategy": "Walking prevents DVT, which makes it tempting. Once a clot is suspected, movement and massage risk embolism.",
           "elimination": {
             "strategies": [
@@ -7856,7 +7856,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Fever and a high white blood cell count show infection; the system with the worsening airway or breathing findings sets the priority.",
+          "takeaway": "Fever and a high white blood cell count show infection; the system with the worsening airway or breathing findings sets the priority. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "The cloudy urine makes a urinary infection a strong fit for the fever and white count. The breathlessness and louder crackles are the cues that place the infection in the lungs.",
           "elimination": {
             "strategies": [
@@ -7944,7 +7944,7 @@
             "E",
             "F"
           ],
-          "takeaway": "Preventing further immobility complications means turning, sitting upright, coughing and deep breathing, and off loading pressure sites, never resting flat or rubbing damaged skin.",
+          "takeaway": "Preventing further immobility complications means turning, sitting upright, coughing and deep breathing, and off loading pressure sites, never resting flat or rubbing damaged skin. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "Lying flat to rest and limiting fluids both sound gentle for a sick patient. Each one makes her lungs worse, which rules them out.",
           "elimination": {
             "strategies": [
@@ -8098,7 +8098,7 @@
             "r6": "Tolerating activity"
           },
           "scoring": "0/1",
-          "takeaway": "Activity tolerance is judged by heart rate, breathing, oxygenation, fatigue, pain and dizziness, and above all by how quickly each recovers with rest.",
+          "takeaway": "Activity tolerance is judged by heart rate, breathing, oxygenation, fatigue, pain and dizziness, and above all by how quickly each recovers with rest. Normal range is SpO2 95% to 100%.",
           "strategy": "A heart rate of 104 looks like intolerance. Judge recovery: the rate settled within minutes, while the oxygen saturation did not.",
           "elimination": {
             "strategies": [
@@ -8812,7 +8812,7 @@
             "r5": "Pulls water out of cells"
           },
           "scoring": "0/1",
-          "takeaway": "Hypertonic fluid pulls water out of cells, hypotonic fluid pushes it in, and isotonic fluid stays mostly outside the cells.",
+          "takeaway": "Hypertonic fluid pulls water out of cells, hypotonic fluid pushes it in, and isotonic fluid stays mostly outside the cells. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Judge the dextrose bags by what remains after the dextrose is metabolized, not by the label on the bag.",
           "elimination": {
             "strategies": [
@@ -8926,7 +8926,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Glucose enters cells by facilitated diffusion, and insulin is the helper that gets it across the membrane.",
+          "takeaway": "Glucose enters cells by facilitated diffusion, and insulin is the helper that gets it across the membrane. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The steep gradient makes plain diffusion tempting. What tips it is that glucose needs help crossing the membrane, and insulin is that help.",
           "elimination": {
             "strategies": [
@@ -8983,7 +8983,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Hypotonic fluid pushes water into cells, so it worsens the brain swelling of severe hyponatremia; question it before it runs.",
+          "takeaway": "Hypotonic fluid pushes water into cells, so it worsens the brain swelling of severe hyponatremia; question it before it runs. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Reassessing and slowing the rate both feel careful. Each still delivers a fluid that moves water into her swollen brain cells, so only clarifying first protects her.",
           "elimination": {
             "strategies": [
@@ -9060,7 +9060,7 @@
             "r5": "Aldosterone"
           },
           "scoring": "0/1",
-          "takeaway": "ADH answers high osmolarity, aldosterone answers low sodium and the renin cascade, and natriuretic peptide answers high volume or pressure.",
+          "takeaway": "ADH answers high osmolarity, aldosterone answers low sodium and the renin cascade, and natriuretic peptide answers high volume or pressure. Normal range is sodium 135 to 145 mEq/L; serum osmolarity 270 to 300 mOsm/L.",
           "strategy": "Match each trigger to its hormone. Renin is a cue for aldosterone, because angiotensin II is what raises aldosterone.",
           "elimination": {
             "strategies": [
@@ -9117,7 +9117,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In SIADH, scant concentrated urine comes from excess ADH holding water, so the fluid restriction stays in place.",
+          "takeaway": "In SIADH, scant concentrated urine comes from excess ADH holding water, so the fluid restriction stays in place. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Dark, scant urine pulls toward dehydration. In SIADH the kidneys are holding water under ADH, so the same urine means the opposite.",
           "elimination": {
             "strategies": [
@@ -9872,7 +9872,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "New confusion in hyponatremia is a cerebral change that comes first, because the brain swells within a rigid skull.",
+          "takeaway": "New confusion in hyponatremia is a cerebral change that comes first, because the brain swells within a rigid skull. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Two patients have abnormal sodium values. What tips it is new versus expected: only one has a mental status change that is new.",
           "elimination": {
             "strategies": [
@@ -9930,7 +9930,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Determine the cause first: hyponatremia with a fluid deficit gets IV saline, while hyponatremia with excess water gets restriction or a vasopressin antagonist.",
+          "takeaway": "Determine the cause first: hyponatremia with a fluid deficit gets IV saline, while hyponatremia with excess water gets restriction or a vasopressin antagonist. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Fluid restriction is the treatment students remember for low sodium. The thready pulse tips it: she is short of fluid, so the fix replaces sodium and volume.",
           "elimination": {
             "strategies": [
@@ -9988,7 +9988,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "When hyponatremia comes with weight gain and a bounding pulse, the problem is excess water: restrict fluids and protect the brain with seizure precautions.",
+          "takeaway": "When hyponatremia comes with weight gain and a bounding pulse, the problem is excess water: restrict fluids and protect the brain with seizure precautions. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Saline with seizure precautions is half right, which makes it tempting. Volume status decides the type of hyponatremia, and his bounding pulse and weight gain rule out adding fluid.",
           "elimination": {
             "strategies": [
@@ -10130,7 +10130,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "Vomiting and diarrhea with a normal sodium is isotonic dehydration: replace with isotonic IV fluid, treat the cause and track orthostatic pressures and urine output.",
+          "takeaway": "Vomiting and diarrhea with a normal sodium is isotonic dehydration: replace with isotonic IV fluid, treat the cause and track orthostatic pressures and urine output. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The normal sodium is the deciding cue: it rules out hypernatremia and makes this an isotonic loss. Restriction and diuretics belong to the opposite problem.",
           "elimination": {
             "strategies": [
@@ -10188,7 +10188,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A vasopressin antagonist treats hyponatremia from water excess; success shows as more urine, falling weight, rising sodium and clearing confusion.",
+          "takeaway": "A vasopressin antagonist treats hyponatremia from water excess; success shows as more urine, falling weight, rising sodium and clearing confusion. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Each wrong option is a change in the wrong direction. Ask what removing extra water would do to urine, weight, sodium and the brain.",
           "elimination": {
             "strategies": [
@@ -10245,7 +10245,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Hypernatremia comes from sodium gain or water loss, such as hyperaldosteronism, excess sodium intake, fever and dehydration; SIADH, heart failure and free water dilute sodium instead.",
+          "takeaway": "Hypernatremia comes from sodium gain or water loss, such as hyperaldosteronism, excess sodium intake, fever and dehydration; SIADH, heart failure and free water dilute sodium instead. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Every patient has a change in sodium balance, so the question is direction. Ask whether each condition adds sodium or adds water; heart failure tempts because it retains both.",
           "elimination": {
             "strategies": [
@@ -10303,7 +10303,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Hypernatremia is corrected gradually; a fast drop with new headache or drowsiness signals cerebral edema, so stop the hypotonic fluid and report.",
+          "takeaway": "Hypernatremia is corrected gradually; a fast drop with new headache or drowsiness signals cerebral edema, so stop the hypotonic fluid and report. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "A sodium back in range invites the conclusion that treatment worked. The new neurologic signs tip it: the correction was too fast.",
           "elimination": {
             "strategies": [
@@ -10361,7 +10361,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Hypernatremia with low blood pressure and scant urine gets isotonic saline first to restore volume; free water and gradual sodium correction follow once he is stable.",
+          "takeaway": "Hypernatremia with low blood pressure and scant urine gets isotonic saline first to restore volume; free water and gradual sodium correction follow once he is stable. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "D5W tempts because free water is the goal in hypernatremia. The blood pressure of 80/46 mm Hg tips it: restore circulation first with a fluid that stays in the vessels.",
           "elimination": {
             "strategies": [
@@ -10463,7 +10463,7 @@
           ],
           "scoring": "+/-",
           "format": "+/-",
-          "takeaway": "In an older adult, weak thirst and poor intake lead to hypernatremia, which shows as agitation, confusion, twitching and dry mucosa.",
+          "takeaway": "In an older adult, weak thirst and poor intake lead to hypernatremia, which shows as agitation, confusion, twitching and dry mucosa. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The normal temperature and clear lungs are true findings but do not support the problem. Keep the cues that show water loss and increased excitability.",
           "elimination": {
             "strategies": [
@@ -10693,7 +10693,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Normal ABG values are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg and HCO3 22 to 26 mEq/L, and a value on the boundary is still normal.",
+          "takeaway": "Normal ABG values are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg and HCO3 22 to 26 mEq/L, and a value on the boundary is still normal. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Boundary values tempt students to flag the normal results. Only one panel crosses a limit: a pH below 7.35 with a PaCO2 above 45 mm Hg.",
           "elimination": {
             "strategies": [
@@ -10750,7 +10750,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Chemical buffers act in seconds, the lungs in minutes and the kidneys over hours to days, though the kidneys are the most powerful.",
+          "takeaway": "Chemical buffers act in seconds, the lungs in minutes and the kidneys over hours to days, though the kidneys are the most powerful. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Faster breathing is the response students picture first, but it is minutes away. The words first seconds point to the chemical buffers.",
           "elimination": {
             "strategies": [
@@ -10834,7 +10834,7 @@
             "r6": "Partially compensated"
           },
           "scoring": "0/1",
-          "takeaway": "Uncompensated: the other system is normal. Partial: both systems abnormal and the pH still abnormal. Full: both abnormal but the pH back to normal.",
+          "takeaway": "Uncompensated: the other system is normal. Partial: both systems abnormal and the pH still abnormal. Full: both abnormal but the pH back to normal. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A normal pH tempts students to call the gas normal. When the pH is normal, look at PaCO2 and HCO3 before deciding; two abnormal values with a normal pH is full compensation.",
           "elimination": {
             "strategies": [
@@ -10895,7 +10895,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "When the problem is metabolic, the lungs compensate within minutes; in metabolic acidosis the patient breathes faster and deeper to blow off CO2.",
+          "takeaway": "When the problem is metabolic, the lungs compensate within minutes; in metabolic acidosis the patient breathes faster and deeper to blow off CO2. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The rapid breathing tempts students to call this a respiratory problem. Match the pH to the value that moves with it: a low HCO3 with a low pH is metabolic.",
           "elimination": {
             "strategies": [
@@ -10952,7 +10952,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "The kidneys compensate for respiratory problems and are the most powerful regulator, but they take 24 to 48 hours to fully respond.",
+          "takeaway": "The kidneys compensate for respiratory problems and are the most powerful regulator, but they take 24 to 48 hours to fully respond. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The normal HCO3 tempts students to say the kidneys are not involved in respiratory problems. The time since the injury is what explains it.",
           "elimination": {
             "strategies": [
@@ -11010,7 +11010,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "The kidneys correct acidosis by reabsorbing bicarbonate and trapping hydrogen ions in the urine; rising HCO3 over days is renal compensation for respiratory acidosis.",
+          "takeaway": "The kidneys correct acidosis by reabsorbing bicarbonate and trapping hydrogen ions in the urine; rising HCO3 over days is renal compensation for respiratory acidosis. Normal range is HCO3 22 to 26 mEq/L.",
           "strategy": "A rising respiratory rate looks like the body fighting back, but it is the wrong system. Kidney compensation shows up as HCO3 moving in the direction that offsets the problem.",
           "elimination": {
             "strategies": [
@@ -11068,7 +11068,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A normal pH can reflect a fully compensated disorder; connect the ABG to the patient's history to name the primary problem.",
+          "takeaway": "A normal pH can reflect a fully compensated disorder; connect the ABG to the patient's history to name the primary problem. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The normal pH and her comfortable breathing pull toward a normal gas. The history of chronic lung disease tells the nurse which abnormal value came first.",
           "elimination": {
             "strategies": [
@@ -11139,7 +11139,7 @@
             "C"
           ],
           "scoring": "0/1",
-          "takeaway": "Interpret an ABG in order: pH, then PaCO2 and HCO3, then which one explains the pH, then compensation, then the patient.",
+          "takeaway": "Interpret an ABG in order: pH, then PaCO2 and HCO3, then which one explains the pH, then compensation, then the patient. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Students often jump to compensation before naming the cause. Compensation can only be judged once the nurse knows which system started the problem.",
           "elimination": {
             "strategies": [
@@ -11196,7 +11196,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Partial compensation means the pH is still abnormal while both PaCO2 and HCO3 are abnormal.",
+          "takeaway": "Partial compensation means the pH is still abnormal while both PaCO2 and HCO3 are abnormal. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Students who spot the low HCO3 often stop there and choose uncompensated. Check the other system before naming the level of compensation.",
           "elimination": {
             "strategies": [
@@ -11254,7 +11254,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Respiratory opposite: pH down with PaCO2 up is respiratory acidosis; a normal HCO3 means no compensation yet.",
+          "takeaway": "Respiratory opposite: pH down with PaCO2 up is respiratory acidosis; a normal HCO3 means no compensation yet. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "His fast breathing tempts students toward alkalosis. A narrowed airway moves little air with each breath, so the PaCO2 climbs even at 26 breaths per minute; read the gas, not the rate.",
           "elimination": {
             "strategies": [
@@ -11312,7 +11312,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "For acid base, read pH, PaCO2 and HCO3; PaO2 and SaO2 answer a separate question: is the patient oxygenating?",
+          "takeaway": "For acid base, read pH, PaCO2 and HCO3; PaO2 and SaO2 answer a separate question: is the patient oxygenating?. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L; PaO2 80 to 100 mm Hg.",
           "strategy": "Students who see a normal pH, PaCO2 and HCO3 stop and call the gas normal. The last two values answer a different question.",
           "elimination": {
             "strategies": [
@@ -11449,7 +11449,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Repeat ABGs show whether treatment worked; resolution means pH and PaCO2 back in range, not just better or overcorrected.",
+          "takeaway": "Repeat ABGs show whether treatment worked; resolution means pH and PaCO2 back in range, not just better or overcorrected. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "An improved result tempts students who read better as resolved. Compare each value with normal, a pH of 7.35 to 7.45 and a PaCO2 of 35 to 45 mm Hg, not with the arrival result.",
           "elimination": {
             "strategies": [
@@ -11507,7 +11507,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Pairing pH up with PaCO2 down is respiratory alkalosis; when a treatment such as mechanical ventilation is the cause, stop or adjust it.",
+          "takeaway": "Pairing pH up with PaCO2 down is respiratory alkalosis; when a treatment such as mechanical ventilation is the cause, stop or adjust it. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Potassium replacement is linked to alkalosis and tempts students who remember the shift. Treating the cause comes before chasing a value that is not given.",
           "elimination": {
             "strategies": [
@@ -11564,7 +11564,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Acidosis depresses the brain, nerves and muscles, causing lethargy, flaccid weakness and low reflexes; alkalosis overexcites them, causing cramps, tingling, tetany and brisk reflexes.",
+          "takeaway": "Acidosis depresses the brain, nerves and muscles, causing lethargy, flaccid weakness and low reflexes; alkalosis overexcites them, causing cramps, tingling, tetany and brisk reflexes. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Three options describe overexcitement, which tempts students who remember only that acid base problems cause muscle symptoms. Name the imbalance from the pH first; below 7.35, everything slows down.",
           "elimination": {
             "strategies": [
@@ -11622,7 +11622,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Alkalosis overexcites nerves and muscles: tingling, dizziness, Trousseau and Chvostek signs, brisk reflexes and a faster heart rate; the problem that led to it is not one of its effects.",
+          "takeaway": "Alkalosis overexcites nerves and muscles: tingling, dizziness, Trousseau and Chvostek signs, brisk reflexes and a faster heart rate; the problem that led to it is not one of its effects. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The heartburn is the most familiar complaint and is a true finding. Ask whether each finding is caused by the high pH or is the reason the patient took the base.",
           "elimination": {
             "strategies": [
@@ -11706,7 +11706,7 @@
             "r6": "Respiratory acidosis"
           },
           "scoring": "0/1",
-          "takeaway": "Starvation and dehydration add acid or lose base; obstruction and poor chest expansion retain CO2; high altitude and early lung problems blow it off.",
+          "takeaway": "Starvation and dehydration add acid or lose base; obstruction and poor chest expansion retain CO2; high altitude and early lung problems blow it off. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A lung problem does not always mean acidosis. Early in an acute pulmonary problem the patient breathes fast, which lowers PaCO2.",
           "elimination": {
             "strategies": [
@@ -11821,7 +11821,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In acidosis, hydrogen ions move into cells and potassium moves out, causing hyperkalemia; assess the cardiovascular system first.",
+          "takeaway": "In acidosis, hydrogen ions move into cells and potassium moves out, causing hyperkalemia; assess the cardiovascular system first. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Confusion is the most noticeable finding and tempts students to start with the brain. The potassium makes the heart the life threat.",
           "elimination": {
             "strategies": [
@@ -11879,7 +11879,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In alkalosis, potassium shifts into cells, causing hypokalemia and a higher risk of digoxin toxicity.",
+          "takeaway": "In alkalosis, potassium shifts into cells, causing hypokalemia and a higher risk of digoxin toxicity. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The antacid looks gentle and the recheck looks cautious. Both miss that low potassium raises the risk of digoxin toxicity and his findings already fit it.",
           "elimination": {
             "strategies": [
@@ -11941,7 +11941,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In acidosis, H+ moves into cells and K+ moves out to keep cells electrically neutral, producing a relative hyperkalemia.",
+          "takeaway": "In acidosis, H+ moves into cells and K+ moves out to keep cells electrically neutral, producing a relative hyperkalemia. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Organ based explanations sound plausible. The shift is about electrical neutrality across the cell membrane: hydrogen in, potassium out.",
           "elimination": {
             "strategies": [
@@ -11998,7 +11998,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Identify the type of acidosis before treating; IV bicarbonate is for metabolic acidosis with pH below 7.2, while respiratory acidosis needs better ventilation.",
+          "takeaway": "Identify the type of acidosis before treating; IV bicarbonate is for metabolic acidosis with pH below 7.2, while respiratory acidosis needs better ventilation. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The lowest pH is the emotional pull. Bicarbonate fixes a base deficit; it does not remove the carbon dioxide behind respiratory acidosis.",
           "elimination": {
             "strategies": [
@@ -12092,7 +12092,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "Acidosis depresses the heart, brain and muscles: bradycardia, hypotension, tall T waves and wide QRS, lethargy, weakness and hyporeflexia.",
+          "takeaway": "Acidosis depresses the heart, brain and muscles: bradycardia, hypotension, tall T waves and wide QRS, lethargy, weakness and hyporeflexia. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Itching and the fistula belong to kidney failure, not to the acidosis. The cardiac changes are where the risk to life lies, so start there.",
           "elimination": {
             "strategies": [
@@ -12150,7 +12150,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Respiratory acidosis is treated by improving ventilation: upright positioning, coughing and deep breathing, bronchodilators, mucolytics and oxygen; bicarbonate and rebreathing do not fit.",
+          "takeaway": "Respiratory acidosis is treated by improving ventilation: upright positioning, coughing and deep breathing, bronchodilators, mucolytics and oxygen; bicarbonate and rebreathing do not fit. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Bicarbonate tempts because it raises a low pH. Name the source first: a high PaCO2 means the lungs are the problem, so choose the action that helps her move air.",
           "elimination": {
             "strategies": [
@@ -12208,7 +12208,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Acidosis is a sign, not a disease; when an opioid is depressing breathing, stop the cause and support ventilation first.",
+          "takeaway": "Acidosis is a sign, not a disease; when an opioid is depressing breathing, stop the cause and support ventilation first. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Calling the provider feels safe and responsible. The nurse has an action within reach that treats the cause right now.",
           "elimination": {
             "strategies": [
@@ -12266,7 +12266,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "For anxiety driven respiratory alkalosis, the nurse stays with the patient, gives calm reassurance and coaches slower breathing so carbon dioxide can build back up.",
+          "takeaway": "For anxiety driven respiratory alkalosis, the nurse stays with the patient, gives calm reassurance and coaches slower breathing so carbon dioxide can build back up. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Deep breathing sounds like standard respiratory care, which makes it tempting. She is losing too much carbon dioxide already, so the right action slows her breathing rather than deepening it.",
           "elimination": {
             "strategies": [
@@ -12325,7 +12325,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "In alkalosis, stop or adjust the causative treatment and prevent further loss of H+, K+, Ca2+ and Cl.",
+          "takeaway": "In alkalosis, stop or adjust the causative treatment and prevent further loss of H+, K+, Ca2+ and Cl. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A running order feels binding. The nurse questions any treatment that would worsen a result the nurse can already see.",
           "elimination": {
             "strategies": [
@@ -12462,7 +12462,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "Metabolic acidosis from DKA is treated with hydration and insulin; bicarbonate is reserved for pH below 7.2, and potassium and breathing are monitored.",
+          "takeaway": "Metabolic acidosis from DKA is treated with hydration and insulin; bicarbonate is reserved for pH below 7.2, and potassium and breathing are monitored. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Bicarbonate tempts as a direct fix for low pH. The threshold is a pH below 7.2, and treating the cause comes first.",
           "elimination": {
             "strategies": [
@@ -12519,7 +12519,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Metabolic alkalosis care stops the cause, replaces fluid and electrolytes and adds fall precautions, because hypotension and muscle weakness make falls likely.",
+          "takeaway": "Metabolic alkalosis care stops the cause, replaces fluid and electrolytes and adds fall precautions, because hypotension and muscle weakness make falls likely. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Walking sounds like good care for a weak patient, and antacids sound like comfort. Her dizziness on standing and low blood pressure make safety the gap left in the plan.",
           "elimination": {
             "strategies": [
@@ -12577,7 +12577,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In acidosis, a high potassium threatens the heart even when the patient looks well; Kussmaul breathing in an alert patient is compensation, not the emergency.",
+          "takeaway": "In acidosis, a high potassium threatens the heart even when the patient looks well; Kussmaul breathing in an alert patient is compensation, not the emergency. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Deep, rapid breathing pulls toward the ABCs. What tips it is that the breathing is working as compensation, while the potassium with weakness is the quiet sign of a heart at risk.",
           "elimination": {
             "strategies": [
@@ -12724,7 +12724,7 @@
             "F",
             "G"
           ],
-          "takeaway": "In a plasma to interstitial shift, no water is lost: weight holds, hematocrit rises from hemoconcentration, and albumin pulls the fluid back into the vessels rather than rehydrating cells.",
+          "takeaway": "In a plasma to interstitial shift, no water is lost: weight holds, hematocrit rises from hemoconcentration, and albumin pulls the fluid back into the vessels rather than rehydrating cells. Normal range is hematocrit 42% to 52% (men), 37% to 47% (women).",
           "strategy": "Pulling fluid out of swollen tissue sounds backward, so students flag that accurate statement. The errors are the ones that treat the edema as lost water, new red cells or a reason for a diuretic.",
           "elimination": {
             "strategies": [
@@ -12786,7 +12786,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "High sodium moves from agitation and twitching to lethargy, weakness and coma, so a patient who becomes quiet and drowsy is worsening, not settling.",
+          "takeaway": "High sodium moves from agitation and twitching to lethargy, weakness and coma, so a patient who becomes quiet and drowsy is worsening, not settling. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The quiet, drowsy patient looks calmer than the restless one, which tempts students to read it as improvement. High sodium progresses from excitation to depression, so the drowsy finding is the later stage.",
           "elimination": {
             "strategies": [
@@ -12848,7 +12848,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Respiratory alkalosis is treated according to its cause: coaching and reassurance fit anxiety, but a low PaO2 means the fast breathing answers a lack of oxygen and calls for oxygen and the provider.",
+          "takeaway": "Respiratory alkalosis is treated according to its cause: coaching and reassurance fit anxiety, but a low PaO2 means the fast breathing answers a lack of oxygen and calls for oxygen and the provider. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L; PaO2 80 to 100 mm Hg.",
           "strategy": "Her week of tears makes coached breathing look right, and it would be for anxiety. The PaO2, read separately from the acid base values, shows hypoxemia, so oxygen comes first.",
           "elimination": {
             "strategies": [
@@ -12937,7 +12937,7 @@
             "D",
             "E"
           ],
-          "takeaway": "Metabolic acidosis comes from added acid (ketones, lactic acid, kidney failure) or lost base (diarrhea).",
+          "takeaway": "Metabolic acidosis comes from added acid (ketones, lactic acid, kidney failure) or lost base (diarrhea). Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Two distractors are real acid base disturbances, which makes them tempting. Check the type (metabolic) and the direction (acid).",
           "elimination": {
             "strategies": [
@@ -13021,7 +13021,7 @@
             "E",
             "F"
           ],
-          "takeaway": "Hyponatremia from water excess is treated by restricting water, protecting the brain (seizure and fall precautions) and correcting slowly while watching LOC.",
+          "takeaway": "Hyponatremia from water excess is treated by restricting water, protecting the brain (seizure and fall precautions) and correcting slowly while watching LOC. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Fast correction sounds aggressive and helpful. The brain is harmed by sodium that moves too quickly in either direction.",
           "elimination": {
             "strategies": [
@@ -13083,7 +13083,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Acidosis moves potassium out of cells (high serum K); correcting acidosis and giving insulin moves it back in, so serum potassium falls and must be monitored and replaced.",
+          "takeaway": "Acidosis moves potassium out of cells (high serum K); correcting acidosis and giving insulin moves it back in, so serum potassium falls and must be monitored and replaced. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A high potassium at the start makes a further rise feel likely. The direction of the shift reverses as the pH corrects.",
           "elimination": {
             "strategies": [
@@ -13165,7 +13165,7 @@
             "r5": "Metabolic acidosis"
           },
           "scoring": "0/1",
-          "takeaway": "ROME: in respiratory problems pH and PaCO2 move in opposite directions; in metabolic problems pH and HCO3 move in the same direction.",
+          "takeaway": "ROME: in respiratory problems pH and PaCO2 move in opposite directions; in metabolic problems pH and HCO3 move in the same direction. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The last row has two abnormal values, which tempts a respiratory answer. Match the value that agrees with the pH.",
           "elimination": {
             "strategies": [
@@ -13268,7 +13268,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "Fluid overload shows as rapid weight gain, sleeping upright, distended neck veins, crackles, a bounding pulse with high blood pressure and pitting edema.",
+          "takeaway": "Fluid overload shows as rapid weight gain, sleeping upright, distended neck veins, crackles, a bounding pulse with high blood pressure and pitting edema. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Normal findings sit between the abnormal ones, so a quick reader highlights whole lines. Test each finding against excess volume in the vessels, lungs and tissues.",
           "elimination": {
             "strategies": [
@@ -13357,7 +13357,7 @@
             "r6": "Inaccurate"
           },
           "scoring": "0/1",
-          "takeaway": "Fluid in the alveoli can retain CO2 and cause an uncompensated respiratory acidosis; oxygenation is read separately, and acidosis shifts potassium out of cells.",
+          "takeaway": "Fluid in the alveoli can retain CO2 and cause an uncompensated respiratory acidosis; oxygenation is read separately, and acidosis shifts potassium out of cells. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L; PaO2 80 to 100 mm Hg.",
           "strategy": "A low PaO2 alongside acidosis tempts students to fold oxygen into the acid base reading. Interpret pH, PaCO2 and HCO3 first, then judge oxygenation on its own.",
           "elimination": {
             "strategies": [
@@ -13421,7 +13421,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In fluid overload with crackles, low SpO2 and rising PaCO2, the priority is the fluid in the lungs impairing gas exchange.",
+          "takeaway": "In fluid overload with crackles, low SpO2 and rising PaCO2, the priority is the fluid in the lungs impairing gas exchange. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L; SpO2 95% to 100%.",
           "strategy": "The blood pressure of 166/94 mm Hg is striking and heart strain is a real concern. The crackles, SpO2 of 89% and PaCO2 of 50 mm Hg show breathing is already affected, which comes first.",
           "elimination": {
             "strategies": [
@@ -13516,7 +13516,7 @@
             "F",
             "H"
           ],
-          "takeaway": "Fluid overload with pulmonary congestion calls for a loop diuretic, fluid and sodium restriction, oxygen and daily weights, not volume or bicarbonate.",
+          "takeaway": "Fluid overload with pulmonary congestion calls for a loop diuretic, fluid and sodium restriction, oxygen and daily weights, not volume or bicarbonate. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L; SpO2 95% to 100%.",
           "strategy": "Bicarbonate tempts because the pH is low, and oral fluids tempt because secretions sound like the problem. His acidosis is respiratory and his lungs are wet from overload, so both are wrong here.",
           "elimination": {
             "strategies": [
@@ -13580,7 +13580,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Assistive personnel can measure weights, vital signs and output; assessment, teaching and adjusting oxygen stay with the nurse.",
+          "takeaway": "Assistive personnel can measure weights, vital signs and output; assessment, teaching and adjusting oxygen stay with the nurse. Normal range is SpO2 95% to 100%.",
           "strategy": "Checking SpO2 is within scope, which makes that option tempting. The second half, deciding to change the oxygen, is judgment that stays with the nurse.",
           "elimination": {
             "strategies": [
@@ -13669,7 +13669,7 @@
             "r6": "Improving"
           },
           "scoring": "0/1",
-          "takeaway": "A repeat ABG, weight and lung sounds show whether overload treatment worked, while a loop diuretic still needs follow up for low potassium and orthostatic drops.",
+          "takeaway": "A repeat ABG, weight and lung sounds show whether overload treatment worked, while a loop diuretic still needs follow up for low potassium and orthostatic drops. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "With so much improving, students mark every row improving. The diuretic that fixed the overload can also lower potassium and volume, so those two findings need follow up.",
           "elimination": {
             "strategies": [
@@ -13998,7 +13998,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "An abnormal Allen test, with slow color return after the ulnar artery is released, means that radial artery should not be punctured.",
+          "takeaway": "An abnormal Allen test, with slow color return after the ulnar artery is released, means that radial artery should not be punctured. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "It is easy to assume the test checks the vessel about to be punctured. It checks the backup supply, the ulnar artery.",
           "elimination": {
             "strategies": [
@@ -14138,7 +14138,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In metabolic acidosis, a slowing respiratory rate with a falling pH and rising CO2 signals fatigue, not recovery.",
+          "takeaway": "In metabolic acidosis, a slowing respiratory rate with a falling pH and rising CO2 signals fatigue, not recovery. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A normal respiratory rate and a normal PaCO2 both look like good news. Read them against the pH and the trend.",
           "elimination": {
             "strategies": [
@@ -14202,7 +14202,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Early burns: metabolic acidosis, high potassium from damaged cells and extracellular volume deficit.",
+          "takeaway": "Early burns: metabolic acidosis, high potassium from damaged cells and extracellular volume deficit. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Burned skin looks swollen, which makes fluid excess tempting. The swelling is plasma that has left the vessels, so circulating volume is low.",
           "elimination": {
             "strategies": [
@@ -14411,7 +14411,7 @@
             "3": "A"
           },
           "scoring": "0/1",
-          "takeaway": "Older adults have a blunted thirst response; infection, tachycardia and new confusion point to a fluid deficit with concentrated urine.",
+          "takeaway": "Older adults have a blunted thirst response; infection, tachycardia and new confusion point to a fluid deficit with concentrated urine. Normal range is urine specific gravity 1.005 to 1.030.",
           "strategy": "Her statement that she is not thirsty sounds reassuring. In older adults thirst arrives late, so its absence does not rule out dehydration.",
           "elimination": {
             "strategies": [
@@ -14602,7 +14602,7 @@
             "3": "D"
           },
           "scoring": "0/1",
-          "takeaway": "In COPD, judge the ABG against the patient's baseline: a sudden CO2 rise with a falling pH is acute on chronic respiratory acidosis and may need noninvasive ventilation.",
+          "takeaway": "In COPD, judge the ABG against the patient's baseline: a sudden CO2 rise with a falling pH is acute on chronic respiratory acidosis and may need noninvasive ventilation. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Her HCO3 is high, which makes compensation look complete. Compare with her baseline; the CO2 rose and the pH fell in hours.",
           "elimination": {
             "strategies": [
@@ -14666,7 +14666,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "pH first; CO2 is the respiratory value and HCO3 the metabolic one; with a normal pH, use 7.40; read PaO2 separately.",
+          "takeaway": "pH first; CO2 is the respiratory value and HCO3 the metabolic one; with a normal pH, use 7.40; read PaO2 separately. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "The incorrect statement uses a true fact, that CO2 acts as an acid, to reach the wrong system. Ask which organ controls the value.",
           "elimination": {
             "strategies": [
@@ -15237,7 +15237,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "Overload is managed by cutting stimulation: combine care, schedule rest and quiet time, and watch whether restlessness settles and attention returns.",
+          "takeaway": "Overload is managed by cutting stimulation: combine care, schedule rest and quiet time, and watch whether restlessness settles and attention returns. Normal range is SpO2 95% to 100%.",
           "strategy": "Restraining him or adding distraction are the near misses; one ignores the cause and the other adds input. His controlled pain and normal oxygen saturation rule out the physical causes.",
           "elimination": {
             "strategies": [
@@ -16645,7 +16645,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "A home safety assessment checks whether the patient can perform tasks such as reading his meter and filling his organizer, whether his devices work, and whether he is withdrawing socially.",
+          "takeaway": "A home safety assessment checks whether the patient can perform tasks such as reading his meter and filling his organizer, whether his devices work, and whether he is withdrawing socially. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The resolving pneumonia, the steady gait and the night lights are reassuring and easy to over flag. Highlight what he cannot do safely now: read, sort, hear and join in.",
           "elimination": {
             "strategies": [
@@ -16734,7 +16734,7 @@
             "r6": "Hearing deficit"
           },
           "scoring": "0/1",
-          "takeaway": "Before accepting that a patient with sensory loss is confused, match each behavior to the deficit that explains it and compare with how he does when the deficit is bypassed.",
+          "takeaway": "Before accepting that a patient with sensory loss is confused, match each behavior to the deficit that explains it and compare with how he does when the deficit is bypassed. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The son's word confused invites a cognitive explanation. His correct answers face to face in good light show that each behavior traces to what he cannot see or hear.",
           "elimination": {
             "strategies": [
@@ -16798,7 +16798,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "When sensory loss affects self care, safety comes first: Risk for Injury outranks communication and social problems even when those are already present.",
+          "takeaway": "When sensory loss affects self care, safety comes first: Risk for Injury outranks communication and social problems even when those are already present. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Actual problems usually outrank risk problems, which makes the communication diagnosis tempting. Safety needs come before belonging needs, and his dosing errors are already producing physical effects.",
           "elimination": {
             "strategies": [
@@ -16879,7 +16879,7 @@
             "C",
             "F"
           ],
-          "takeaway": "Low vision safety relies on consistent locations, sharp contrast and clear pathways, and every assistive device must be working.",
+          "takeaway": "Low vision safety relies on consistent locations, sharp contrast and clear pathways, and every assistive device must be working. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Sorting by color looks like a vision aid, and a rug looks like padding. Each fails for him: color sorting already caused an error, and rugs are trip hazards.",
           "elimination": {
             "strategies": [
@@ -17021,7 +17021,7 @@
             "r5": "Needs follow up"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate each goal separately: safer self care does not mean the social problem is solved, and a small change at home can undo an adaptation.",
+          "takeaway": "Evaluate each goal separately: safer self care does not mean the social problem is solved, and a small change at home can undo an adaptation. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Tidying the table sounds like progress, which makes it easy to mark as working. It removes the consistent placement that made his dosing safe.",
           "elimination": {
             "strategies": [
@@ -17213,7 +17213,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Potassium falls through actual loss, a shift into cells such as during an insulin infusion, or dilution; kidney disease, potassium sparing diuretics, ACE inhibitors and salt substitutes raise it.",
+          "takeaway": "Potassium falls through actual loss, a shift into cells such as during an insulin infusion, or dilution; kidney disease, potassium sparing diuretics, ACE inhibitors and salt substitutes raise it. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Three patients carry the classic risks for high potassium, so the pull is to pick the one that sounds sickest. Sort each patient by which direction the potassium moves.",
           "elimination": {
             "strategies": [
@@ -17267,7 +17267,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "High potassium usually comes from impaired excretion or added intake: kidney disease, potassium sparing diuretics, ACE inhibitors, ARBs and salt substitutes; loop diuretics, corticosteroids and GI losses lower it.",
+          "takeaway": "High potassium usually comes from impaired excretion or added intake: kidney disease, potassium sparing diuretics, ACE inhibitors, ARBs and salt substitutes; loop diuretics, corticosteroids and GI losses lower it. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Every option affects potassium, so the question is direction. Ask whether each one makes the body keep potassium or lose it.",
           "elimination": {
             "strategies": [
@@ -17350,7 +17350,7 @@
             "r5": "High potassium",
             "r6": "High potassium"
           },
-          "takeaway": "Both potassium imbalances cause weakness and dysrhythmias; the gut, early tingling and the pulse tell them apart: low slows the bowel and weakens the pulse, high speeds the bowel and slows the heart.",
+          "takeaway": "Both potassium imbalances cause weakness and dysrhythmias; the gut, early tingling and the pulse tell them apart: low slows the bowel and weakens the pulse, high speeds the bowel and slows the heart. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Weakness and dysrhythmias fit both columns, so they cannot sort the rows. Use the gut and the early nerve signs, which run in opposite directions.",
           "elimination": {
             "strategies": [
@@ -17408,7 +17408,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Low calcium follows poor intake or absorption, diarrhea, kidney disease and parathyroid damage; malignancy, immobility, thiazides and excess calcium or vitamin D raise it.",
+          "takeaway": "Low calcium follows poor intake or absorption, diarrhea, kidney disease and parathyroid damage; malignancy, immobility, thiazides and excess calcium or vitamin D raise it. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Three patients have calcium risks that run high, which makes them easy to confuse with the one at risk for low. Ask which history removes calcium from the blood.",
           "elimination": {
             "strategies": [
@@ -17462,7 +17462,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Low calcium that will not correct with calcium replacement points to low magnesium; magnesium must be replaced for calcium to rise.",
+          "takeaway": "Low calcium that will not correct with calcium replacement points to low magnesium; magnesium must be replaced for calcium to rise. Normal range is potassium 3.5 to 5.0 mEq/L; calcium 9.0 to 10.5 mg/dL; magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "Another dose of calcium looks like the logical next step. The low magnesium result is the cue that explains why the first dose failed.",
           "elimination": {
             "strategies": [
@@ -17520,7 +17520,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Low magnesium raises nerve and muscle excitability: hyperreflexia, tingling, cramps, tetany, seizures and a prolonged QT; high magnesium depresses them, with absent reflexes, drowsiness, bradycardia and weak breathing.",
+          "takeaway": "Low magnesium raises nerve and muscle excitability: hyperreflexia, tingling, cramps, tetany, seizures and a prolonged QT; high magnesium depresses them, with absent reflexes, drowsiness, bradycardia and weak breathing. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "Both magnesium imbalances cause dysrhythmias, so a heart finding can look right. Sort each option by whether nerves and muscles are doing too much or too little.",
           "elimination": {
             "strategies": [
@@ -17603,7 +17603,7 @@
             "r5": "Low calcium",
             "r6": "Low calcium"
           },
-          "takeaway": "Low calcium excites nerves, muscle and gut: tingling, Chvostek and Trousseau signs, cramping, diarrhea; high calcium quiets them: weakness, low reflexes, lethargy, constipation, plus clot risk.",
+          "takeaway": "Low calcium excites nerves, muscle and gut: tingling, Chvostek and Trousseau signs, cramping, diarrhea; high calcium quiets them: weakness, low reflexes, lethargy, constipation, plus clot risk. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Calcium runs opposite to its own level: low calcium makes tissue fire too easily, high calcium makes it sluggish. Sort each row by whether the tissue is doing too much or too little.",
           "elimination": {
             "strategies": [
@@ -17661,7 +17661,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In severe low potassium, weak respiratory muscles cause shallow breathing, which outranks the expected gut, leg and mood findings.",
+          "takeaway": "In severe low potassium, weak respiratory muscles cause shallow breathing, which outranks the expected gut, leg and mood findings. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Every option is a finding of low potassium, so asking which one is abnormal does not help. Rank them by airway, breathing and circulation.",
           "elimination": {
             "strategies": [
@@ -17715,7 +17715,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Among electrolyte imbalances, the patient whose heart rhythm has already changed is seen first; in high potassium, cardiac effects are the most common cause of death.",
+          "takeaway": "Among electrolyte imbalances, the patient whose heart rhythm has already changed is seen first; in high potassium, cardiac effects are the most common cause of death. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "New tingling after a low calcium sounds urgent because it can progress to tetany. A new dysrhythmia with high potassium makes one patient unstable now, and cardiac effects are what kill.",
           "elimination": {
             "strategies": [
@@ -17773,7 +17773,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Tingling of the lips and fingertips after thyroid surgery is the early sign of low calcium; the nurse checks Trousseau and Chvostek signs before it progresses to tetany.",
+          "takeaway": "Tingling of the lips and fingertips after thyroid surgery is the early sign of low calcium; the nurse checks Trousseau and Chvostek signs before it progresses to tetany. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "The incision is the usual worry after thyroid surgery, and here the stem rules it out. The tingling around the mouth and fingers points to calcium.",
           "elimination": {
             "strategies": [
@@ -17831,7 +17831,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "High calcium raises the risk of blood clots in the legs and pelvis; when a calf changes, the nurse measures calves and checks foot temperature, color and capillary refill first.",
+          "takeaway": "High calcium raises the risk of blood clots in the legs and pelvis; when a calf changes, the nurse measures calves and checks foot temperature, color and capillary refill first. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Walking and massage both sound like ways to help circulation. With a possible clot, assessment comes before any action that could move it.",
           "elimination": {
             "strategies": [
@@ -17928,7 +17928,7 @@
             "s7",
             "s9"
           ],
-          "takeaway": "High potassium shows up as early tingling, a fast gut with watery stools and hyperactive bowel sounds, and a slow, irregular heart with low blood pressure.",
+          "takeaway": "High potassium shows up as early tingling, a fast gut with watery stools and hyperactive bowel sounds, and a slow, irregular heart with low blood pressure. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Normal findings mixed into the note can look reassuring enough to skip past. Highlight only what high potassium does to nerves, gut and heart.",
           "elimination": {
             "strategies": [
@@ -17985,7 +17985,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "In high calcium, the cardiovascular effects are the most serious; a slowed, irregular heart rate means severe or prolonged elevation and needs immediate follow up.",
+          "takeaway": "In high calcium, the cardiovascular effects are the most serious; a slowed, irregular heart rate means severe or prolonged elevation and needs immediate follow up. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "All four findings belong to high calcium, so each one looks correct. Pick the one that threatens circulation.",
           "elimination": {
             "strategies": [
@@ -18043,7 +18043,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Low magnesium causes hyperreflexia, tetany and seizures; the nurse plans seizure precautions while magnesium is replaced.",
+          "takeaway": "Low magnesium causes hyperreflexia, tetany and seizures; the nurse plans seizure precautions while magnesium is replaced. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "Holding the magnesium sounds cautious, but hyperactive reflexes mean the level is still too low. The safety risk here is a seizure.",
           "elimination": {
             "strategies": [
@@ -18101,7 +18101,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Burning, redness and a firm vein during IV potassium mean phlebitis; the nurse stops the infusion and assesses before anything else.",
+          "takeaway": "Burning, redness and a firm vein during IV potassium mean phlebitis; the nurse stops the infusion and assesses before anything else. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Slowing the rate sounds like a careful middle ground. The redness and firm vein show the vein is already injured, so the infusion stops.",
           "elimination": {
             "strategies": [
@@ -18159,7 +18159,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Oral potassium is taken with food to reduce nausea, and dietary potassium is increased, not decreased, during replacement.",
+          "takeaway": "Oral potassium is taken with food to reduce nausea, and dietary potassium is increased, not decreased, during replacement. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Stopping the tablet for stomach upset sounds reasonable to a patient. The fix for nausea is taking it with food.",
           "elimination": {
             "strategies": [
@@ -18298,7 +18298,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In low potassium, loop and thiazide diuretics are avoided because they waste potassium; a potassium sparing diuretic such as spironolactone removes fluid while keeping potassium.",
+          "takeaway": "In low potassium, loop and thiazide diuretics are avoided because they waste potassium; a potassium sparing diuretic such as spironolactone removes fluid while keeping potassium. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "A thiazide sounds like a gentler swap because it is a different drug class. Ask whether the new diuretic wastes potassium or spares it.",
           "elimination": {
             "strategies": [
@@ -18356,7 +18356,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "The first step in high potassium is to stop every potassium infusion and supplement; treatments that remove or shift potassium come after the source is off.",
+          "takeaway": "The first step in high potassium is to stop every potassium infusion and supplement; treatments that remove or shift potassium come after the source is off. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "The binder is a correct treatment, which makes it tempting. It does nothing while potassium keeps flowing in through the IV.",
           "elimination": {
             "strategies": [
@@ -18410,7 +18410,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "IV calcium protects the heart in high potassium but does not lower the level; an improved rhythm with an unchanged potassium means it worked, and the potassium still has to be shifted or removed.",
+          "takeaway": "IV calcium protects the heart in high potassium but does not lower the level; an improved rhythm with an unchanged potassium means it worked, and the potassium still has to be shifted or removed. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "The unchanged potassium makes the calcium look like it failed. Its job is the heart, and the heart improved.",
           "elimination": {
             "strategies": [
@@ -18472,7 +18472,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "During insulin treatment for high potassium, the nurse watches for hypoglycemia and for overshoot into low potassium; new sweating, shaking and confusion call for a glucose check first.",
+          "takeaway": "During insulin treatment for high potassium, the nurse watches for hypoglycemia and for overshoot into low potassium; new sweating, shaking and confusion call for a glucose check first. Normal range is potassium 3.5 to 5.0 mEq/L; glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "A repeat potassium seems logical because the patient is being treated for potassium. The symptoms match the side effect of the insulin.",
           "elimination": {
             "strategies": [
@@ -18543,7 +18543,7 @@
             "C",
             "B"
           ],
-          "takeaway": "High potassium with conduction changes: stop potassium sources, protect the heart with IV calcium, shift potassium into cells with insulin and glucose, remove it with a binder, then recheck potassium and glucose.",
+          "takeaway": "High potassium with conduction changes: stop potassium sources, protect the heart with IV calcium, shift potassium into cells with insulin and glucose, remove it with a binder, then recheck potassium and glucose. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Insulin lowers the number fastest, so it is tempting to put it before calcium. Calcium does not lower potassium, but it protects a heart that is already showing conduction changes.",
           "elimination": {
             "strategies": [
@@ -18601,7 +18601,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Treatment for high potassium can overshoot into low potassium; when the level falls below 3.5 mEq/L, the nurse holds further potassium removal and reports.",
+          "takeaway": "Treatment for high potassium can overshoot into low potassium; when the level falls below 3.5 mEq/L, the nurse holds further potassium removal and reports. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Giving the scheduled dose feels like following orders. A new low result changes the situation, and the nurse holds the dose and reports.",
           "elimination": {
             "strategies": [
@@ -18663,7 +18663,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Low calcium care replaces calcium, gives vitamin D, reduces stimulation with a quiet room and limited visitors, prevents falls and protects fragile bones.",
+          "takeaway": "Low calcium care replaces calcium, gives vitamin D, reduces stimulation with a quiet room and limited visitors, prevents falls and protects fragile bones. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Family visits sound supportive and walking sounds healthy. Low calcium makes tissue overexcitable, so the right action lowers stimulation and keeps her safe.",
           "elimination": {
             "strategies": [
@@ -18721,7 +18721,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "High calcium treatment stops calcium sources and thiazides, increases excretion with IV normal saline and a loop diuretic, lowers calcium with calcitonin or bisphosphonates, and monitors the heart.",
+          "takeaway": "High calcium treatment stops calcium sources and thiazides, increases excretion with IV normal saline and a loop diuretic, lowers calcium with calcitonin or bisphosphonates, and monitors the heart. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Two prescriptions are diuretics, and the pull is to question the one that removes more fluid from a dehydrated patient. Thiazides and loop diuretics act on calcium in opposite directions.",
           "elimination": {
             "strategies": [
@@ -18779,7 +18779,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Low magnesium is treated by replacing magnesium, orally for mild cases and with IV magnesium sulfate for severe ones, and by stopping drugs that increase its loss when appropriate.",
+          "takeaway": "Low magnesium is treated by replacing magnesium, orally for mild cases and with IV magnesium sulfate for severe ones, and by stopping drugs that increase its loss when appropriate. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "Vitamin D with calcium is the treatment for low calcium, and the two electrolytes are easy to blur. Replace the electrolyte that is low.",
           "elimination": {
             "strategies": [
@@ -18918,7 +18918,7 @@
               "D"
             ]
           },
-          "takeaway": "High magnesium from kidney failure and magnesium intake causes drowsiness, absent reflexes, bradycardia and weak breathing; stop magnesium sources, prepare for dialysis when the kidneys have failed, and watch breathing and heart rhythm.",
+          "takeaway": "High magnesium from kidney failure and magnesium intake causes drowsiness, absent reflexes, bradycardia and weak breathing; stop magnesium sources, prepare for dialysis when the kidneys have failed, and watch breathing and heart rhythm. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "Hyperkalemia fits kidney failure and a slow heart, which makes it a strong distractor. The daily magnesium laxative and absent reflexes point to magnesium, and failed kidneys rule out fluids with a loop diuretic.",
           "elimination": {
             "strategies": [
@@ -18984,7 +18984,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "During IV magnesium, absent reflexes, drowsiness and slow respirations mean toxicity; the nurse stops the infusion first, then reports so other treatment such as IV calcium can be prescribed.",
+          "takeaway": "During IV magnesium, absent reflexes, drowsiness and slow respirations mean toxicity; the nurse stops the infusion first, then reports so other treatment such as IV calcium can be prescribed. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "IV calcium is a real treatment for high magnesium, so it looks like the strongest action. It does nothing to stop the magnesium still flowing in.",
           "elimination": {
             "strategies": [
@@ -19042,7 +19042,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "During IV magnesium, hyperactive reflexes mean still low, 2+ means therapy is working, and depressed or absent reflexes mean too much; reflex checks continue throughout.",
+          "takeaway": "During IV magnesium, hyperactive reflexes mean still low, 2+ means therapy is working, and depressed or absent reflexes mean too much; reflex checks continue throughout. Normal range is magnesium 1.3 to 2.1 mEq/L.",
           "strategy": "A falling reflex grade can look like the warning sign of toxicity. Toxicity is depressed or absent reflexes, not a return to normal.",
           "elimination": {
             "strategies": [
@@ -19104,7 +19104,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "In high potassium, cardiac changes are the most common cause of death; a slow or irregular pulse turns a home plan with an oral binder into an urgent problem.",
+          "takeaway": "In high potassium, cardiac changes are the most common cause of death; a slow or irregular pulse turns a home plan with an oral binder into an urgent problem. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Tingling is the early sign students learn first, so it looks like the warning. The plan changes for the heart, because conduction changes are what kill in high potassium.",
           "elimination": {
             "strategies": [
@@ -19166,7 +19166,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Care for low calcium reduces stimulation and protects fragile bones; limiting visitors and noise is correct, while pulling on the limbs risks fracture.",
+          "takeaway": "Care for low calcium reduces stimulation and protects fragile bones; limiting visitors and noise is correct, while pulling on the limbs risks fracture. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Limiting visitors and turning off the television look like the unkind, wrong actions. Both reduce stimulation; the stated bone loss makes pulling on her wrists the unsafe one.",
           "elimination": {
             "strategies": [
@@ -19530,7 +19530,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "During an insulin infusion, new leg weakness, hypoactive bowel sounds, shallow breathing, a weak irregular pulse and diminished reflexes point to potassium moving into the cells.",
+          "takeaway": "During an insulin infusion, new leg weakness, hypoactive bowel sounds, shallow breathing, a weak irregular pulse and diminished reflexes point to potassium moving into the cells. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "The falling glucose looks like big news, but it is the expected result. The cues that matter are spread through the note and all fit decreased excitability.",
           "elimination": {
             "strategies": [
@@ -19619,7 +19619,7 @@
             "r6": "Contributing"
           },
           "scoring": "0/1",
-          "takeaway": "Low potassium can come from a shift into cells, such as an insulin infusion, from actual losses through vomiting or loop diuretics, and from poor intake; ACE inhibitors raise potassium.",
+          "takeaway": "Low potassium can come from a shift into cells, such as an insulin infusion, from actual losses through vomiting or loop diuretics, and from poor intake; ACE inhibitors raise potassium. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Urine output tempts because the kidneys excrete most potassium. An expected output is not a loss, while the ACE inhibitor works in the opposite direction.",
           "elimination": {
             "strategies": [
@@ -19683,7 +19683,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In severe low potassium, shallow breathing with a falling SpO2 shows respiratory muscle weakness and is acted on before dysrhythmias, ileus or limb weakness.",
+          "takeaway": "In severe low potassium, shallow breathing with a falling SpO2 shows respiratory muscle weakness and is acted on before dysrhythmias, ileus or limb weakness. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Ectopic beats tempt because both low and high potassium cause dysrhythmias. His rhythm changes are occasional with a stable pressure, while his breathing is already failing.",
           "elimination": {
             "strategies": [
@@ -19771,7 +19771,7 @@
             "D",
             "E"
           ],
-          "takeaway": "IV potassium is diluted and run by pump at 5 to 10 mEq per hour with cardiac and oxygen monitoring, never by IV push or IM, and the loop diuretic that wastes potassium is questioned.",
+          "takeaway": "IV potassium is diluted and run by pump at 5 to 10 mEq per hour with cardiac and oxygen monitoring, never by IV push or IM, and the loop diuretic that wastes potassium is questioned. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "IV push tempts because his breathing is weak and a fast rise sounds lifesaving. A fast rise is the danger, so the rate limit holds even in severe low potassium.",
           "elimination": {
             "strategies": [
@@ -19836,7 +19836,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "During IV potassium, assistive personnel can measure intake and output, while IV site assessment, rhythm interpretation and teaching stay with the nurse.",
+          "takeaway": "During IV potassium, assistive personnel can measure intake and output, while IV site assessment, rhythm interpretation and teaching stay with the nurse. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "Checking the IV site each hour is a correct action, so students assume anyone can do it. Looking for redness and swelling is an assessment, which the nurse keeps.",
           "elimination": {
             "strategies": [
@@ -19925,7 +19925,7 @@
             "r6": "Effective"
           },
           "scoring": "0/1",
-          "takeaway": "After potassium replacement, a normal level with returning strength, breathing and bowel sounds shows success, while phlebitis and a low magnesium with ectopy still need follow up.",
+          "takeaway": "After potassium replacement, a normal level with returning strength, breathing and bowel sounds shows success, while phlebitis and a low magnesium with ectopy still need follow up. Normal range is potassium 3.5 to 5.0 mEq/L.",
           "strategy": "With the potassium normal, students mark every row effective. The infusion can injure the vein, and a low magnesium can keep the heart irritable even after potassium is corrected.",
           "elimination": {
             "strategies": [
@@ -19994,7 +19994,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Many units of stored blood can cause low ionized calcium because citrate binds it.",
+          "takeaway": "Many units of stored blood can cause low ionized calcium because citrate binds it. Normal range is calcium 9.0 to 10.5 mg/dL.",
           "strategy": "Anxiety from a major bleed explains tingling at first glance. The Trousseau sign is objective, and the transfusions explain it.",
           "elimination": {
             "strategies": [
@@ -20116,7 +20116,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Hypertonic saline moves water into the vessels, so watch the lungs and the sodium level for circulatory overload and hypernatremia.",
+          "takeaway": "Hypertonic saline moves water into the vessels, so watch the lungs and the sodium level for circulatory overload and hypernatremia. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "A changing sodium value draws the eye, but here the change is the goal. The harm shows up where the extra water goes, into the vessels and then the lungs.",
           "elimination": {
             "strategies": [
@@ -20844,7 +20844,7 @@
           "cjmmStep": "analyze cues",
           "stem": "In the burn unit, a patient who had large burns to the chest and legs two days ago had skin grafting surgery yesterday. The patient is nauseated and cannot take oral drugs. The nurse reviews the patient's current needs. Which need calls for a blood product transfusion rather than fluid replacement or medication administration?",
           "answer": "C",
-          "takeaway": "Match the infusion to what the body lacks: volume calls for fluid replacement, a drug need calls for medication administration, and lost red cells call for a blood product transfusion.",
+          "takeaway": "Match the infusion to what the body lacks: volume calls for fluid replacement, a drug need calls for medication administration, and lost red cells call for a blood product transfusion. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women).",
           "strategy": "Low urine output and low hemoglobin can both follow burns and surgery, so both look like transfusion needs. What tips it is what is missing: volume, or red cells that fluid cannot supply.",
           "elimination": {
             "strategies": [
@@ -21008,7 +21008,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "D5 in 0.9% sodium chloride is hypertonic and pulls water into the vessels, so an older adult with heart failure can develop circulatory overload even at a modest rate.",
+          "takeaway": "D5 in 0.9% sodium chloride is hypertonic and pulls water into the vessels, so an older adult with heart failure can develop circulatory overload even at a modest rate. Normal range is SpO2 95% to 100%.",
           "strategy": "The dextrose makes the bag seem as mild as D5W, and confusion tempts a search for cell dehydration. The crackles and distended neck veins tip it to too much volume in the vessels.",
           "elimination": {
             "strategies": [
@@ -21554,7 +21554,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Once DKA resuscitation restores blood pressure, a hypotonic fluid such as 0.45% sodium chloride rehydrates the cells.",
+          "takeaway": "Once DKA resuscitation restores blood pressure, a hypotonic fluid such as 0.45% sodium chloride rehydrates the cells. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Continuing the fluid that worked feels safe. The cues have changed: blood pressure is restored and sodium is high, so the need is now water inside the cells.",
           "elimination": {
             "strategies": [
@@ -21811,7 +21811,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Signed transfusion consent must be on file before the blood product is retrieved from the blood bank.",
+          "takeaway": "Signed transfusion consent must be on file before the blood product is retrieved from the blood bank. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women).",
           "strategy": "Baseline vital signs and priming are correct steps, which makes them tempting. A missing consent blocks every later step.",
           "elimination": {
             "strategies": [
@@ -21926,7 +21926,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Vital signs are rechecked 15 minutes after a transfusion starts, and a new fever with chills at that check signals a possible transfusion reaction.",
+          "takeaway": "Vital signs are rechecked 15 minutes after a transfusion starts, and a new fever with chills at that check signals a possible transfusion reaction. Normal range is SpO2 95% to 100%.",
           "strategy": "Every option shows a change from baseline. The question is which change is large enough and specific enough to mean a reaction.",
           "elimination": {
             "strategies": [
@@ -23844,7 +23844,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Systemic signs of infection with a central line in place and no other identifiable source make catheter related bloodstream infection the priority hypothesis.",
+          "takeaway": "Systemic signs of infection with a central line in place and no other identifiable source make catheter related bloodstream infection the priority hypothesis. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "Stroke extension pulls because confusion is a neuro cue in a neuro patient. The unchanged weakness and the infection signs together rule it out.",
           "elimination": {
             "strategies": [
@@ -23931,7 +23931,7 @@
             "D",
             "F"
           ],
-          "takeaway": "Suspected CRBSI is treated with two sets of blood cultures, IV antibiotics and catheter removal when the line is not essential.",
+          "takeaway": "Suspected CRBSI is treated with two sets of blood cultures, IV antibiotics and catheter removal when the line is not essential. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "The left forearm IV feels right because new access is needed. The stroke detail rules out that arm, and the other wrong options treat different complications.",
           "elimination": {
             "strategies": [
@@ -24084,7 +24084,7 @@
             "r6": "Shows improvement"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluation checks each sign of the original problem and also watches for new problems, such as infiltration of the replacement IV or a new neuro change.",
+          "takeaway": "Evaluation checks each sign of the original problem and also watches for new problems, such as infiltration of the replacement IV or a new neuro change. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "When the infection signs all improve, it is easy to mark everything as improved. The new IV site and the new neuro change are new problems, not part of the infection.",
           "elimination": {
             "strategies": [
@@ -24671,7 +24671,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "IOP is the balance of aqueous humor production and drainage; it is not lowered by drinking less.",
+          "takeaway": "IOP is the balance of aqueous humor production and drainage; it is not lowered by drinking less. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "The patient's plan sounds logical because pressure and fluid seem linked. Ask which fluid sets IOP.",
           "elimination": {
             "strategies": [
@@ -24849,7 +24849,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Normal IOP on tonometry is about 10 to 21 mmHg; a normal reading keeps routine screening, not referral.",
+          "takeaway": "Normal IOP on tonometry is about 10 to 21 mmHg; a normal reading keeps routine screening, not referral. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "The friend's lower number pulls toward alarm. Judge the value against the normal range and keep screening going.",
           "elimination": {
             "strategies": [
@@ -25205,7 +25205,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Glaucoma risk: age 60 and older, African American 40 and older, Hispanic or Latino 60 and older, family history; open angle glaucoma is often silent.",
+          "takeaway": "Glaucoma risk: age 60 and older, African American 40 and older, Hispanic or Latino 60 and older, family history; open angle glaucoma is often silent. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "The absence of symptoms pulls toward reassurance. Raised pressure plus risk factors call for referral regardless of symptoms.",
           "elimination": {
             "strategies": [
@@ -25782,7 +25782,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "Cataracts: painless, gradual blur, faded colors, night driving trouble, blaming glasses, and a bluish white pupil when mature.",
+          "takeaway": "Cataracts: painless, gradual blur, faded colors, night driving trouble, blaming glasses, and a bluish white pupil when mature. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "Painless and normal pressure fit cataracts but do not separate them from other problems. Highlight the findings that point to the lens.",
           "elimination": {
             "strategies": [
@@ -26092,7 +26092,7 @@
             "r6": "Open angle glaucoma"
           },
           "scoring": "0/1",
-          "takeaway": "Normal pressure is about 10 to 21 mmHg; open angle glaucoma runs about 22 to 32 mmHg and is gradual; angle closure runs 30 mmHg or higher and is sudden and painful.",
+          "takeaway": "Normal pressure is about 10 to 21 mmHg; open angle glaucoma runs about 22 to 32 mmHg and is gradual; angle closure runs 30 mmHg or higher and is sudden and painful. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "Two patients have no symptoms, and pressure alone can mislead near the cutoffs. Place the number first, then use the onset and symptoms to separate the gradual form from the sudden one.",
           "elimination": {
             "strategies": [
@@ -26454,7 +26454,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "Angle closure glaucoma is an emergency: sudden pain, vision loss, redness, corneal edema and IOP of 30 mmHg or higher; laser peripheral iridotomy is first line.",
+          "takeaway": "Angle closure glaucoma is an emergency: sudden pain, vision loss, redness, corneal edema and IOP of 30 mmHg or higher; laser peripheral iridotomy is first line. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "Corneal ulcer and angle closure share pain and a hazy cornea. The 46 mmHg reading and absence of lens use or injury tip it.",
           "elimination": {
             "strategies": [
@@ -27321,7 +27321,7 @@
             "C",
             "E"
           ],
-          "takeaway": "Angle closure glaucoma is treated as an emergency: lower the pressure with drugs and prepare for laser peripheral iridotomy right away.",
+          "takeaway": "Angle closure glaucoma is treated as an emergency: lower the pressure with drugs and prepare for laser peripheral iridotomy right away. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "Trabeculoplasty and an eye patch are both real eye treatments, which makes them tempting. One is for open angle glaucoma on a slow timeline, and the other belongs to retinal detachment.",
           "elimination": {
             "strategies": [
@@ -27470,7 +27470,7 @@
             "r6": "Needs follow up"
           },
           "scoring": "0/1",
-          "takeaway": "A falling eye pressure and easing pain show the emergency treatment worked, but drug side effects and the need for lifelong follow up still need attention.",
+          "takeaway": "A falling eye pressure and easing pain show the emergency treatment worked, but drug side effects and the need for lifelong follow up still need attention. Normal range is intraocular pressure 10 to 20 mm Hg.",
           "strategy": "Once the pressure and pain improve, the case can look finished. The potassium, the heart rate and her plan to skip checkups each show a problem that remains.",
           "elimination": {
             "strategies": [
@@ -29334,7 +29334,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "External otitis that worsens with fever in a patient with high glucose may be necrotizing otitis, which outranks expected symptoms and a perforation that has already eased.",
+          "takeaway": "External otitis that worsens with fever in a patient with high glucose may be necrotizing otitis, which outranks expected symptoms and a perforation that has already eased. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The perforated eardrum sounds dramatic and does need a report today. What tips it is the glucose of 310 mg/dL with fever and rising pain, which point to a spreading, possibly fatal infection.",
           "elimination": {
             "strategies": [
@@ -30660,7 +30660,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "When otitis media is suspected, a plan to irrigate the ear is a direct threat that the nurse stops before anything else.",
+          "takeaway": "When otitis media is suspected, a plan to irrigate the ear is a direct threat that the nurse stops before anything else. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "Dizziness pulls toward fall safety, and lasting hearing loss sounds serious. The rinse is a specific harm scheduled for tonight, while the dizziness has passed and the antibiotic covers the infection.",
           "elimination": {
             "strategies": [
@@ -30748,7 +30748,7 @@
             "E",
             "F"
           ],
-          "takeaway": "Teaching for otitis media covers the full antibiotic course, mild heat, rest and reporting sudden relief with drainage, and it rules out every kind of rinsing.",
+          "takeaway": "Teaching for otitis media covers the full antibiotic course, mild heat, rest and reporting sudden relief with drainage, and it rules out every kind of rinsing. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "Debrox and flushing sound like ordinary ear care and the fever rule sounds sensible. Each one either spreads the infection or leaves it half treated.",
           "elimination": {
             "strategies": [
@@ -30902,7 +30902,7 @@
             "r6": "Shows improvement"
           },
           "scoring": "0/1",
-          "takeaway": "A normal temperature and WBC count, a plan to finish the antibiotic and resolved aspirin ringing show progress; new drainage and a plan to rinse the ear need follow up.",
+          "takeaway": "A normal temperature and WBC count, a plan to finish the antibiotic and resolved aspirin ringing show progress; new drainage and a plan to rinse the ear need follow up. Normal range is WBC 5,000 to 10,000/mm3.",
           "strategy": "With fever and WBC count back to normal, it is tempting to call every finding improved. New drainage and a rinsing plan each carry a risk the nurse must act on.",
           "elimination": {
             "strategies": [
@@ -33868,7 +33868,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Pain and fear trigger the sympathetic response: a faster heart and equally dilated, brisk pupils in an alert patient. Treat the stressor and recheck before calling it a neurologic emergency.",
+          "takeaway": "Pain and fear trigger the sympathetic response: a faster heart and equally dilated, brisk pupils in an alert patient. Treat the stressor and recheck before calling it a neurologic emergency. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Dilated pupils pull toward the neuro emergency. What tips it is that both pupils changed together, still react briskly, and he is fully alert during severe pain.",
           "elimination": {
             "strategies": [
@@ -35044,7 +35044,7 @@
             ]
           },
           "scoring": "+/-",
-          "takeaway": "A sudden drop in consciousness is an act now cue: check oxygenation, glucose, infection, medications and electrolytes, support the ABCs and notify the provider.",
+          "takeaway": "A sudden drop in consciousness is an act now cue: check oxygenation, glucose, infection, medications and electrolytes, support the ABCs and notify the provider. Normal range is SpO2 95% to 100%.",
           "strategy": "Her glucose and temperature are listed so they can be ruled out. What tips it is the timing after the opioid dose plus a respiratory rate of 8 per minute and saturation of 86%.",
           "elimination": {
             "strategies": [
@@ -35106,7 +35106,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Prioritize the patient whose GCS is changing: a declining trend outranks a lower score that has been stable.",
+          "takeaway": "Prioritize the patient whose GCS is changing: a declining trend outranks a lower score that has been stable. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Both scores are abnormal, and 9 looks worse than 13. What tips it is which score moved and in which direction.",
           "elimination": {
             "strategies": [
@@ -35342,7 +35342,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "When oxygenation is normal, work down the causes of sudden confusion; insulin given without food points to blood glucose.",
+          "takeaway": "When oxygenation is normal, work down the causes of sudden confusion; insulin given without food points to blood glucose. Normal range is SpO2 95% to 100%.",
           "strategy": "Infection is a real cause and she has one. What tips it is the antecedent: insulin at 0730 with almost no breakfast.",
           "elimination": {
             "strategies": [
@@ -36308,7 +36308,7 @@
             }
           ],
           "scoring": "0/1",
-          "takeaway": "Work through the causes of sudden confusion with data: oxygenation, glucose, medications and electrolytes; heavy nasogastric losses with a falling sodium point to electrolyte imbalance.",
+          "takeaway": "Work through the causes of sudden confusion with data: oxygenation, glucose, medications and electrolytes; heavy nasogastric losses with a falling sodium point to electrolyte imbalance. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Aging and medications are common answers for confusion in an older adult. What tips each row is a stated finding: normal saturation and glucose, no medication given, and a sodium that fell 12 mEq/L.",
           "elimination": {
             "strategies": [
@@ -36380,7 +36380,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Score each GCS component, then read the number against the last score: 15 to 13 overnight is deterioration even though 13 looks close to normal.",
+          "takeaway": "Score each GCS component, then read the number against the last score: 15 to 13 overnight is deterioration even though 13 looks close to normal. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Thirteen is scored right in two options, so the score alone does not decide it. What tips it is the 2200 score of 15, which makes this a falling trend rather than a near normal result.",
           "elimination": {
             "strategies": [
@@ -36462,7 +36462,7 @@
               "rationale": "Pupils are part of the focused neurologic check, and his slow reaction at admission is his baseline. A new difference in size or reaction would signal worsening."
             }
           ],
-          "takeaway": "After an acute change in mental status, trend the GCS and pupils against baseline, report any further drop at once, and keep him safe with the least restrictive measures.",
+          "takeaway": "After an acute change in mental status, trend the GCS and pupils against baseline, report any further drop at once, and keep him safe with the least restrictive measures. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Restraints and a swallow check both sound protective. What tips them out is that he is NPO and that less restrictive safety measures have not been tried.",
           "elimination": {
             "strategies": [
@@ -36537,7 +36537,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Delegate observation and reporting, such as sitting with a confused patient; keep every part of the neurologic assessment, including pupils and comparisons with baseline.",
+          "takeaway": "Delegate observation and reporting, such as sitting with a confused patient; keep every part of the neurologic assessment, including pupils and comparisons with baseline. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The penlight check rides along with vital signs, which assistive personnel do take, so it looks delegable. What tips it is that pupils are part of the neurologic assessment the nurse keeps.",
           "elimination": {
             "strategies": [
@@ -36614,7 +36614,7 @@
             }
           ],
           "scoring": "0/1",
-          "takeaway": "When the cause of a mental status change is treated, orientation and the GCS should recover; any new one sided finding is reported, not credited to age or to the sodium.",
+          "takeaway": "When the cause of a mental status change is treated, orientation and the GCS should recover; any new one sided finding is reported, not credited to age or to the sodium. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "With his sodium improving, it is easy to read every finding as good news. What tips the grip row is that his grips were equal at admission and one sided weakness does not come from aging or low sodium.",
           "elimination": {
             "strategies": [
@@ -37337,7 +37337,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "Compare every neurologic finding to baseline: declining LOC, a new severe headache and a new visual deficit signal deterioration, even with stable vital signs.",
+          "takeaway": "Compare every neurologic finding to baseline: declining LOC, a new severe headache and a new visual deficit signal deterioration, even with stable vital signs. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia); SpO2 95% to 100%.",
           "strategy": "Sort each line into new or unchanged. Unchanged stroke deficits are baseline, however serious they look.",
           "elimination": {
             "strategies": [
@@ -38087,7 +38087,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Prevent secondary brain injury after stroke by avoiding hypoxia and hypotension; act on a falling saturation now.",
+          "takeaway": "Prevent secondary brain injury after stroke by avoiding hypoxia and hypotension; act on a falling saturation now. Normal range is SpO2 95% to 100%.",
           "strategy": "Two options are good care in other situations. The finding here is low oxygen with a clear airway.",
           "elimination": {
             "strategies": [
@@ -38660,7 +38660,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Check blood glucose promptly in every suspected stroke; hypoglycemia can mimic stroke with slurred speech, confusion and weakness.",
+          "takeaway": "Check blood glucose promptly in every suspected stroke; hypoglycemia can mimic stroke with slurred speech, confusion and weakness. Normal range is SpO2 95% to 100%.",
           "strategy": "The diabetes and insulin history are the cue. Each distractor is real stroke care at a different moment.",
           "elimination": {
             "strategies": [
@@ -38718,7 +38718,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Treat hypoglycemia first, then reassess neuro status; deficits that persist after glucose is normal keep the stroke pathway active.",
+          "takeaway": "Treat hypoglycemia first, then reassess neuro status; deficits that persist after glucose is normal keep the stroke pathway active. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Finding low glucose feels like solving the case. The reassessment, not the low number, decides whether it was a mimic.",
           "elimination": {
             "strategies": [
@@ -39394,7 +39394,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "After a thrombolytic, a decline in LOC or new neurologic worsening outranks other bleeding signs because it may mean intracranial hemorrhage.",
+          "takeaway": "After a thrombolytic, a decline in LOC or new neurologic worsening outranks other bleeding signs because it may mean intracranial hemorrhage. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Three findings are real bleeding signs or deficits. The one in the brain and new since treatment wins.",
           "elimination": {
             "strategies": [
@@ -39789,7 +39789,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "BE FAST includes balance and eyes: sudden unsteadiness and double vision count as stroke signs even with a symmetric face.",
+          "takeaway": "BE FAST includes balance and eyes: sudden unsteadiness and double vision count as stroke signs even with a symmetric face. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The symmetric smile and the high blood pressure pull attention away from the signs that matter. What tips it is checking each finding against the six letters of BE FAST.",
           "elimination": {
             "strategies": [
@@ -39870,7 +39870,7 @@
             }
           ],
           "scoring": "0/1",
-          "takeaway": "During a stroke alert, the nurse communicates what changes the fibrinolytic decision: last known well, current medications and clotting labs; other history can wait.",
+          "takeaway": "During a stroke alert, the nurse communicates what changes the fibrinolytic decision: last known well, current medications and clotting labs; other history can wait. Normal range is INR 0.8 to 1.1; therapeutic on warfarin 2 to 3.",
           "strategy": "A daily aspirin sounds routine, so it is easy to leave for later. What tips it is that a medication affecting clotting bears on the bleeding risk the team weighs before a fibrinolytic.",
           "elimination": {
             "strategies": [
@@ -39938,7 +39938,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Persistent deficits, a CT without bleeding and a normal glucose point to acute ischemic stroke; a past spell that resolved was the warning, not today's diagnosis.",
+          "takeaway": "Persistent deficits, a CT without bleeding and a normal glucose point to acute ischemic stroke; a past spell that resolved was the warning, not today's diagnosis. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia); INR 0.8 to 1.1; therapeutic on warfarin 2 to 3.",
           "strategy": "The wife's story makes a transient ischemic attack tempting. What tips it is that his deficits have not resolved, so today he is treated as having a stroke.",
           "elimination": {
             "strategies": [
@@ -40492,7 +40492,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Do not return to contact sports until a provider clears it; a second concussion before healing can cause rapid, fatal brain swelling.",
+          "takeaway": "Do not return to contact sports until a provider clears it; a second concussion before healing can cause rapid, fatal brain swelling. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "A helmet sounds like a reasonable compromise. The risk comes from the unhealed brain, not from the lack of padding.",
           "elimination": {
             "strategies": [
@@ -40683,7 +40683,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Warfarin: consistent vitamin K intake, regular INR checks, never double a missed dose, avoid NSAIDs, report bleeding.",
+          "takeaway": "Warfarin: consistent vitamin K intake, regular INR checks, never double a missed dose, avoid NSAIDs, report bleeding. Normal range is INR 0.8 to 1.1; therapeutic on warfarin 2 to 3.",
           "strategy": "Catching up on a missed dose sounds responsible. With warfarin it risks bleeding.",
           "elimination": {
             "strategies": [
@@ -40720,7 +40720,7 @@
           "type": "multiple_choice",
           "stem": "A woman with months of heavy menstrual bleeding is dizzy when she stands and tires after walking a short distance. Her lungs are clear, respiratory rate is 18 breaths per minute, oxygen saturation is 97% on room air, and hemoglobin is 7.1 g/dL. Which action addresses the cause of her symptoms?",
           "answer": "A",
-          "takeaway": "Low oxygen carrying capacity causes hypoxia despite a normal saturation; oxygen therapy treats hypoxemia, so the underlying cause must be addressed.",
+          "takeaway": "Low oxygen carrying capacity causes hypoxia despite a normal saturation; oxygen therapy treats hypoxemia, so the underlying cause must be addressed. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women); SpO2 95% to 100%.",
           "strategy": "Applying oxygen feels like the safe move for a dizzy patient. The normal saturation shows her blood is not short of oxygen per molecule; it is short of hemoglobin.",
           "elimination": {
             "strategies": [
@@ -40778,7 +40778,7 @@
           "type": "multiple_choice",
           "stem": "A patient with a urinary tract infection has a temperature of 39.6 °C and is shivering. Over the past hour her respiratory rate rose from 18 to 26 breaths per minute and her oxygen saturation fell from 96% to 92% on room air. Her lungs are clear, and her blood pressure is 124/78 mm Hg with a strong radial pulse. Which explanation for the change in her oxygenation should guide the nurse's care?",
           "answer": "C",
-          "takeaway": "An increased metabolic rate, as with fever and shivering, raises oxygen demand and can lower saturation even when the lungs are clear.",
+          "takeaway": "An increased metabolic rate, as with fever and shivering, raises oxygen demand and can lower saturation even when the lungs are clear. Normal range is SpO2 95% to 100%.",
           "strategy": "Clear lungs push students toward anxiety or a hidden lung cause. Match each explanation to the findings in the stem; only raised demand fits fever with shivering.",
           "elimination": {
             "strategies": [
@@ -41508,7 +41508,7 @@
           "type": "multiple_choice",
           "stem": "After abdominal surgery, a patient has coarse, low pitched sounds over the trachea and large airways that become quieter after he coughs. His oxygen saturation is 95% on room air, and he speaks in full sentences. Which action should the nurse take?",
           "answer": "C",
-          "takeaway": "Rhonchi come from secretions in the trachea and large airways; coughing and deep breathing, with splinting after surgery, help clear them.",
+          "takeaway": "Rhonchi come from secretions in the trachea and large airways; coughing and deep breathing, with splinting after surgery, help clear them. Normal range is SpO2 95% to 100%.",
           "strategy": "Fluid restriction tempts students who confuse rhonchi with crackles. The change after coughing places the sound in secretions that he can clear.",
           "elimination": {
             "strategies": [
@@ -41624,7 +41624,7 @@
           "type": "multiple_choice",
           "stem": "The nurse is caring for a patient who was extubated 1 hour ago after surgery. The nurse hears a new harsh, high pitched sound over her neck on inspiration and sees the skin between her ribs pulling in with each breath. Oxygen saturation is 95% on 2 L/min by nasal cannula. What does the nurse do first?",
           "answer": "A",
-          "takeaway": "Stridor with retractions signals upper airway obstruction; the nurse stays, keeps the patient upright and calls for help, even when the saturation is normal.",
+          "takeaway": "Stridor with retractions signals upper airway obstruction; the nurse stays, keeps the patient upright and calls for help, even when the saturation is normal. Normal range is SpO2 95% to 100%.",
           "strategy": "The normal saturation invites more checking. Stridor and retractions are concerning signs on their own, and the airway comes before the number.",
           "elimination": {
             "strategies": [
@@ -41779,7 +41779,7 @@
           "type": "multiple_choice",
           "stem": "Assistive personnel report that a postoperative patient's oxygen saturation is 89% and that he keeps pulling at the sensor and \"is not making sense.\" He was oriented 2 hours ago. What does the nurse do first?",
           "answer": "C",
-          "takeaway": "New confusion is a concerning respiratory sign; with a low saturation, the nurse goes to the patient and assesses breathing and mental status before anything else.",
+          "takeaway": "New confusion is a concerning respiratory sign; with a low saturation, the nurse goes to the patient and assesses breathing and mental status before anything else. Normal range is SpO2 95% to 100%.",
           "strategy": "Fixing the sensor looks reasonable because he is moving. The confusion is a finding in its own right and points to hypoxemia, not a bad probe.",
           "elimination": {
             "strategies": [
@@ -41899,7 +41899,7 @@
           "type": "multiple_choice",
           "stem": "On a medical unit, a patient tells the nurse, \"I feel like I can't get enough air.\" Her respiratory rate is 18 breaths per minute, oxygen saturation is 96% on room air, and her lungs are clear. Which response by the nurse is best?",
           "answer": "D",
-          "takeaway": "Dyspnea is subjective: the nurse believes and explores the patient's report, along with appearance, speech, endurance, anxiety and mental status, rather than relying on numbers alone.",
+          "takeaway": "Dyspnea is subjective: the nurse believes and explores the patient's report, along with appearance, speech, endurance, anxiety and mental status, rather than relying on numbers alone. Normal range is SpO2 95% to 100%.",
           "strategy": "Normal numbers tempt the nurse to reassure. The patient's report is data, so the best response gathers more of it.",
           "elimination": {
             "strategies": [
@@ -42015,7 +42015,7 @@
           "type": "multiple_choice",
           "stem": "Thirty minutes after a bronchoscopy done under sedation, a patient is back on the unit. His oxygen saturation is 98% on 2 L/min by nasal cannula. He is hard to wake and breathes 8 times per minute with shallow breaths. What should the nurse do?",
           "answer": "A",
-          "takeaway": "Pulse oximetry does not measure ventilation or carbon dioxide; a sedated patient breathing slowly and shallowly needs action even with a normal saturation.",
+          "takeaway": "Pulse oximetry does not measure ventilation or carbon dioxide; a sedated patient breathing slowly and shallowly needs action even with a normal saturation. Normal range is SpO2 95% to 100%.",
           "strategy": "The 98% reading is the distractor everyone trusts. Monitoring sedation and airway status after a procedure means watching rate, depth and arousal, not only the oximeter.",
           "elimination": {
             "strategies": [
@@ -42267,7 +42267,7 @@
           "type": "multiple_choice",
           "stem": "The nurse learns that assistive personnel turned a patient's simple face mask oxygen below the prescribed minimum after she said the air felt too strong. Her oxygen saturation is 95%. What should the nurse do?",
           "answer": "B",
-          "takeaway": "A simple face mask must run at no less than its minimum prescribed flow to prevent carbon dioxide rebreathing.",
+          "takeaway": "A simple face mask must run at no less than its minimum prescribed flow to prevent carbon dioxide rebreathing. Normal range is SpO2 95% to 100%.",
           "strategy": "A 95% saturation makes the lower flow look harmless. The risk is carbon dioxide rebreathing, which pulse oximetry does not measure.",
           "elimination": {
             "strategies": [
@@ -42330,7 +42330,7 @@
             "C",
             "A"
           ],
-          "takeaway": "In suspected pneumonia, treat hypoxemia first, collect sputum and blood cultures before the first antibiotic dose, then give the antibiotic and evaluate the response.",
+          "takeaway": "In suspected pneumonia, treat hypoxemia first, collect sputum and blood cultures before the first antibiotic dose, then give the antibiotic and evaluate the response. Normal range is SpO2 95% to 100%.",
           "strategy": "Giving the antibiotic early feels most urgent for infection. Cultures drawn after it may grow nothing, so they come first, right after oxygen.",
           "elimination": {
             "strategies": [
@@ -42389,7 +42389,7 @@
           "type": "multiple_choice",
           "stem": "Ten minutes after a patient is placed on a nonrebreather mask for hypoxemia, his saturation has fallen from 94% to 88%, and the reservoir bag collapses flat when he breathes in. What should the nurse do first?",
           "answer": "D",
-          "takeaway": "A nonrebreather mask works only when its reservoir stays inflated and its one way valves function; a flat bag means little oxygen is being delivered.",
+          "takeaway": "A nonrebreather mask works only when its reservoir stays inflated and its one way valves function; a flat bag means little oxygen is being delivered. Normal range is SpO2 95% to 100%.",
           "strategy": "Changing devices feels like decisive action. The device is right; the equipment problem in front of the nurse is what needs fixing.",
           "elimination": {
             "strategies": [
@@ -42447,7 +42447,7 @@
           "type": "multiple_choice",
           "stem": "The nurse is caring for a patient who has been on a Venturi mask for 6 hours. The prescription allows the nurse to adjust the concentration to keep oxygen saturation between 92% and 96%. For the past hour her saturation has read 99%, and she is breathing comfortably. What should the nurse do?",
           "answer": "A",
-          "takeaway": "Oxygen is given at the lowest effective concentration consistent with the prescribed goal, because excess oxygen risks toxicity and absorption atelectasis.",
+          "takeaway": "Oxygen is given at the lowest effective concentration consistent with the prescribed goal, because excess oxygen risks toxicity and absorption atelectasis. Normal range is SpO2 95% to 100%.",
           "strategy": "A high saturation looks like success, which is the trap. The prescribed range has a maximum, and staying above it is a problem.",
           "elimination": {
             "strategies": [
@@ -42629,7 +42629,7 @@
               "D"
             ]
           },
-          "takeaway": "In pneumonia, new confusion with fever, a fast heart rate, low blood pressure, low urine output and a high lactate signals sepsis and needs immediate escalation.",
+          "takeaway": "In pneumonia, new confusion with fever, a fast heart rate, low blood pressure, low urine output and a high lactate signals sepsis and needs immediate escalation. Normal range is SpO2 95% to 100%.",
           "strategy": "Each finding alone has a mild explanation, which is the trap. Taken together with the lactate, they show infection affecting perfusion across the body.",
           "elimination": {
             "strategies": [
@@ -43008,7 +43008,7 @@
           "type": "multiple_choice",
           "stem": "A patient hospitalized with COVID 19 has a respiratory rate of 26 breaths per minute and an oxygen saturation of 92% on prescribed oxygen. She becomes short of breath walking to the bathroom and is drinking little because she feels tired. Which nursing action is indicated?",
           "answer": "D",
-          "takeaway": "COVID 19 nursing care includes positioning for ventilation, monitoring oxygenation trends, clustering care, supporting hydration, nutrition, rest and mobility, and escalating worsening findings promptly.",
+          "takeaway": "COVID 19 nursing care includes positioning for ventilation, monitoring oxygenation trends, clustering care, supporting hydration, nutrition, rest and mobility, and escalating worsening findings promptly. Normal range is SpO2 95% to 100%.",
           "strategy": "Fluid limits and strict bed rest sound protective. Her cues point to a fluid volume deficit and activity intolerance, so both work against her, while clustering care lowers her oxygen demand.",
           "elimination": {
             "strategies": [
@@ -43176,7 +43176,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Fewer wheezes mean improvement only when the patient also shows better air movement, such as longer speech and better alertness; otherwise suspect a silent chest.",
+          "takeaway": "Fewer wheezes mean improvement only when the patient also shows better air movement, such as longer speech and better alertness; otherwise suspect a silent chest. Normal range is SpO2 95% to 100%.",
           "strategy": "The saturation looks like proof, but she is on oxygen and saturation does not measure air movement. Speech is the direct sign of how much air she moves.",
           "elimination": {
             "strategies": [
@@ -43424,7 +43424,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "A normal saturation with a very low hemoglobin can still leave tissues hypoxic, because oxygen therapy treats hypoxemia, not decreased oxygen carrying capacity.",
+          "takeaway": "A normal saturation with a very low hemoglobin can still leave tissues hypoxic, because oxygen therapy treats hypoxemia, not decreased oxygen carrying capacity. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women); SpO2 95% to 100%.",
           "strategy": "The statement about oxygen doing little sounds uncaring, so students pick it as the error. The high saturation is the reassurance that misleads, because it says nothing about how much hemoglobin there is.",
           "elimination": {
             "strategies": [
@@ -43693,7 +43693,7 @@
             "r5": "Hypovolemia"
           },
           "scoring": "0/1",
-          "takeaway": "Oxygenation suffers from more than the lungs: fever and shivering raise demand, anemia lowers carrying capacity, and low volume reduces delivery.",
+          "takeaway": "Oxygenation suffers from more than the lungs: fever and shivering raise demand, anemia lowers carrying capacity, and low volume reduces delivery. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women).",
           "strategy": "Low blood pressure tempts the anemia column because both reduce delivery. Ask what is missing: red cells for capacity, fluid for volume.",
           "elimination": {
             "strategies": [
@@ -43757,7 +43757,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "When pneumonia fills alveoli and saturation falls on the same oxygen flow, impaired gas exchange outranks transmission risk, volume risk and chronic anemia.",
+          "takeaway": "When pneumonia fills alveoli and saturation falls on the same oxygen flow, impaired gas exchange outranks transmission risk, volume risk and chronic anemia. Normal range is SpO2 95% to 100%.",
           "strategy": "Anemia is the near miss because it also lowers oxygen delivery. Anemia lowers how much hemoglobin there is, not how saturated it is, so the new drop points to the lungs.",
           "elimination": {
             "strategies": [
@@ -43991,7 +43991,7 @@
             "r6": "Shows progress"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluation after pneumonia checks gas exchange, infection, fluids and smoking cessation, and any new finding such as confusion is followed up even when the rest improves.",
+          "takeaway": "Evaluation after pneumonia checks gas exchange, infection, fluids and smoking cessation, and any new finding such as confusion is followed up even when the rest improves. Normal range is SpO2 95% to 100%.",
           "strategy": "A plan to use nicotine patches sounds like success, which makes it easy to mark as progress. Medication without counseling is the weaker plan.",
           "elimination": {
             "strategies": [
@@ -44058,7 +44058,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "In carbon monoxide poisoning, pulse oximetry reads falsely normal; treat with 100% oxygen based on the history and symptoms.",
+          "takeaway": "In carbon monoxide poisoning, pulse oximetry reads falsely normal; treat with 100% oxygen based on the history and symptoms. Normal range is SpO2 95% to 100%.",
           "strategy": "A saturation of 99% looks like proof that oxygenation is fine. The oximeter reads carbon monoxide on hemoglobin as if it were oxygen.",
           "elimination": {
             "strategies": [
@@ -44122,7 +44122,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Incentive spirometry: exhale fully, then a slow, deep breath held 3 to 5 seconds, 10 to 15 times every 1 to 2 hours while awake.",
+          "takeaway": "Incentive spirometry: exhale fully, then a slow, deep breath held 3 to 5 seconds, 10 to 15 times every 1 to 2 hours while awake. Normal range is pH 7.35 to 7.45; PaCO2 35 to 45 mm Hg; HCO3 22 to 26 mEq/L.",
           "strategy": "Making the ball jump high looks like success. A slow breath that is held is what keeps the alveoli open.",
           "elimination": {
             "strategies": [
@@ -44303,7 +44303,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "A standard nasal cannula delivers about 24% to 44% at 1 to 6 L/min; above 6 L/min it adds irritation, not oxygen.",
+          "takeaway": "A standard nasal cannula delivers about 24% to 44% at 1 to 6 L/min; above 6 L/min it adds irritation, not oxygen. Normal range is SpO2 95% to 100%.",
           "strategy": "Turning up the flow is the reflex when saturation drops. The cannula has a ceiling, so the device must change instead.",
           "elimination": {
             "strategies": [
@@ -45417,7 +45417,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In dark skin, check pallor in the mucous membranes under ambient or halogen light; brown skin may look yellow brown and very dark skin ash gray.",
+          "takeaway": "In dark skin, check pallor in the mucous membranes under ambient or halogen light; brown skin may look yellow brown and very dark skin ash gray. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women).",
           "strategy": "Blanching and skin comparison are real techniques that work poorly in dark skin. Go where pigment does not hide the color.",
           "elimination": {
             "strategies": [
@@ -45531,7 +45531,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Petechiae are often not visible on dark skin; inspect the oral mucosa and conjunctiva.",
+          "takeaway": "Petechiae are often not visible on dark skin; inspect the oral mucosa and conjunctiva. Normal range is platelets 150,000 to 400,000/mm3.",
           "strategy": "Repeating the skin check under better light feels like a fix. The problem is the site, not the light.",
           "elimination": {
             "strategies": [
@@ -45704,7 +45704,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Tenting is weak evidence of dehydration in aging skin; a dry mouth and a high sodium confirm fluid loss, which outranks stable aging changes and a lesion that needs referral.",
+          "takeaway": "Tenting is weak evidence of dehydration in aging skin; a dry mouth and a high sodium confirm fluid loss, which outranks stable aging changes and a lesion that needs referral. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Two patients have tented skin, and the changing brown spot also needs follow up. Only the woman with a dry mouth and a high sodium has a fluid problem that cannot wait.",
           "elimination": {
             "strategies": [
@@ -46830,7 +46830,7 @@
             "r5": "Cyanosis"
           },
           "scoring": "0/1",
-          "takeaway": "Jaundice yellows the sclera; carotene does not; cyanosis is blue or gray from low oxygen; pallor is from low hemoglobin or flow.",
+          "takeaway": "Jaundice yellows the sclera; carotene does not; cyanosis is blue or gray from low oxygen; pallor is from low hemoglobin or flow. Normal range is SpO2 95% to 100%.",
           "strategy": "Yellow skin tempts jaundice every time. Check the sclera.",
           "elimination": {
             "strategies": [
@@ -47084,7 +47084,7 @@
             "r6": "Expected aging change"
           },
           "scoring": "0/1",
-          "takeaway": "In older adults, judge hydration by sodium, urine and intake rather than by turgor; tenting that matches an earlier baseline reflects aging skin.",
+          "takeaway": "In older adults, judge hydration by sodium, urine and intake rather than by turgor; tenting that matches an earlier baseline reflects aging skin. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The tented hand looks like dehydration in a patient who is dehydrated. It matched his baseline when he drank well, so the sodium and the urine carry the fluid judgment.",
           "elimination": {
             "strategies": [
@@ -47148,7 +47148,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Over a bony prominence in dark skin, new darker, warm, firm skin without visible blanching points to early pressure injury rather than a bruise or pigment change.",
+          "takeaway": "Over a bony prominence in dark skin, new darker, warm, firm skin without visible blanching points to early pressure injury rather than a bruise or pigment change. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Bruising is tempting because a bruise in dark skin also looks darker and can feel firm. No fall or injury, plus warmth over the bone he has lain on all night, points to pressure.",
           "elimination": {
             "strategies": [
@@ -47229,7 +47229,7 @@
             "C",
             "D"
           ],
-          "takeaway": "For early pressure injury in dark skin, reposition at least every 2 hours, keep weight off bony prominences and track the area by warmth and firmness rather than blanching.",
+          "takeaway": "For early pressure injury in dark skin, reposition at least every 2 hours, keep weight off bony prominences and track the area by warmth and firmness rather than blanching. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Checking for blanching sounds like standard pressure injury care. In very dark skin blanching is often not visible, so palpation for warmth and firmness is how the nurse tracks the area.",
           "elimination": {
             "strategies": [
@@ -47294,7 +47294,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Moving a patient up with a lift sheet and a second person is assigned to assistive personnel; judging whether infection has spread and teaching stay with the nurse.",
+          "takeaway": "Moving a patient up with a lift sheet and a second person is assigned to assistive personnel; judging whether infection has spread and teaching stay with the nurse. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Measuring the forearm looks like a simple data task. Deciding whether the area has spread is assessment, while lifting him with a sheet is routine care that also prevents shearing.",
           "elimination": {
             "strategies": [
@@ -47376,7 +47376,7 @@
             "r5": "Needs follow up"
           },
           "scoring": "0/1",
-          "takeaway": "In dark skin, healing shows as darker skin fading back to baseline tone and cooling; new pain or a temperature change over a bony area needs follow up even when it looks normal.",
+          "takeaway": "In dark skin, healing shows as darker skin fading back to baseline tone and cooling; new pain or a temperature change over a bony area needs follow up even when it looks normal. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The heel looks unchanged, which tempts a call of no problem. In dark skin, deep pressure damage may not be visible, so his reported pain and the cooler heel carry the decision.",
           "elimination": {
             "strategies": [
@@ -47521,7 +47521,7 @@
             "r5": "Needs follow up"
           },
           "scoring": "0/1",
-          "takeaway": "Nail color reflects circulation and systemic disease; interpret each finding against the patient's history.",
+          "takeaway": "Nail color reflects circulation and systemic disease; interpret each finding against the patient's history. Normal range is hemoglobin 14 to 18 g/dL (men), 12 to 16 g/dL (women).",
           "strategy": "Splinter hemorrhages appear twice. The same finding needs follow up with fever and a murmur, but is explained by a crushed finger.",
           "elimination": {
             "strategies": [
@@ -50934,7 +50934,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "The skin bundle's fluid goal gives way to an ordered fluid restriction; meet nutrition needs through the dietitian within the limit.",
+          "takeaway": "The skin bundle's fluid goal gives way to an ordered fluid restriction; meet nutrition needs through the dietitian within the limit. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "The 2000 to 3000 mL goal and the dietitian consult are the textbook bundle. The ordered restriction in the stem makes the fluid half wrong for this patient.",
           "elimination": {
             "strategies": [
@@ -51328,7 +51328,7 @@
           ],
           "format": "+/-",
           "scoring": "+/-",
-          "takeaway": "Nonblanchable redness, a maroon boggy area on intact skin, moisture and poor intake need follow up; redness that blanches and clears after turning does not.",
+          "takeaway": "Nonblanchable redness, a maroon boggy area on intact skin, moisture and poor intake need follow up; redness that blanches and clears after turning does not. Normal range is SpO2 95% to 100%.",
           "strategy": "Both the hip and the sacrum are red, which tempts a student to flag both. Only the sacral redness fails to blanch, and the maroon heel and poor intake are easy to pass over.",
           "elimination": {
             "strategies": [
@@ -51563,7 +51563,7 @@
             "F",
             "G"
           ],
-          "takeaway": "Float the heels, keep the head of the bed at or below 30 degrees, pad bony prominences with foam and support fluids and nutrition; never massage red skin or scrub it dry.",
+          "takeaway": "Float the heels, keep the head of the bed at or below 30 degrees, pad bony prominences with foam and support fluids and nutrition; never massage red skin or scrub it dry. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "Massage, firm scrubbing and a full side lying turn all sound like ways to help the sacrum. Each one adds pressure or friction, while the high sodium makes the fluid goal part of the plan.",
           "elimination": {
             "strategies": [
@@ -51710,7 +51710,7 @@
             "r5": "Not improving"
           },
           "scoring": "0/1",
-          "takeaway": "Blanching redness, a falling sodium and better intake show the plan is working; a blood filled blister on a deep tissue injury and raw skin under a brief show it is not.",
+          "takeaway": "Blanching redness, a falling sodium and better intake show the plan is working; a blood filled blister on a deep tissue injury and raw skin under a brief show it is not. Normal range is sodium 135 to 145 mEq/L.",
           "strategy": "A blister can look like the heel is finally coming to the surface to heal. A blood filled blister over maroon skin means the deep tissue injury is getting worse.",
           "elimination": {
             "strategies": [
@@ -52289,7 +52289,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "A reading that does not fit the trend and came from a wet or squeezed finger is repeated before any dose is based on it.",
+          "takeaway": "A reading that does not fit the trend and came from a wet or squeezed finger is repeated before any dose is based on it. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The stem gives a number and two reasons to doubt it. Settle the doubt before charting, feeding or calling.",
           "elimination": {
             "strategies": [
@@ -52347,7 +52347,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Rapid-acting insulin is given when the food is present, and a sliding scale dose is based on the glucose at the time it is given.",
+          "takeaway": "Rapid-acting insulin is given when the food is present, and a sliding scale dose is based on the glucose at the time it is given. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Two questions decide it: when is the food here, and how old will the number be by then.",
           "elimination": {
             "strategies": [
@@ -52405,7 +52405,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Effective glucose treatment lands between 70 and 180 mg/dL. A correction scale ordered with meals is not used between meals.",
+          "takeaway": "Effective glucose treatment lands between 70 and 180 mg/dL. A correction scale ordered with meals is not used between meals. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Check the number against the target range first, then read exactly when the scale applies.",
           "elimination": {
             "strategies": [
@@ -52463,7 +52463,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "A value under 70 mg/dL is a low even with no symptoms. Treat it, recheck in 15 minutes and do not give insulin to a patient who is low.",
+          "takeaway": "A value under 70 mg/dL is a low even with no symptoms. Treat it, recheck in 15 minutes and do not give insulin to a patient who is low. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Two options hold the insulin. The one stated cue is 68 mg/dL, which is under 70 mg/dL, so the low itself needs treatment and a timed recheck.",
           "elimination": {
             "strategies": [
@@ -52837,7 +52837,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Alert and able to swallow with a glucose under 70 mg/dL: 15 to 20 g of fast-acting carbohydrate, then a fingerstick recheck in 15 minutes.",
+          "takeaway": "Alert and able to swallow with a glucose under 70 mg/dL: 15 to 20 g of fast-acting carbohydrate, then a fingerstick recheck in 15 minutes. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The assessment is complete in the stem, so act. Then check each option for the amount, the type of food and the recheck time.",
           "elimination": {
             "strategies": [
@@ -52899,7 +52899,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A treated low has resolved when the 15 minute recheck is 70 mg/dL or higher. Symptoms do not decide it.",
+          "takeaway": "A treated low has resolved when the 15 minute recheck is 70 mg/dL or higher. Symptoms do not decide it. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Evaluate with the measure the treatment was aimed at: a number, at 15 minutes, at or above 70 mg/dL.",
           "elimination": {
             "strategies": [
@@ -53076,7 +53076,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Mealtime insulin follows the meal the patient actually eats. Basal insulin is given on the clock and continues through illness.",
+          "takeaway": "Mealtime insulin follows the meal the patient actually eats. Basal insulin is given on the clock and continues through illness. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The same missed meal has opposite effects on the two insulins. Decide which kind Lantus is.",
           "elimination": {
             "strategies": [
@@ -53192,7 +53192,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Fasting glucose reflects the long-acting insulin. Glucose after meals reflects the rapid-acting insulin.",
+          "takeaway": "Fasting glucose reflects the long-acting insulin. Glucose after meals reflects the rapid-acting insulin. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Match each set of readings to the insulin that is responsible for it, then see which set is out of range.",
           "elimination": {
             "strategies": [
@@ -53331,7 +53331,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Avoid damaged or thickened areas and rotate within one region. When a patient moves to healthy tissue the same dose absorbs better, so watch for lows.",
+          "takeaway": "Avoid damaged or thickened areas and rotate within one region. When a patient moves to healthy tissue the same dose absorbs better, so watch for lows. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The high readings have a cause in the stem. Fix the site, keep the region and plan for what better absorption does.",
           "elimination": {
             "strategies": [
@@ -53504,7 +53504,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Exercise lowers glucose most when it lands on an insulin's peak. Check before activity and put food ahead of it. Do not inject a limb that is about to work.",
+          "takeaway": "Exercise lowers glucose most when it lands on an insulin's peak. Check before activity and put food ahead of it. Do not inject a limb that is about to work. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Stopping the walk and covering the walk both end the lows. The stated cue is the time: 1430 sits inside the NPH peak, so cover that window and keep the activity.",
           "elimination": {
             "strategies": [
@@ -53624,7 +53624,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Hold mealtime insulin and clarify it when the glucose is under 70 mg/dL or the patient will not be eating.",
+          "takeaway": "Hold mealtime insulin and clarify it when the glucose is under 70 mg/dL or the patient will not be eating. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The number is fine and the timing is fine. The cue that decides it is what the patient says about eating.",
           "elimination": {
             "strategies": [
@@ -53741,7 +53741,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Read the trend, not only the number. A glucose falling toward 70 mg/dL with reduced intake, ahead of an insulin's peak, is a reason to question the dose before giving it.",
+          "takeaway": "Read the trend, not only the number. A glucose falling toward 70 mg/dL with reduced intake, ahead of an insulin's peak, is a reason to question the dose before giving it. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Giving it and questioning it are both defensible at 72 mg/dL. The cues that tip it are the fall from 140 mg/dL and the half eaten dinner.",
           "elimination": {
             "strategies": [
@@ -53985,7 +53985,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "If a glucose result does not match the patient and technique was correct, test the meter with control solution or send a serum glucose before acting.",
+          "takeaway": "If a glucose result does not match the patient and technique was correct, test the meter with control solution or send a serum glucose before acting. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "The repeat matched the first reading, which seems to confirm it. The same meter and strips can repeat the same error.",
           "elimination": {
             "strategies": [
@@ -54048,7 +54048,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "In type 1 diabetes, a high glucose during illness calls for a ketone check; never stop basal insulin.",
+          "takeaway": "In type 1 diabetes, a high glucose during illness calls for a ketone check; never stop basal insulin. Normal range is glucose 70 to 99 mg/dL fasting (below 70 mg/dL is hypoglycemia).",
           "strategy": "Holding insulin when a patient is not eating is usually the cautious move. In type 1 diabetes it is the move that causes ketoacidosis.",
           "elimination": {
             "strategies": [

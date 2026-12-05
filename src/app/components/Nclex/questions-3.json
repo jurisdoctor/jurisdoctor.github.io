@@ -3554,7 +3554,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Inflammation moves through three stages: vascular (redness, warmth, swelling), cellular exudate (neutrophils and pus), and tissue repair and replacement (new tissue). The stages overlap, so read the dominant finding, not the day count.",
+          "takeaway": "Inflammation moves through three stages: vascular (redness, warmth, swelling), cellular exudate (neutrophils and pus), and tissue repair and replacement (new tissue). The stages overlap, so read the dominant finding, not the day count. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -4509,7 +4509,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Eosinophils rise for two reasons: parasites and allergic responses. The history and current findings decide which one fits.",
+          "takeaway": "Eosinophils rise for two reasons: parasites and allergic responses. The history and current findings decide which one fits. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -6909,7 +6909,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Macrophage cytokines such as colony stimulating factor speed marrow production, so neutrophils can rise sharply within 12 hours. A rise of mature cells with few bands means the marrow is keeping pace; a high band count (left shift) means it is not.",
+          "takeaway": "Macrophage cytokines such as colony stimulating factor speed marrow production, so neutrophils can rise sharply within 12 hours. A rise of mature cells with few bands means the marrow is keeping pace; a high band count (left shift) means it is not. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "strategy": "Read the differential: mature cells with few bands point to an effective response. Then explain the speed with macrophage signaling.",
           "elimination": {
             "strategies": [
@@ -7218,7 +7218,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "A left shift means more bands, immature neutrophils, are in the blood, which points to an acute bacterial infection.",
+          "takeaway": "A left shift means more bands, immature neutrophils, are in the blood, which points to an acute bacterial infection. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -7308,7 +7308,7 @@
             "r6": "Local"
           },
           "scoring": "0/1",
-          "takeaway": "Local signs appear at the site: redness, warmth, swelling, pain, drainage. Systemic signs involve the whole body: fever, chills, malaise, anorexia and a rising white blood cell count.",
+          "takeaway": "Local signs appear at the site: redness, warmth, swelling, pain, drainage. Systemic signs involve the whole body: fever, chills, malaise, anorexia and a rising white blood cell count. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -8488,7 +8488,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A left shift means the marrow is sending out immature neutrophils that cannot phagocytose, a sign the body is losing ground to a continuing infection. Read the results now with the wound and the baseline, not alone and not by temperature.",
+          "takeaway": "A left shift means the marrow is sending out immature neutrophils that cannot phagocytose, a sign the body is losing ground to a continuing infection. Read the results now with the wound and the baseline, not alone and not by temperature. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -8751,7 +8751,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "An ESR above 20 mm/hr says inflammation or infection is present somewhere in the body. It cannot say which, so the nurse reads it together with the history and the assessment of the site.",
+          "takeaway": "An ESR above 20 mm/hr says inflammation or infection is present somewhere in the body. It cannot say which, so the nurse reads it together with the history and the assessment of the site. Normal range is about 0 to 20 mm/hr for ESR.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -9506,7 +9506,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Malnutrition impairs immune cell function and slows wound healing. A low prealbumin level points to poor protein status, so expect a plan to raise protein intake.",
+          "takeaway": "Malnutrition impairs immune cell function and slows wound healing. A low prealbumin level points to poor protein status, so expect a plan to raise protein intake. Normal range is 15 to 36 mg/dL for prealbumin.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -10345,7 +10345,7 @@
             "r5": "Suggests infection"
           },
           "scoring": "0/1",
-          "takeaway": "Inflammation can occur without infection, as at the knee. Infection shows as a worsening change from baseline: spreading redness past a marked border, purulent drainage, and in older adults new confusion with only a small rise in temperature.",
+          "takeaway": "Inflammation can occur without infection, as at the knee. Infection shows as a worsening change from baseline: spreading redness past a marked border, purulent drainage, and in older adults new confusion with only a small rise in temperature. Normal range is 15 to 36 mg/dL for prealbumin.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -10758,7 +10758,7 @@
             "r6": "Shows progress"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate an infection against the baselines you documented: the marked border, the drainage, mental status, and a temperature not masked by medicine. A wound that is responding does not end the plan if the factors that weaken immunity, poor intake and high blood glucose, have not changed.",
+          "takeaway": "Evaluate an infection against the baselines you documented: the marked border, the drainage, mental status, and a temperature not masked by medicine. A wound that is responding does not end the plan if the factors that weaken immunity, poor intake and high blood glucose, have not changed. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -10835,7 +10835,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Interpret the white cell count with the assessment. A low count in an immunosuppressed patient can hide infection, while a modest rise after surgery can reflect inflammation alone.",
+          "takeaway": "Interpret the white cell count with the assessment. A low count in an immunosuppressed patient can hide infection, while a modest rise after surgery can reflect inflammation alone. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "strategy": "Ask which patient's findings could be worse than they look. Muted defenses plus new lung findings outweigh a lab number with a clean incision.",
           "elimination": {
             "strategies": [
@@ -11308,7 +11308,7 @@
             "E",
             "F"
           ],
-          "takeaway": "The microbiome protects the body by crowding out harmful organisms. Broad spectrum antibiotics disrupt it, allowing thrush, C. difficile diarrhea and GI upset. Drug allergy and IV site problems have other causes.",
+          "takeaway": "The microbiome protects the body by crowding out harmful organisms. Broad spectrum antibiotics disrupt it, allowing thrush, C. difficile diarrhea and GI upset. Drug allergy and IV site problems have other causes. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "strategy": "For each finding, ask whether it comes from losing protective organisms, from the drug itself, or from the IV device.",
           "elimination": {
             "strategies": [
@@ -12841,7 +12841,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Troponin is the most specific marker of myocardial injury. It rises within hours, so a single normal value early on does not rule out injury.",
+          "takeaway": "Troponin is the most specific marker of myocardial injury. It rises within hours, so a single normal value early on does not rule out injury. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -12991,7 +12991,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "HDL is the protective lipid: higher is better. LDL, triglycerides and total cholesterol raise coronary risk when high.",
+          "takeaway": "HDL is the protective lipid: higher is better. LDL, triglycerides and total cholesterol raise coronary risk when high. Normal range is above about 45 to 55 mg/dL for HDL.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -13811,7 +13811,7 @@
             ]
           },
           "scoring": "0/1",
-          "takeaway": "A troponin T or I above its reference indicates myocardial injury or infarction. Report it, obtain an ECG, and repeat troponin in 3 to 6 hours while tracking the pain.",
+          "takeaway": "A troponin T or I above its reference indicates myocardial injury or infarction. Report it, obtain an ECG, and repeat troponin in 3 to 6 hours while tracking the pain. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -14813,7 +14813,7 @@
             "B",
             "D"
           ],
-          "takeaway": "High LDL, high total cholesterol, and high triglycerides raise the risk for coronary artery disease. HDL works the other way: a high level protects, and a low level removes that protection, even when LDL is in the desired range. Lipid values do not cancel each other.",
+          "takeaway": "High LDL, high total cholesterol, and high triglycerides raise the risk for coronary artery disease. HDL works the other way: a high level protects, and a low level removes that protection, even when LDL is in the desired range. Lipid values do not cancel each other. Normal range is above about 45 to 55 mg/dL for HDL and below 200 mg/dL for total cholesterol.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -17022,7 +17022,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Denial is a common and normal defense mechanism after a cardiac event, and the patient may deny the condition, say it is gone, or be excessively cheerful. It becomes maladaptive when the patient does not follow the interprofessional plan of care, so the nurse watches adherence rather than confronting the denial.",
+          "takeaway": "Denial is a common and normal defense mechanism after a cardiac event, and the patient may deny the condition, say it is gone, or be excessively cheerful. It becomes maladaptive when the patient does not follow the interprofessional plan of care, so the nurse watches adherence rather than confronting the denial. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -17520,7 +17520,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "When premature ventricular contractions appear after a loop diuretic is increased, review potassium first, then magnesium. Both are wasted by the diuretic, but low potassium is the more common and more immediate cause of ventricular dysrhythmias. Chest tightness that comes only with the skipped beats points to the rhythm, not to new muscle injury.",
+          "takeaway": "When premature ventricular contractions appear after a loop diuretic is increased, review potassium first, then magnesium. Both are wasted by the diuretic, but low potassium is the more common and more immediate cause of ventricular dysrhythmias. Chest tightness that comes only with the skipped beats points to the rhythm, not to new muscle injury. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -18310,7 +18310,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A rising troponin means heart muscle is being injured now and is the result to act on first. Lipid values guide long term risk and must be drawn fasting; a statin needs weeks to work. An INR in the target range on warfarin is the goal, not a problem.",
+          "takeaway": "A rising troponin means heart muscle is being injured now and is the result to act on first. Lipid values guide long term risk and must be drawn fasting; a statin needs weeks to work. An INR in the target range on warfarin is the goal, not a problem. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -18800,7 +18800,7 @@
             "B",
             "D"
           ],
-          "takeaway": "Nonmodifiable risk factors are age, family history and genetic risk (heart disease in a close relative at a young age), and heredity. Hypertension, high LDL, inactivity, smoking, obesity and diabetes control are modifiable and are the focus of teaching.",
+          "takeaway": "Nonmodifiable risk factors are age, family history and genetic risk (heart disease in a close relative at a young age), and heredity. Hypertension, high LDL, inactivity, smoking, obesity and diabetes control are modifiable and are the focus of teaching. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -19097,7 +19097,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "For chest pressure, the 12 lead ECG comes first, within 10 minutes of arrival, because it shows an infarction in progress at once. Troponin, electrolytes and the chest x ray follow; a normal early troponin never rules out an infarction.",
+          "takeaway": "For chest pressure, the 12 lead ECG comes first, within 10 minutes of arrival, because it shows an infarction in progress at once. Troponin, electrolytes and the chest x ray follow; a normal early troponin never rules out an infarction. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -19787,7 +19787,7 @@
             "r6": "Indicated"
           },
           "scoring": "0/1",
-          "takeaway": "With active myocardial injury, plan to watch (continuous monitoring, serial troponin, ECG with symptoms), to prepare (a basic metabolic panel before contrast), and to avoid raising oxygen demand (no stress test, no walking).",
+          "takeaway": "With active myocardial injury, plan to watch (continuous monitoring, serial troponin, ECG with symptoms), to prepare (a basic metabolic panel before contrast), and to avoid raising oxygen demand (no stress test, no walking). Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -19877,7 +19877,7 @@
             "C",
             "D"
           ],
-          "takeaway": "Before a catheterization with contrast: ask about prior contrast reactions, check kidney function, report metformin with falling kidney function, mark baseline distal pulses, keep the patient without food as prescribed, and make sure the provider has explained the procedure before consent is signed.",
+          "takeaway": "Before a catheterization with contrast: ask about prior contrast reactions, check kidney function, report metformin with falling kidney function, mark baseline distal pulses, keep the patient without food as prescribed, and make sure the provider has explained the procedure before consent is signed. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -19978,7 +19978,7 @@
             "r6": "Expected progress"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluation compares each finding with the goal. Relief of the ischemic symptom, a falling troponin, intact distal pulses and a good MAP show the heart is being treated. Falling urine output with a rising creatinine after contrast, and a new S3 with crackles, are new problems.",
+          "takeaway": "Evaluation compares each finding with the goal. Relief of the ischemic symptom, a falling troponin, intact distal pulses and a good MAP show the heart is being treated. Falling urine output with a rising creatinine after contrast, and a new S3 with crackles, are new problems. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -20383,7 +20383,7 @@
             "E",
             "F"
           ],
-          "takeaway": "Low magnesium, low calcium and low potassium prolong the QT interval and raise the risk of ventricular dysrhythmias such as torsades de pointes. High calcium shortens the QT.",
+          "takeaway": "Low magnesium, low calcium and low potassium prolong the QT interval and raise the risk of ventricular dysrhythmias such as torsades de pointes. High calcium shortens the QT. Normal range is 1.3 to 2.1 mEq/L for magnesium, 9.0 to 10.5 mg/dL for calcium, and 3.5 to 5.0 mEq/L for potassium.",
           "strategy": "Check each value against normal first, then ask what that imbalance does to repolarization.",
           "elimination": {
             "strategies": [
@@ -20791,7 +20791,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "BNP is released when the ventricles are stretched by volume overload; it is often elevated in heart failure. The echocardiogram shows structure and ejection fraction.",
+          "takeaway": "BNP is released when the ventricles are stretched by volume overload; it is often elevated in heart failure. The echocardiogram shows structure and ejection fraction. Normal range is below 100 pg/mL for BNP.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -21497,7 +21497,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "B type natriuretic peptide rises when the ventricles stretch with fluid overload, so a falling level tracks fluid removal. Ejection fraction measures contraction, the chest x ray shows heart size and congestion, and a falling potassium shows a diuretic effect, not less fluid.",
+          "takeaway": "B type natriuretic peptide rises when the ventricles stretch with fluid overload, so a falling level tracks fluid removal. Ejection fraction measures contraction, the chest x ray shows heart size and congestion, and a falling potassium shows a diuretic effect, not less fluid. Normal range is below 100 pg/mL for BNP.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -21728,7 +21728,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Digoxin toxicity: anorexia, fatigue, blurred vision, mental status changes, bradycardia, and new rhythm changes. Low potassium makes toxicity more likely, so check potassium along with the digoxin level.",
+          "takeaway": "Digoxin toxicity: anorexia, fatigue, blurred vision, mental status changes, bradycardia, and new rhythm changes. Low potassium makes toxicity more likely, so check potassium along with the digoxin level. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "none",
@@ -23160,7 +23160,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Electrolytes, blood urea nitrogen, and creatinine are monitored in heart failure. Poor kidney perfusion raises blood urea nitrogen and creatinine, so a rising creatinine during diuresis is reported even when the lungs and ankles are clear.",
+          "takeaway": "Electrolytes, blood urea nitrogen, and creatinine are monitored in heart failure. Poor kidney perfusion raises blood urea nitrogen and creatinine, so a rising creatinine during diuresis is reported even when the lungs and ankles are clear. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -23411,7 +23411,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "In chronic heart failure, many findings are abnormal at baseline. Follow up the finding that is new or worse: new night time dyspnea signals pulmonary congestion, while a small weight change, a steady BNP and an expected drug effect do not.",
+          "takeaway": "In chronic heart failure, many findings are abnormal at baseline. Follow up the finding that is new or worse: new night time dyspnea signals pulmonary congestion, while a small weight change, a steady BNP and an expected drug effect do not. Normal range is below 100 pg/mL for BNP.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -23567,7 +23567,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "ACE inhibitors raise potassium; loop diuretics lower it. Patients taking an ACE inhibitor avoid potassium based salt substitutes unless the provider approves, and they season food with herbs, spices, and lemon instead.",
+          "takeaway": "ACE inhibitors raise potassium; loop diuretics lower it. Patients taking an ACE inhibitor avoid potassium based salt substitutes unless the provider approves, and they season food with herbs, spices, and lemon instead. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -24930,7 +24930,7 @@
             "r6": "Treatment is working"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate heart failure treatment by breathing (SpO2, respiratory rate, lung sounds, orthopnea) and fluid (weight, urine output). Then check the cost of diuresis: orthostatic hypotension and low potassium.",
+          "takeaway": "Evaluate heart failure treatment by breathing (SpO2, respiratory rate, lung sounds, orthopnea) and fluid (weight, urine output). Then check the cost of diuresis: orthostatic hypotension and low potassium. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -25005,7 +25005,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "ACE inhibitors and ARBs can raise serum potassium. Check potassium and blood pressure before giving them, and hold and report a high potassium or low blood pressure.",
+          "takeaway": "ACE inhibitors and ARBs can raise serum potassium. Check potassium and blood pressure before giving them, and hold and report a high potassium or low blood pressure. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "strategy": "Connect the drug to the lab. When a result shows the drug's known adverse effect at a dangerous level, the dose is held and reported.",
           "elimination": {
             "strategies": [
@@ -25272,7 +25272,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Low serum sodium in heart failure usually reflects dilutional hyponatremia: excess water lowers the concentration while total sodium is high. Treat the fluid excess; do not add salt.",
+          "takeaway": "Low serum sodium in heart failure usually reflects dilutional hyponatremia: excess water lowers the concentration while total sodium is high. Treat the fluid excess; do not add salt. Normal range is 136 to 145 mEq/L for sodium.",
           "strategy": "Read the concentration with the volume cues. Gain, crackles, edema and JVD mean too much water, which explains a low concentration.",
           "elimination": {
             "strategies": [
@@ -25333,7 +25333,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Left sided heart failure causes hypoxemia because fluid in the alveoli blocks oxygen diffusion. Early on, fast breathing causes respiratory alkalosis; as the patient tires, respiratory acidosis can follow. Treat the hypoxemia first.",
+          "takeaway": "Left sided heart failure causes hypoxemia because fluid in the alveoli blocks oxygen diffusion. Early on, fast breathing causes respiratory alkalosis; as the patient tires, respiratory acidosis can follow. Treat the hypoxemia first. Normal range is 7.35 to 7.45 for pH, 35 to 45 mm Hg for PaCO2, and 80 to 100 mm Hg for PaO2.",
           "strategy": "Interpret pH, then PaCO2, then bicarbonate, then PaO2. Then ask what is driving the fast breathing.",
           "elimination": {
             "strategies": [
@@ -26771,7 +26771,7 @@
             "C",
             "E"
           ],
-          "takeaway": "Primary hypertension has risk factors but no causing disease. High pressure with low potassium, an abdominal bruit, or episodes of a racing pulse with sweating point to a secondary cause: primary aldosteronism, renal artery stenosis or pheochromocytoma.",
+          "takeaway": "Primary hypertension has risk factors but no causing disease. High pressure with low potassium, an abdominal bruit, or episodes of a racing pulse with sweating point to a secondary cause: primary aldosteronism, renal artery stenosis or pheochromocytoma. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -27390,7 +27390,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Nursing care for antihypertensives: monitor the pressure and orthostatic changes, assess each drug's adverse effects, and reinforce adherence. When adherence and accurate measurement are confirmed and the pressure is still above goal, a second drug is expected, since many patients need 2 or more.",
+          "takeaway": "Nursing care for antihypertensives: monitor the pressure and orthostatic changes, assess each drug's adverse effects, and reinforce adherence. When adherence and accurate measurement are confirmed and the pressure is still above goal, a second drug is expected, since many patients need 2 or more. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -27874,7 +27874,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Target organ damage is the end result of persistent hypertension: stroke in the brain, left ventricular hypertrophy, CAD or heart failure in the heart, chronic kidney disease, and peripheral vascular disease. A rising creatinine is kidney damage, while symptoms, high readings and lipids are not.",
+          "takeaway": "Target organ damage is the end result of persistent hypertension: stroke in the brain, left ventricular hypertrophy, CAD or heart failure in the heart, chronic kidney disease, and peripheral vascular disease. A rising creatinine is kidney damage, while symptoms, high readings and lipids are not. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -27966,7 +27966,7 @@
             "B",
             "D"
           ],
-          "takeaway": "Thiazide and loop diuretics cause potassium loss and fluid loss: watch for low potassium, muscle weakness, irregular pulse, dizziness and orthostatic drops. Cough belongs to ACE inhibitors.",
+          "takeaway": "Thiazide and loop diuretics cause potassium loss and fluid loss: watch for low potassium, muscle weakness, irregular pulse, dizziness and orthostatic drops. Cough belongs to ACE inhibitors. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -28418,7 +28418,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Autoimmune disease is a risk factor for atherosclerosis, so a patient with lupus and none of the usual risks can still have coronary plaque. New chest pressure that comes with exertion and eases with rest needs urgent evaluation.",
+          "takeaway": "Autoimmune disease is a risk factor for atherosclerosis, so a patient with lupus and none of the usual risks can still have coronary plaque. New chest pressure that comes with exertion and eases with rest needs urgent evaluation. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -29331,7 +29331,7 @@
             "D",
             "E"
           ],
-          "takeaway": "When a patient takes an antihypertensive, check the blood pressure response, orthostatic changes and the adverse effects of each drug: potassium loss and orthostatic hypotension with a thiazide, cough, high potassium and angioedema with an ACE inhibitor.",
+          "takeaway": "When a patient takes an antihypertensive, check the blood pressure response, orthostatic changes and the adverse effects of each drug: potassium loss and orthostatic hypotension with a thiazide, cough, high potassium and angioedema with an ACE inhibitor. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -29599,7 +29599,7 @@
             "r6": "ACE inhibitor"
           },
           "scoring": "0/1",
-          "takeaway": "Beta blockers: slow heart rate, fatigue, bronchospasm. ACE inhibitors: high potassium, dry cough, angioedema. Thiazides: low potassium and cramps. Calcium channel blockers: flushing, ankle edema, dizziness.",
+          "takeaway": "Beta blockers: slow heart rate, fatigue, bronchospasm. ACE inhibitors: high potassium, dry cough, angioedema. Thiazides: low potassium and cramps. Calcium channel blockers: flushing, ankle edema, dizziness. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -30118,7 +30118,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Grapefruit and grapefruit juice raise blood levels of some calcium channel blockers, especially verapamil and diltiazem, causing hypotension, bradycardia and other toxicity. Ask about it whenever a patient on these drugs reports a diet change.",
+          "takeaway": "Grapefruit and grapefruit juice raise blood levels of some calcium channel blockers, especially verapamil and diltiazem, causing hypotension, bradycardia and other toxicity. Ask about it whenever a patient on these drugs reports a diet change. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "strategy": "Link the diet change to the drug toxicity cues, then find the food that interacts with this specific drug.",
           "elimination": {
             "strategies": [
@@ -30179,7 +30179,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Beta blockers can mask tachycardia and tremor, the early warning signs of hypoglycemia. Teach patients with diabetes to check glucose often and not to stop the drug suddenly.",
+          "takeaway": "Beta blockers can mask tachycardia and tremor, the early warning signs of hypoglycemia. Teach patients with diabetes to check glucose often and not to stop the drug suddenly. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "strategy": "Combine the two conditions in the stem: ask what this drug class does that matters for diabetes.",
           "elimination": {
             "strategies": [
@@ -30240,7 +30240,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Atherosclerosis involves inflammation as well as lipids. hsCRP is a marker of that inflammation and adds to cardiovascular risk even when lipids are normal. Any inflammatory process can raise it, so it is interpreted in context.",
+          "takeaway": "Atherosclerosis involves inflammation as well as lipids. hsCRP is a marker of that inflammation and adds to cardiovascular risk even when lipids are normal. Any inflammatory process can raise it, so it is interpreted in context. Normal range is below 1.0 mg/L for hsCRP.",
           "strategy": "Do not let normal lipids end the risk assessment. Ask what the abnormal test measures and how that relates to plaque.",
           "elimination": {
             "strategies": [
@@ -30301,7 +30301,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Think secondary hypertension when hypertension begins suddenly, especially after age 50, in someone without usual risk factors, or with findings that point to a cause such as kidney disease.",
+          "takeaway": "Think secondary hypertension when hypertension begins suddenly, especially after age 50, in someone without usual risk factors, or with findings that point to a cause such as kidney disease. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "strategy": "Look for what does not fit primary hypertension: the age at onset, the speed, the lack of risk factors and the kidney results.",
           "elimination": {
             "strategies": [
@@ -31502,7 +31502,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Lactate rises when tissues are poorly perfused. A falling lactate is one sign that treatment is working.",
+          "takeaway": "Lactate rises when tissues are poorly perfused. A falling lactate is one sign that treatment is working. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -34075,7 +34075,7 @@
             "r6": "Not indicated"
           },
           "scoring": "0/1",
-          "takeaway": "In suspected sepsis, trend vital signs, oxygenation, mental status, and urine output; look for the source; anticipate cultures and lactate. Tests support the clinical assessment and never replace it.",
+          "takeaway": "In suspected sepsis, trend vital signs, oxygenation, mental status, and urine output; look for the source; anticipate cultures and lactate. Tests support the clinical assessment and never replace it. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -34734,7 +34734,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Infection risk rises with immunosuppression, especially neutropenia, invasive devices, broken skin, older age, poor nutrition, high glucose, and chronic disease. Neutropenia combined with a device is the highest risk combination.",
+          "takeaway": "Infection risk rises with immunosuppression, especially neutropenia, invasive devices, broken skin, older age, poor nutrition, high glucose, and chronic disease. Neutropenia combined with a device is the highest risk combination. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -35401,7 +35401,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "The infection assessment considers the patient's immune status and the ability to follow the care plan. A patient who cannot follow the antibiotic schedule is at risk for an undertreated infection.",
+          "takeaway": "The infection assessment considers the patient's immune status and the ability to follow the care plan. A patient who cannot follow the antibiotic schedule is at risk for an undertreated infection. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -35477,7 +35477,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Culture and susceptibility identifies the organism and guides treatment, the complete blood count with differential adds information about the immune response, and imaging helps locate the infection or its effects. Each result is interpreted together with the assessment.",
+          "takeaway": "Culture and susceptibility identifies the organism and guides treatment, the complete blood count with differential adds information about the immune response, and imaging helps locate the infection or its effects. Each result is interpreted together with the assessment. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -35823,7 +35823,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A laboratory value is never read alone. In sepsis the white blood cell count can fall to normal or low while the patient worsens, so the nurse reads it against mentation, blood pressure, and urine output.",
+          "takeaway": "A laboratory value is never read alone. In sepsis the white blood cell count can fall to normal or low while the patient worsens, so the nurse reads it against mentation, blood pressure, and urine output. Normal range is 5,000 to 10,000/mm3 for WBC.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -36961,7 +36961,7 @@
             "r6": "Addresses the infection"
           },
           "scoring": "0/1",
-          "takeaway": "The sepsis bundle has two jobs. The culture, the chest x ray, and the antimicrobial find and treat the infection; the fluid bolus supports perfusion, and the lactate and urine output show whether perfusion is improving. Treatment addresses both the infection and impaired perfusion.",
+          "takeaway": "The sepsis bundle has two jobs. The culture, the chest x ray, and the antimicrobial find and treat the infection; the fluid bolus supports perfusion, and the lactate and urine output show whether perfusion is improving. Treatment addresses both the infection and impaired perfusion. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -37256,7 +37256,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Septic shock is sepsis in which, after adequate fluid resuscitation, a vasopressor is still needed to keep the mean arterial pressure at 65 mm Hg or more AND the lactate stays above 2 mmol/L. One cue alone is not enough; the low pressure must persist after fluids.",
+          "takeaway": "Septic shock is sepsis in which, after adequate fluid resuscitation, a vasopressor is still needed to keep the mean arterial pressure at 65 mm Hg or more AND the lactate stays above 2 mmol/L. One cue alone is not enough; the low pressure must persist after fluids. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -37626,7 +37626,7 @@
             ]
           },
           "scoring": "0/1",
-          "takeaway": "In suspected septic shock, draw cultures, give the broad spectrum antimicrobial without delay, and give the prescribed fluid bolus. Monitor mean arterial pressure, urine output, mental status, and a repeat lactate.",
+          "takeaway": "In suspected septic shock, draw cultures, give the broad spectrum antimicrobial without delay, and give the prescribed fluid bolus. Monitor mean arterial pressure, urine output, mental status, and a repeat lactate. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -38117,7 +38117,7 @@
             "r5": "Suggests sepsis"
           },
           "scoring": "0/1",
-          "takeaway": "Sepsis is infection plus organ dysfunction. SIRS criteria alone, from any cause, do not establish sepsis, and sepsis can be present without them.",
+          "takeaway": "Sepsis is infection plus organ dysfunction. SIRS criteria alone, from any cause, do not establish sepsis, and sepsis can be present without them. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -38715,7 +38715,7 @@
             "r8": "Anticipated"
           },
           "scoring": "0/1",
-          "takeaway": "The sepsis bundle the nurse anticipates: blood cultures, a lactate level, imaging such as a chest x ray to find the source, an IV antimicrobial within 1 hour, and an isotonic fluid bolus for low blood pressure. Precautions for the original infection continue.",
+          "takeaway": "The sepsis bundle the nurse anticipates: blood cultures, a lactate level, imaging such as a chest x ray to find the source, an IV antimicrobial within 1 hour, and an isotonic fluid bolus for low blood pressure. Precautions for the original infection continue. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -38806,7 +38806,7 @@
             "E",
             "F"
           ],
-          "takeaway": "Once cultures are drawn, the antimicrobial and the fluid bolus start without waiting for imaging or the lactate result. Make sure the access can deliver them, keep the original precautions, and reassess the response, including the lungs, during fluid.",
+          "takeaway": "Once cultures are drawn, the antimicrobial and the fluid bolus start without waiting for imaging or the lactate result. Make sure the access can deliver them, keep the original precautions, and reassess the response, including the lungs, during fluid. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -38919,7 +38919,7 @@
             "r8": "Indicates improvement"
           },
           "scoring": "0/1",
-          "takeaway": "Judge the whole trend, not one system. Here perfusion responded (mentation, blood pressure, urine output, lactate) while breathing got worse after fluid. Persistent or new signs of failing oxygenation require further escalation even when other numbers look better.",
+          "takeaway": "Judge the whole trend, not one system. Here perfusion responded (mentation, blood pressure, urine output, lactate) while breathing got worse after fluid. Persistent or new signs of failing oxygenation require further escalation even when other numbers look better. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -39605,7 +39605,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Troponin is the preferred biomarker for acute myocardial infarction. It rises over hours and stays high for days, so serial levels are drawn.",
+          "takeaway": "Troponin is the preferred biomarker for acute myocardial infarction. It rises over hours and stays high for days, so serial levels are drawn. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -40027,7 +40027,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "STEMI: ST elevation in 2 contiguous leads, a time sensitive emergency for reperfusion. NSTEMI: ST depression or T wave inversion with a rising troponin.",
+          "takeaway": "STEMI: ST elevation in 2 contiguous leads, a time sensitive emergency for reperfusion. NSTEMI: ST depression or T wave inversion with a rising troponin. Normal range is below 0.03 ng/mL for troponin I.",
           "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
           "elimination": {
             "strategies": [
@@ -40087,7 +40087,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Statins lower LDL and stabilize plaque. Teach patients to report unexplained muscle pain or weakness.",
+          "takeaway": "Statins lower LDL and stabilize plaque. Teach patients to report unexplained muscle pain or weakness. Normal range is below 130 mg/dL for LDL.",
           "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
           "elimination": {
             "strategies": [
@@ -40147,7 +40147,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Atherosclerosis starts with endothelial injury from hypertension, smoking, diabetes or dyslipidemia. LDL then enters the wall, is oxidized, attracts macrophages, and forms a fatty streak and then a fibrous plaque that narrows the artery. Risk reduction works best before plaque forms.",
+          "takeaway": "Atherosclerosis starts with endothelial injury from hypertension, smoking, diabetes or dyslipidemia. LDL then enters the wall, is oxidized, attracts macrophages, and forms a fatty streak and then a fibrous plaque that narrows the artery. Risk reduction works best before plaque forms. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -40226,7 +40226,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Hypertension is a cause of endothelial injury, the first step of atherosclerosis. Once the lining is injured, LDL enters the wall even at levels in range, so blood pressure control protects the coronary arteries.",
+          "takeaway": "Hypertension is a cause of endothelial injury, the first step of atherosclerosis. Once the lining is injured, LDL enters the wall even at levels in range, so blood pressure control protects the coronary arteries. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -40764,7 +40764,7 @@
             "B",
             "E"
           ],
-          "takeaway": "Chronic angina is predictable with exertion or stress and relieved by rest or nitrates. Angina that is new, worsening, or at rest is unstable, and an elevated troponin points to myocardial infarction; both are acute coronary syndromes. A change toward faster relief is not worsening.",
+          "takeaway": "Chronic angina is predictable with exertion or stress and relieved by rest or nitrates. Angina that is new, worsening, or at rest is unstable, and an elevated troponin points to myocardial infarction; both are acute coronary syndromes. A change toward faster relief is not worsening. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -41017,7 +41017,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Troponin T and I are the preferred markers for acute myocardial infarction, but they are drawn as a series. In infarction without ST elevation the first value may be normal and rise over 3 to 12 hours, so an early normal result does not rule out infarction.",
+          "takeaway": "Troponin T and I are the preferred markers for acute myocardial infarction, but they are drawn as a series. In infarction without ST elevation the first value may be normal and rise over 3 to 12 hours, so an early normal result does not rule out infarction. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -41347,7 +41347,7 @@
             "A",
             "C"
           ],
-          "takeaway": "Treatment for coronary artery disease works on both sides: improve coronary flow (stent, bypass grafts, antiplatelet therapy, lipid control) and reduce myocardial oxygen demand (beta blockers, rest periods, blood pressure control). Judge each outcome against the goal it serves.",
+          "takeaway": "Treatment for coronary artery disease works on both sides: improve coronary flow (stent, bypass grafts, antiplatelet therapy, lipid control) and reduce myocardial oxygen demand (beta blockers, rest periods, blood pressure control). Judge each outcome against the goal it serves. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -41651,7 +41651,7 @@
             "D",
             "F"
           ],
-          "takeaway": "Modifiable CAD risk factors are dyslipidemia, hypertension, smoking, diabetes and insulin resistance, obesity and sedentary lifestyle, and atherogenic diet; age and family history are not modifiable. Progress on one factor never cancels another, and a nonmodifiable risk never makes the modifiable ones pointless.",
+          "takeaway": "Modifiable CAD risk factors are dyslipidemia, hypertension, smoking, diabetes and insulin resistance, obesity and sedentary lifestyle, and atherogenic diet; age and family history are not modifiable. Progress on one factor never cancels another, and a nonmodifiable risk never makes the modifiable ones pointless. Normal range is below 130 mg/dL for LDL.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -41905,7 +41905,7 @@
             "C",
             "E"
           ],
-          "takeaway": "Catheterization shows narrowing, the stress test shows ischemia under load, a thallium cold spot shows poor perfusion, and troponin shows muscle damage. Risk factors such as LDL and blood pressure explain why disease forms but do not measure flow or damage.",
+          "takeaway": "Catheterization shows narrowing, the stress test shows ischemia under load, a thallium cold spot shows poor perfusion, and troponin shows muscle damage. Risk factors such as LDL and blood pressure explain why disease forms but do not measure flow or damage. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -42445,7 +42445,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "The echocardiogram shows the heart's structure and measures ejection fraction, so it answers whether the ventricle contracts poorly. The chest x ray shows size and congestion, troponin shows damage, and the ECG shows electrical activity.",
+          "takeaway": "The echocardiogram shows the heart's structure and measures ejection fraction, so it answers whether the ventricle contracts poorly. The chest x ray shows size and congestion, troponin shows damage, and the ECG shows electrical activity. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -42611,7 +42611,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Troponin I and T are the preferred markers for acute myocardial infarction. After reperfusion the curve peaks earlier and higher, then falls. Judge the stent by the whole picture: pain, ECG and the trend.",
+          "takeaway": "Troponin I and T are the preferred markers for acute myocardial infarction. After reperfusion the curve peaks earlier and higher, then falls. Judge the stent by the whole picture: pain, ECG and the trend. Normal range is below 0.03 ng/mL for troponin I.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -42686,7 +42686,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "After a coronary stent, recurrent chest pain can signal acute closure of the vessel, often with ST elevation. It outranks an unchanged dressing spot, a potassium within range and expected back discomfort.",
+          "takeaway": "After a coronary stent, recurrent chest pain can signal acute closure of the vessel, often with ST elevation. It outranks an unchanged dressing spot, a potassium within range and expected back discomfort. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -43245,7 +43245,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Before a catheterization with contrast, check kidney function. A rising creatinine raises the risk of contrast injury to the kidneys and must reach the provider before the dye is given.",
+          "takeaway": "Before a catheterization with contrast, check kidney function. A rising creatinine raises the risk of contrast injury to the kidneys and must reach the provider before the dye is given. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -43570,7 +43570,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Metabolic syndrome is 3 or more of: central obesity, high triglycerides, low HDL, elevated blood pressure and elevated fasting glucose. It raises the risk of coronary artery disease and diabetes even when LDL is normal.",
+          "takeaway": "Metabolic syndrome is 3 or more of: central obesity, high triglycerides, low HDL, elevated blood pressure and elevated fasting glucose. It raises the risk of coronary artery disease and diabetes even when LDL is normal. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "strategy": "Count every abnormal factor before judging the risk; do not stop at the one the patient names.",
           "elimination": {
             "strategies": [
@@ -43631,7 +43631,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Older adults and patients with diabetes often have silent or atypical ischemia because of neuropathy, collateral circulation or cognitive changes. Teach families to treat new fatigue, dyspnea, nausea or indigestion as possible warning signs.",
+          "takeaway": "Older adults and patients with diabetes often have silent or atypical ischemia because of neuropathy, collateral circulation or cognitive changes. Teach families to treat new fatigue, dyspnea, nausea or indigestion as possible warning signs. Normal range is below 0.03 ng/mL for troponin I.",
           "strategy": "Connect the two risk features in the stem, age and diabetes, to the mechanisms that blunt pain.",
           "elimination": {
             "strategies": [
@@ -52276,7 +52276,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Nitrites and leukocyte esterase on urinalysis suggest infection; the urine culture names the organism and the drugs that work.",
+          "takeaway": "Nitrites and leukocyte esterase on urinalysis suggest infection; the urine culture names the organism and the drugs that work. Normal range is negative for nitrites and leukocyte esterase.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -54254,7 +54254,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Leukocyte esterase indicates white blood cells; nitrites indicate certain bacteria. Either can be negative in a true urinary infection, so interpret them with symptoms and the culture.",
+          "takeaway": "Leukocyte esterase indicates white blood cells; nitrites indicate certain bacteria. Either can be negative in a true urinary infection, so interpret them with symptoms and the culture. Normal range is negative for nitrites and leukocyte esterase.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -54557,7 +54557,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Intake and output is only as accurate as what is measured. Use the correct collection device and record measured output; urine lost to pads or linens is missing from the record, so check for it before concluding that output is low.",
+          "takeaway": "Intake and output is only as accurate as what is measured. Use the correct collection device and record measured output; urine lost to pads or linens is missing from the record, so check for it before concluding that output is low. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -54630,7 +54630,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Diabetes changes the threshold for action: it reduces defenses against urinary infection and raises the risk of complications, so urinary symptoms need prompt evaluation even without fever or flank pain.",
+          "takeaway": "Diabetes changes the threshold for action: it reduces defenses against urinary infection and raises the risk of complications, so urinary symptoms need prompt evaluation even without fever or flank pain. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -55698,7 +55698,7 @@
             "D",
             "F"
           ],
-          "takeaway": "Risk factors for urinary infection: incomplete emptying or obstruction, catheters and instrumentation, diabetes and reduced immunity. Diuretics and limited mobility raise the risk of incontinence, not infection.",
+          "takeaway": "Risk factors for urinary infection: incomplete emptying or obstruction, catheters and instrumentation, diabetes and reduced immunity. Diuretics and limited mobility raise the risk of incontinence, not infection. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -58179,7 +58179,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Serum creatinine is the best routine indicator of kidney function. BUN also rises with dehydration and bleeding, so it is read with the creatinine.",
+          "takeaway": "Serum creatinine is the best routine indicator of kidney function. BUN also rises with dehydration and bleeding, so it is read with the creatinine. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -58677,7 +58677,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Rising creatinine with falling urine output means kidney dysfunction. When BUN and creatinine rise together, the cause is the kidney itself, not dehydration.",
+          "takeaway": "Rising creatinine with falling urine output means kidney dysfunction. When BUN and creatinine rise together, the cause is the kidney itself, not dehydration. Normal range is 10 to 20 mg/dL for BUN and 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -58759,7 +58759,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "BUN rises with dehydration as well as with kidney dysfunction. Creatinine is the kidney specific value: a high BUN with an unchanged creatinine points to low blood volume, while both rising together points to the kidney.",
+          "takeaway": "BUN rises with dehydration as well as with kidney dysfunction. Creatinine is the kidney specific value: a high BUN with an unchanged creatinine points to low blood volume, while both rising together points to the kidney. Normal range is 10 to 20 mg/dL for BUN.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -58919,7 +58919,7 @@
             "E",
             "F"
           ],
-          "takeaway": "The glomerulonephritis workup is urinalysis for protein and blood, urine protein levels, creatinine, and electrolytes. Protein and blood show leaky glomeruli; creatinine and potassium show reduced filtration.",
+          "takeaway": "The glomerulonephritis workup is urinalysis for protein and blood, urine protein levels, creatinine, and electrolytes. Protein and blood show leaky glomeruli; creatinine and potassium show reduced filtration. Normal range is 0.6 to 1.2 mg/dL for creatinine and 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -59278,7 +59278,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Recurrent pyelonephritis can scar the kidney and cause permanent kidney impairment. A creatinine that climbs across repeated episodes is the cue that damage is accumulating.",
+          "takeaway": "Recurrent pyelonephritis can scar the kidney and cause permanent kidney impairment. A creatinine that climbs across repeated episodes is the cue that damage is accumulating. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -59617,7 +59617,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "In kidney dysfunction, several values worsen together. Hyperkalemia with ECG changes is the most immediate threat because it can stop the heart.",
+          "takeaway": "In kidney dysfunction, several values worsen together. Hyperkalemia with ECG changes is the most immediate threat because it can stop the heart. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -59811,7 +59811,7 @@
             "E",
             "F"
           ],
-          "takeaway": "In pyelonephritis, start the antibiotic once cultures are collected, check allergies first, give fluids within any prescribed limit, and treat pain and fever. Acetaminophen is preferred over NSAIDs, and a rising creatinine makes an NSAID a prescription to clarify.",
+          "takeaway": "In pyelonephritis, start the antibiotic once cultures are collected, check allergies first, give fluids within any prescribed limit, and treat pain and fever. Acetaminophen is preferred over NSAIDs, and a rising creatinine makes an NSAID a prescription to clarify. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -59964,7 +59964,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Sodium restriction does not mean switching to a salt substitute when potassium is also high or restricted, because most salt substitutes are potassium chloride. Herbs, spices and lemon flavor food without either.",
+          "takeaway": "Sodium restriction does not mean switching to a salt substitute when potassium is also high or restricted, because most salt substitutes are potassium chloride. Herbs, spices and lemon flavor food without either. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -60464,7 +60464,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Intake and output does not capture losses through the skin and lungs, which rise with fever and sweating. Daily weight is the best check on total fluid balance: an unchanged weight with moist mucosa and a steady creatinine means the gap is unmeasured loss, not retention or a deficit.",
+          "takeaway": "Intake and output does not capture losses through the skin and lungs, which rise with fever and sweating. Daily weight is the best check on total fluid balance: an unchanged weight with moist mucosa and a steady creatinine means the gap is unmeasured loss, not retention or a deficit. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -61435,7 +61435,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Recognize kidney dysfunction by a rising creatinine and report it before anything that can harm the kidneys, such as IV contrast.",
+          "takeaway": "Recognize kidney dysfunction by a rising creatinine and report it before anything that can harm the kidneys, such as IV contrast. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -61510,7 +61510,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Infection raises blood glucose in a patient with diabetes, and high glucose slows recovery from infection. Plan more frequent glucose checks.",
+          "takeaway": "Infection raises blood glucose in a patient with diabetes, and high glucose slows recovery from infection. Plan more frequent glucose checks. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -62495,7 +62495,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "In sepsis with hypotension, restore circulation first: the IV fluid bolus. Then set up monitoring (hourly output), treat comfort (fever) and arrange the level of care.",
+          "takeaway": "In sepsis with hypotension, restore circulation first: the IV fluid bolus. Then set up monitoring (hourly output), treat comfort (fever) and arrange the level of care. Normal range is below 2 mmol/L for lactate.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -62601,7 +62601,7 @@
             "r6": "Effective response"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate sepsis care against perfusion goals: mental status, blood pressure, urine output and lactate. Then look for what the treatment itself can cause: crackles and falling oxygen saturation after large fluid volumes, and glucose that keeps rising in diabetes.",
+          "takeaway": "Evaluate sepsis care against perfusion goals: mental status, blood pressure, urine output and lactate. Then look for what the treatment itself can cause: crackles and falling oxygen saturation after large fluid volumes, and glucose that keeps rising in diabetes. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -62739,7 +62739,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Nephrotic syndrome causes massive proteinuria above 3.5 g in 24 hours, low serum albumin, high lipids and edema. Protein loss lowers plasma oncotic pressure, so fluid moves into the tissues.",
+          "takeaway": "Nephrotic syndrome causes massive proteinuria above 3.5 g in 24 hours, low serum albumin, high lipids and edema. Protein loss lowers plasma oncotic pressure, so fluid moves into the tissues. Normal range is 3.5 to 5.0 g/dL for albumin.",
           "strategy": "Link the findings: a huge protein loss explains the low albumin, and low albumin explains the edema.",
           "elimination": {
             "strategies": [
@@ -62861,7 +62861,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In kidney dysfunction, retained sodium is diluted by retained water, so serum sodium may appear normal or low. Daily weight, blood pressure and edema show fluid retention more reliably.",
+          "takeaway": "In kidney dysfunction, retained sodium is diluted by retained water, so serum sodium may appear normal or low. Daily weight, blood pressure and edema show fluid retention more reliably. Normal range is 136 to 145 mEq/L for sodium.",
           "strategy": "Read the concentration together with the volume clues. A normal concentration does not mean a normal total amount.",
           "elimination": {
             "strategies": [
@@ -62922,7 +62922,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "A serum creatinine of 1.5 mg/dL or higher raises the risk of acute kidney injury from iodinated contrast, and dehydration adds to it. Report before the procedure; hydration and drug review protect the kidneys.",
+          "takeaway": "A serum creatinine of 1.5 mg/dL or higher raises the risk of acute kidney injury from iodinated contrast, and dehydration adds to it. Report before the procedure; hydration and drug review protect the kidneys. Normal range is 0.6 to 1.2 mg/dL for creatinine.",
           "strategy": "Add up the risks in the stem, the creatinine, the trend and the low intake, then choose the action that lets the provider act before exposure.",
           "elimination": {
             "strategies": [
@@ -63000,7 +63000,7 @@
             "r5": "A cause outside the kidney"
           },
           "scoring": "0/1",
-          "takeaway": "Creatinine is the more specific measure of kidney function. A BUN that rises out of proportion to creatinine suggests dehydration, GI bleeding, high protein intake or steroids; both rising together suggests kidney dysfunction.",
+          "takeaway": "Creatinine is the more specific measure of kidney function. A BUN that rises out of proportion to creatinine suggests dehydration, GI bleeding, high protein intake or steroids; both rising together suggests kidney dysfunction. Normal range is 10 to 20 mg/dL for BUN and 0.6 to 1.2 mg/dL for creatinine.",
           "strategy": "Compare the two values. If only the BUN is high, look for a non kidney cause in the row.",
           "elimination": {
             "strategies": [
@@ -64434,7 +64434,7 @@
             "r4": "Jaundice"
           },
           "scoring": "0/1",
-          "takeaway": "Dysphagia is difficulty swallowing, dyspepsia is epigastric burning, and jaundice is yellowing from bilirubin, best assessed in the sclera and hard palate.",
+          "takeaway": "Dysphagia is difficulty swallowing, dyspepsia is epigastric burning, and jaundice is yellowing from bilirubin, best assessed in the sclera and hard palate. Normal range is 0.3 to 1.0 mg/dL for total bilirubin.",
           "strategy": "This tests the rule itself. Recall the fact, then reject each option that changes one part of it.",
           "elimination": {
             "strategies": [
@@ -65319,7 +65319,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In acute pancreatitis, serum amylase rises early and falls within days, while urine amylase stays elevated for 5 to 7 days after onset. Urine amylase matters for a patient who has had symptoms for several days.",
+          "takeaway": "In acute pancreatitis, serum amylase rises early and falls within days, while urine amylase stays elevated for 5 to 7 days after onset. Urine amylase matters for a patient who has had symptoms for several days. Normal range is 30 to 220 units/L for amylase.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -65728,7 +65728,7 @@
             ]
           },
           "scoring": "0/1",
-          "takeaway": "After ERCP, the nurse observes for pancreatitis, shown by severe abdominal pain, and monitors for bleeding, sedation effects and respiratory depression. Elevated amylase and lipase support pancreatitis.",
+          "takeaway": "After ERCP, the nurse observes for pancreatitis, shown by severe abdominal pain, and monitors for bleeding, sedation effects and respiratory depression. Elevated amylase and lipase support pancreatitis. Normal range is 0 to 160 units/L for lipase.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -66719,7 +66719,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Regular NSAID use, such as ibuprofen, predisposes patients to peptic ulcer disease and GI bleeding. A medication history is part of a focused GI history, and a falling hemoglobin makes it urgent.",
+          "takeaway": "Regular NSAID use, such as ibuprofen, predisposes patients to peptic ulcer disease and GI bleeding. A medication history is part of a focused GI history, and a falling hemoglobin makes it urgent. Normal range is 12 to 18 g/dL for hemoglobin.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -67296,7 +67296,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Prothrombin time is a serum test of clotting. Before EGD, bleeding risk matters: bleeding is a challenge of the procedure, and anticoagulants are avoided. Increased bruising or a tendency to bleed is a skin change linked to GI disorders such as liver disease, where the liver makes fewer clotting proteins.",
+          "takeaway": "Prothrombin time is a serum test of clotting. Before EGD, bleeding risk matters: bleeding is a challenge of the procedure, and anticoagulants are avoided. Increased bruising or a tendency to bleed is a skin change linked to GI disorders such as liver disease, where the liver makes fewer clotting proteins. Normal range is 11 to 12.5 seconds for PT.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -67372,7 +67372,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Electrolytes are altered in GI dysfunction; excessive vomiting or diarrhea causes sodium and potassium depletion that requires replacement. A high hemoglobin and hematocrit with fluid loss reflect hemoconcentration.",
+          "takeaway": "Electrolytes are altered in GI dysfunction; excessive vomiting or diarrhea causes sodium and potassium depletion that requires replacement. A high hemoglobin and hematocrit with fluid loss reflect hemoconcentration. Normal range is 3.5 to 5.0 mEq/L for potassium.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -68357,7 +68357,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Serum ammonia evaluates hepatic function: an injured liver cannot convert ammonia to urea, and levels rise in cirrhosis, hepatitis and hepatic encephalopathy. Gastrointestinal bleeding is a common trigger, because digested blood adds protein that becomes ammonia. Match the lab to the new finding, not only to the known disease.",
+          "takeaway": "Serum ammonia evaluates hepatic function: an injured liver cannot convert ammonia to urea, and levels rise in cirrhosis, hepatitis and hepatic encephalopathy. Gastrointestinal bleeding is a common trigger, because digested blood adds protein that becomes ammonia. Match the lab to the new finding, not only to the known disease. Normal range is 10 to 80 mcg/dL for ammonia.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -71616,7 +71616,7 @@
             ]
           },
           "scoring": "0/1",
-          "takeaway": "A large maroon stool with tachycardia, hypotension and cool, clammy skin in a patient with an upper GI bleed signals brisk ongoing bleeding and hypovolemia. Give the prescribed fluid, call for rapid help, keep the patient flat, and trend vital signs and hemoglobin and hematocrit.",
+          "takeaway": "A large maroon stool with tachycardia, hypotension and cool, clammy skin in a patient with an upper GI bleed signals brisk ongoing bleeding and hypovolemia. Give the prescribed fluid, call for rapid help, keep the patient flat, and trend vital signs and hemoglobin and hematocrit. Normal range is 12 to 18 g/dL for hemoglobin.",
           "coverage": "Topic covered in Lecture PPT. The detail tested is covered in Reading (Iggy).",
           "coverageDetail": {
             "ppt": "partial",
@@ -71886,7 +71886,7 @@
             "r6": "Effective outcome"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate an upper GI bleed on two fronts: the body (no orthostatic change, steady hemoglobin, brown stool) and the teaching (avoid NSAIDs, report coffee ground vomit, black stools or dizziness). A plausible but wrong plan, like taking an NSAID with food, needs follow up.",
+          "takeaway": "Evaluate an upper GI bleed on two fronts: the body (no orthostatic change, steady hemoglobin, brown stool) and the teaching (avoid NSAIDs, report coffee ground vomit, black stools or dizziness). A plausible but wrong plan, like taking an NSAID with food, needs follow up. Normal range is 12 to 18 g/dL for hemoglobin.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "partial",
@@ -72257,7 +72257,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Iron and bismuth darken stool without bleeding. Melena is black, sticky and tarry and suggests upper GI bleeding, especially with NSAID use, dizziness or a falling hemoglobin.",
+          "takeaway": "Iron and bismuth darken stool without bleeding. Melena is black, sticky and tarry and suggests upper GI bleeding, especially with NSAID use, dizziness or a falling hemoglobin. Normal range is 12 to 18 g/dL for hemoglobin.",
           "strategy": "Compare the stool texture, the hemoglobin trend and the risk factors for each patient instead of the color alone.",
           "elimination": {
             "strategies": [
@@ -72930,7 +72930,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Gastric aspirate is usually acidic. Acid suppressors and formula can raise the pH, so pH is interpreted with the overall assessment.",
+          "takeaway": "Gastric aspirate is usually acidic. Acid suppressors and formula can raise the pH, so pH is interpreted with the overall assessment. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -73020,7 +73020,7 @@
             "r6": "Confirms or supports placement"
           },
           "scoring": "0/1",
-          "takeaway": "Confirm a new tube by x ray, then check its marked length and the aspirate pH before each use. Listening for injected air, bubbling and the absence of coughing do not confirm placement.",
+          "takeaway": "Confirm a new tube by x ray, then check its marked length and the aspirate pH before each use. Listening for injected air, bubbling and the absence of coughing do not confirm placement. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -73395,7 +73395,7 @@
             "r6": "Suggests undernutrition"
           },
           "scoring": "0/1",
-          "takeaway": "Undernutrition shows as unintended weight loss, muscle wasting, slow healing, weakness and low protein markers such as prealbumin.",
+          "takeaway": "Undernutrition shows as unintended weight loss, muscle wasting, slow healing, weakness and low protein markers such as prealbumin. Normal range is 15 to 36 mg/dL for prealbumin.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -74129,7 +74129,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "A blindly inserted feeding tube is confirmed by x ray before first use. Formula, water, and medications all wait for the documented result; pH and air bolus checks do not replace it.",
+          "takeaway": "A blindly inserted feeding tube is confirmed by x ray before first use. Formula, water, and medications all wait for the documented result; pH and air bolus checks do not replace it. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -74320,7 +74320,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Before each feeding and medication, compare the external tube length with the documented baseline. If the length has changed, hold tube use and obtain further verification, even when the aspirate is acidic.",
+          "takeaway": "Before each feeding and medication, compare the external tube length with the documented baseline. If the length has changed, hold tube use and obtain further verification, even when the aspirate is acidic. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -74753,7 +74753,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Refeeding syndrome is a dangerous electrolyte shift after nutrition restarts in a severely undernourished patient. Watch potassium, magnesium, and phosphate, with I&O and daily weights.",
+          "takeaway": "Refeeding syndrome is a dangerous electrolyte shift after nutrition restarts in a severely undernourished patient. Watch potassium, magnesium, and phosphate, with I&O and daily weights. Normal range is 3.0 to 4.5 mg/dL for phosphorus.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -74842,7 +74842,7 @@
             "C",
             "D"
           ],
-          "takeaway": "For a patient at risk for refeeding syndrome, monitor I&O (including flushes), daily weights, and ordered potassium, magnesium, and phosphate values, and advance feeding only as ordered.",
+          "takeaway": "For a patient at risk for refeeding syndrome, monitor I&O (including flushes), daily weights, and ordered potassium, magnesium, and phosphate values, and advance feeding only as ordered. Normal range is 3.0 to 4.5 mg/dL for phosphorus, 3.5 to 5.0 mEq/L for potassium, and 1.3 to 2.1 mEq/L for magnesium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -76096,7 +76096,7 @@
             }
           ],
           "answer": "D",
-          "takeaway": "Gastric aspirate is usually acidic (pH 5 or less), but acid suppressing medications and formula change the result. pH alone cannot confirm or rule out placement; interpret it with length, securement and the patient's condition, and hold use if placement is uncertain.",
+          "takeaway": "Gastric aspirate is usually acidic (pH 5 or less), but acid suppressing medications and formula change the result. pH alone cannot confirm or rule out placement; interpret it with length, securement and the patient's condition, and hold use if placement is uncertain. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -76873,7 +76873,7 @@
             "B",
             "D"
           ],
-          "takeaway": "Document placement checks, feeding, flushes, site condition and tolerance, report complications, and communicate the feeding plan during handoff.",
+          "takeaway": "Document placement checks, feeding, flushes, site condition and tolerance, report complications, and communicate the feeding plan during handoff. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -77373,7 +77373,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "Suspected displacement calls for stopping tube use and verifying placement, but when respiratory signs appear during feeding, treat it as suspected aspiration first: stop the feeding, assess the airway and breathing, and obtain help.",
+          "takeaway": "Suspected displacement calls for stopping tube use and verifying placement, but when respiratory signs appear during feeding, treat it as suspected aspiration first: stop the feeding, assess the airway and breathing, and obtain help. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -77612,7 +77612,7 @@
             "r6": "Shows progress"
           },
           "scoring": "0/1",
-          "takeaway": "Monitor the response to feeding with weight, wound healing, strength and energy, formula delivered versus prescribed, intake and output, and ordered laboratory results. A rapid gain with edema is fluid, not nutrition, and a falling phosphorus is an electrolyte problem.",
+          "takeaway": "Monitor the response to feeding with weight, wound healing, strength and energy, formula delivered versus prescribed, intake and output, and ordered laboratory results. A rapid gain with edema is fluid, not nutrition, and a falling phosphorus is an electrolyte problem. Normal range is 3.0 to 4.5 mg/dL for phosphorus.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -78027,7 +78027,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Compare respiratory status with the baseline before each feeding. A new cough or voice change makes placement uncertain, so tube use is held for further assessment.",
+          "takeaway": "Compare respiratory status with the baseline before each feeding. A new cough or voice change makes placement uncertain, so tube use is held for further assessment. Normal range is 1 to 5 for gastric aspirate pH.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -78286,7 +78286,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "In a severely undernourished patient who just restarted nutrition, a falling phosphorus, potassium or magnesium is the warning sign of refeeding syndrome and outranks residual volume, stool changes or a small weight gain.",
+          "takeaway": "In a severely undernourished patient who just restarted nutrition, a falling phosphorus, potassium or magnesium is the warning sign of refeeding syndrome and outranks residual volume, stool changes or a small weight gain. Normal range is 3.0 to 4.5 mg/dL for phosphorus.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -79360,7 +79360,7 @@
             "new"
           ],
           "tag": "application",
-          "scenario": "Severely malnourished after weeks of poor intake, a patient started continuous nasogastric feeding 2 days ago. Today the patient is weak and short of breath, the heart rate is irregular at 108/min, and the hands and feet are swollen. Morning results: serum phosphorus 1.6 mg/dL, potassium 3.0 mEq/L, and magnesium 1.4 mg/dL, all lower than at admission.",
+          "scenario": "Severely malnourished after weeks of poor intake, a patient started continuous nasogastric feeding 2 days ago. Today the patient is weak and short of breath, the heart rate is irregular at 108/min, and the hands and feet are swollen. Morning results: serum phosphorus 1.6 mg/dL, potassium 3.0 mEq/L, and magnesium 1.1 mEq/L, all lower than at admission.",
           "stem": "Complete the diagram by selecting 2 actions the nurse should take, the 1 condition the patient is most likely experiencing, and 2 parameters the nurse should monitor.",
           "pools": {
             "actions": {
@@ -79474,7 +79474,7 @@
             ]
           },
           "scoring": "0/1",
-          "takeaway": "Refeeding syndrome develops when feeding starts after malnutrition. Watch for low phosphorus, potassium, and magnesium, dysrhythmias, weakness, and edema; slow the feeding as prescribed and replace electrolytes.",
+          "takeaway": "Refeeding syndrome develops when feeding starts after malnutrition. Watch for low phosphorus, potassium, and magnesium, dysrhythmias, weakness, and edema; slow the feeding as prescribed and replace electrolytes. Normal range is 3.0 to 4.5 mg/dL for phosphorus, 3.5 to 5.0 mEq/L for potassium, and 1.3 to 2.1 mEq/L for magnesium.",
           "coverage": "Covered in Lecture PPT.",
           "coverageDetail": {
             "ppt": "full",
@@ -87853,7 +87853,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Hypertonic solutions (3% sodium chloride for severe hyponatremia or cerebral edema, 10% dextrose in water for hypoglycemia) pull water out of cells. Watch serum sodium, neurologic status and fluid balance, because the risks are hypernatremia, cell dehydration and circulatory overload.",
+          "takeaway": "Hypertonic solutions (3% sodium chloride for severe hyponatremia or cerebral edema, 10% dextrose in water for hypoglycemia) pull water out of cells. Watch serum sodium, neurologic status and fluid balance, because the risks are hypernatremia, cell dehydration and circulatory overload. Normal range is 136 to 145 mEq/L for sodium.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -89698,7 +89698,7 @@
             }
           ],
           "answer": "B",
-          "takeaway": "Diabetic ketoacidosis fluid plan: isotonic fluid first to restore volume, then hypotonic fluid once the blood pressure has recovered. Hypotonic fluid is unsafe while blood pressure is low.",
+          "takeaway": "Diabetic ketoacidosis fluid plan: isotonic fluid first to restore volume, then hypotonic fluid once the blood pressure has recovered. Hypotonic fluid is unsafe while blood pressure is low. Normal range is 136 to 145 mEq/L for sodium.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -90125,7 +90125,7 @@
             "r6": "Appropriate"
           },
           "scoring": "0/1",
-          "takeaway": "Match the fluid to where the water goes. Isotonic stays in the vessels, hypertonic pulls water out of cells, hypotonic pushes water into cells. D5W behaves as hypotonic once the dextrose is used.",
+          "takeaway": "Match the fluid to where the water goes. Isotonic stays in the vessels, hypertonic pulls water out of cells, hypotonic pushes water into cells. D5W behaves as hypotonic once the dextrose is used. Normal range is 136 to 145 mEq/L for sodium and 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -91103,7 +91103,7 @@
             }
           ],
           "answer": "C",
-          "takeaway": "Evaluate a transfusion against its expected result: hemoglobin rises about 1 g/dL per unit of packed red blood cells. A much smaller rise in a bleeding patient points to ongoing blood loss. A temperature rise of 1 °C or more, with chills, suggests a febrile reaction.",
+          "takeaway": "Evaluate a transfusion against its expected result: hemoglobin rises about 1 g/dL per unit of packed red blood cells. A much smaller rise in a bleeding patient points to ongoing blood loss. A temperature rise of 1 °C or more, with chills, suggests a febrile reaction. Normal range is 12 to 18 g/dL for hemoglobin.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -92391,7 +92391,7 @@
             "D",
             "E"
           ],
-          "takeaway": "Before any transfusion, two licensed nurses independently verify the product label against the patient's identification band, the ABO and Rh type, the unit number and the expiration date, and both sign the transfusion record.",
+          "takeaway": "Before any transfusion, two licensed nurses independently verify the product label against the patient's identification band, the ABO and Rh type, the unit number and the expiration date, and both sign the transfusion record. Normal range is 12 to 18 g/dL for hemoglobin.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -92803,7 +92803,7 @@
             "r6": "Cryoprecipitate"
           },
           "scoring": "0/1",
-          "takeaway": "Match the product to what is missing: red cells for oxygen carrying, plasma for clotting factors, platelets for a low count, and cryoprecipitate for fibrinogen and factor VIII.",
+          "takeaway": "Match the product to what is missing: red cells for oxygen carrying, plasma for clotting factors, platelets for a low count, and cryoprecipitate for fibrinogen and factor VIII. Normal range is 150,000 to 400,000/mm3 for platelets and 12 to 18 g/dL for hemoglobin.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -93340,7 +93340,7 @@
             }
           ],
           "answer": "A",
-          "takeaway": "When an infection and a metabolic change appear together, look for the cause that links them. Sepsis raises glucose and causes confusion; the falling blood pressure is the life threatening part. Treat the glucose, but address perfusion first.",
+          "takeaway": "When an infection and a metabolic change appear together, look for the cause that links them. Sepsis raises glucose and causes confusion; the falling blood pressure is the life threatening part. Treat the glucose, but address perfusion first. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
@@ -93450,7 +93450,7 @@
             "r7": "Not anticipated"
           },
           "scoring": "0/1",
-          "takeaway": "For a catheter related bloodstream infection: blood cultures times 2, IV antibiotics, and removal of the catheter if needed. Each local or mechanical complication has its own treatment; do not borrow it. TPN never moves to a peripheral vein.",
+          "takeaway": "For a catheter related bloodstream infection: blood cultures times 2, IV antibiotics, and removal of the catheter if needed. Each local or mechanical complication has its own treatment; do not borrow it. TPN never moves to a peripheral vein. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "partial",
@@ -93652,7 +93652,7 @@
             "r7": "Shows improvement"
           },
           "scoring": "0/1",
-          "takeaway": "Evaluate the infection and the new risks the treatment created. The fever, blood pressure, mental status and heart rate show the infection responding. Low glucose when dextrose stops and chemical phlebitis from a hypertonic solution in a peripheral vein both require follow up.",
+          "takeaway": "Evaluate the infection and the new risks the treatment created. The fever, blood pressure, mental status and heart rate show the infection responding. Low glucose when dextrose stops and chemical phlebitis from a hypertonic solution in a peripheral vein both require follow up. Normal range is 74 to 106 mg/dL for fasting blood glucose.",
           "coverage": "Covered in the Infusion Therapy lecture slides.",
           "coverageDetail": {
             "ppt": "full",
