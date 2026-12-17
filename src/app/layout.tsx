@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import LavaBackground from "./components/LavaBackground";
 import TiltEffect from "./components/Tilt/TiltEffect";
 import "./globals.css";
 
@@ -7,8 +6,6 @@ export const metadata: Metadata = {
   title: "tom",
   description: "site de tom",
 };
-
-const WEBKIT_SCRIPT = `(function(){try{var u=navigator.userAgent;if(/iP(hone|ad|od)|Android|Mobi/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)||window.matchMedia("(max-width: 1023px)").matches||/[?&]lava=canvas/.test(location.search)){document.documentElement.classList.add("no-goo");}}catch(e){}})();`;
 
 const THEME_SCRIPT = `(function(){try{if(localStorage.getItem("theme")==="light"){document.documentElement.setAttribute("data-theme","light");}}catch(e){}})();`;
 
@@ -37,10 +34,9 @@ export default function RootLayout({
         />
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <script dangerouslySetInnerHTML={{ __html: MOTION_SCRIPT }} />
-        <script dangerouslySetInnerHTML={{ __html: WEBKIT_SCRIPT }} />
       </head>
       <body>
-        <LavaBackground />
+        <div className="backdrop" aria-hidden />
         <TiltEffect />
         {children}
       </body>

@@ -2,14 +2,8 @@
 import { Fragment, useRef, useState } from "react";
 import { OptionType, PoolType, poolsOf, QuestionType } from "./Questions";
 import Temps from "./Temps";
+import SLUMP from "./Slump";
 
-const SHAKE = [
-  { transform: "translateX(0)" },
-  { transform: "translateX(-7px)" },
-  { transform: "translateX(6px)" },
-  { transform: "translateX(-4px)" },
-  { transform: "translateX(0)" },
-];
 const POP = [
   { transform: "scale(1)" },
   { transform: "scale(1.03)" },
@@ -186,8 +180,8 @@ const Bowtie = ({
       node &&
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
-      node.animate(hit ? POP : SHAKE, {
-        duration: hit ? 460 : 480,
+      node.animate(hit ? POP : SLUMP, {
+        duration: hit ? 460 : 900,
         easing: "ease-out",
       });
     }

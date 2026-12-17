@@ -570,7 +570,7 @@ const Row = ({
       aria-hidden
       className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border-2 border-solid ${
         on
-          ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-white"
+          ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-[var(--on-accent)]"
           : "border-[var(--border-color)]"
       }`}
     >
@@ -1007,7 +1007,7 @@ const Study = ({
         </div>
       </section>
 
-      <div className="sticky bottom-4 z-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-2xl bg-[var(--container-color)] p-4 shadow-2xl">
+      <div className="sticky bottom-4 z-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-2xl bg-[var(--popover-color)] p-4 shadow-2xl">
         <p className="text-[var(--text-color)]">
           <span className="text-2xl font-bold text-[var(--title-color)]">
             {total}

@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { PiCheckBold, PiFastForwardBold } from "react-icons/pi";
 import Shell from "./Shell";
 import {
@@ -201,31 +202,33 @@ const Round = ({ category }: { category: CategoryType }) => {
           </>
         )}
 
-        {phase === "paused" && (
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-label="Ready for next word?"
-            className="fixed inset-0 z-20 flex items-center justify-center bg-[rgba(0,0,0,0.55)] px-6"
-          >
-            <div className="w-full max-w-[380px] animate-fadeIn rounded-xl bg-[var(--container-color)] p-7 text-center shadow-xl">
-              <h2 className="mb-2 text-2xl font-bold text-[var(--title-color)]">
-                Ready for next word?
-              </h2>
-              <p className="mb-6 text-sm text-[var(--muted-color)]">
-                Switching guessers?
-              </p>
-              <button
-                type="button"
-                autoFocus
-                onClick={resume}
-                className={primary}
-              >
-                Ready
-              </button>
-            </div>
-          </div>
-        )}
+        {phase === "paused" &&
+          createPortal(
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-label="Ready for next word?"
+              className="fixed inset-0 z-20 flex items-center justify-center bg-[rgba(0,0,0,0.55)] px-6"
+            >
+              <div className="w-full max-w-[380px] animate-fadeIn rounded-xl bg-[var(--popover-color)] p-7 text-center shadow-xl">
+                <h2 className="mb-2 text-2xl font-bold text-[var(--title-color)]">
+                  Ready for next word?
+                </h2>
+                <p className="mb-6 text-sm text-[var(--muted-color)]">
+                  Switching guessers?
+                </p>
+                <button
+                  type="button"
+                  autoFocus
+                  onClick={resume}
+                  className={primary}
+                >
+                  Ready
+                </button>
+              </div>
+            </div>,
+            document.body,
+          )}
 
         {phase === "done" && (
           <>

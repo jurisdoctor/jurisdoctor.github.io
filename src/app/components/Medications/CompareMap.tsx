@@ -676,7 +676,7 @@ const CompareMap = ({
                   return (
                     <div
                       role="tooltip"
-                      className="pointer-events-none absolute z-20 rounded-2xl border border-solid p-4 text-left shadow-2xl backdrop-blur"
+                      className="pointer-events-none absolute z-20 rounded-2xl border border-solid p-4 text-left shadow-2xl"
                       style={{
                         width: tipWidth,
                         left: Math.min(
@@ -692,7 +692,7 @@ const CompareMap = ({
                           below ? spaceBelow : spaceAbove,
                         ),
                         overflow: "hidden",
-                        background: "var(--container-color)",
+                        background: "var(--popover-color)",
                         borderColor: COLORS[activeLine.tone],
                       }}
                     >
@@ -759,7 +759,7 @@ const CompareMap = ({
                     <li
                       key={line.key}
                       id={`pair-${line.key}`}
-                      className={`rounded-xl border-l-4 border-solid bg-[var(--body-color)] p-4 duration-300 ${
+                      className={`rounded-xl border border-solid bg-[var(--body-color)] p-4 duration-300 ${
                         selected ? "pair-flash" : ""
                       }`}
                       style={

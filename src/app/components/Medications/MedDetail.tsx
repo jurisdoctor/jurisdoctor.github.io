@@ -296,13 +296,9 @@ const Label = ({
   small?: boolean;
 }) => (
   <span
-    className={`inline-flex w-fit items-center rounded-xl font-bold ${
-      small ? "px-3 py-1 text-xs" : "px-3.5 py-1.5 text-sm"
+    className={`inline-flex w-fit items-center text-[var(--muted-color)] ${
+      small ? "text-xs" : "text-sm"
     }`}
-    style={{
-      color: "var(--accent-ink)",
-      background: "color-mix(in srgb, var(--accent) 20%, transparent)",
-    }}
   >
     {children}
   </span>
@@ -393,7 +389,7 @@ const Condensed = ({ card }: { card: CondensedType }) => {
           <div className="mt-4 grid gap-y-4">
             {steps.map(([number, items]) => (
               <div key={number}>
-                <p className="mb-2text-xs font-bold uppercase tracking-wide text-[var(--accent-ink)]">
+                <p className="mb-2 text-xs font-bold text-[var(--muted-color)]">
                   {items[0].cjmm}
                 </p>
                 <ul className="grid gap-y-2.5">
@@ -583,7 +579,7 @@ const MedDetail = ({
         data-tilt
         className={
           danger
-            ? "rounded-2xl border-2 border-solid border-[var(--primary-color)] bg-[var(--container-color)] p-5 [background-image:linear-gradient(color-mix(in_srgb,var(--primary-color)_8%,transparent),color-mix(in_srgb,var(--primary-color)_8%,transparent))] sm:p-4"
+            ? "rounded-2xl border-2 border-solid border-[var(--primary-color)] bg-[var(--container-color)] p-5 sm:p-4"
             : plain
         }
       >
@@ -620,44 +616,14 @@ const MedDetail = ({
           className={`relative sm:px-5 sm:pb-5 sm:pt-5 ${
             nclex ? "px-6 pb-4 pt-5" : "px-7 pb-6 pt-7"
           }`}
-          style={{
-            background:
-              "linear-gradient(135deg, color-mix(in srgb, var(--accent) 34%, var(--container-color)) 0%, color-mix(in srgb, var(--accent) 8%, var(--container-color)) 100%)",
-          }}
         >
-          <button
-            type="button"
-            onClick={onPick}
-            disabled={pickedFull}
-            aria-pressed={picked}
-            aria-label={
-              picked
-                ? `Remove ${med.generic} from the interaction check`
-                : `Add ${med.generic} to the interaction check`
-            }
-            title={
-              picked
-                ? "On your interaction-check list. Tap to remove"
-                : pickedFull
-                  ? "The interaction-check list is full (8)"
-                  : "Add to the interaction check"
-            }
-            className={`absolute right-5 top-5 flex h-11 w-11 items-center justify-center rounded-full border-2 border-solid backdrop-blur duration-300 disabled:cursor-not-allowed disabled:opacity-40 sm:right-3 sm:top-3 ${
-              picked
-                ? "border-[hsl(156,100%,42%)] bg-[hsl(156,100%,42%)] text-white hover:brightness-110"
-                : "border-[var(--title-color)] bg-[var(--container-color)] text-[var(--title-color)] hover:scale-105"
-            }`}
-          >
-            {picked ? <PiCheckBold size={22} /> : <PiPlusBold size={24} />}
-          </button>
-
           <p
             className="mb-1 text-xs font-bold uppercase tracking-[0.14em]"
-            style={{ color: "var(--accent-ink)" }}
+            style={{ color: "var(--muted-color)" }}
           >
             {med.group}
           </p>
-          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 pr-14">
+          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <h2
               className={`font-bold tracking-tight text-[var(--title-color)] sm:text-3xl ${
                 nclex ? "text-4xl" : "text-5xl sm:text-4xl"
@@ -682,11 +648,37 @@ const MedDetail = ({
               ))}
             </div>
           )}
+          <button
+            type="button"
+            onClick={onPick}
+            disabled={pickedFull}
+            aria-pressed={picked}
+            aria-label={
+              picked
+                ? `Remove ${med.generic} from the interaction check`
+                : `Add ${med.generic} to the interaction check`
+            }
+            title={
+              picked
+                ? "On your interaction-check list. Tap to remove"
+                : pickedFull
+                  ? "The interaction-check list is full (8)"
+                  : "Add to the interaction check"
+            }
+            className={`mt-5 flex h-11 items-center justify-center gap-x-2 rounded-lg px-6 text-sm font-medium duration-300 disabled:cursor-not-allowed disabled:opacity-40 sm:w-full ${
+              picked
+                ? "bg-[rgb(var(--success-rgb))] text-white"
+                : "bg-[var(--primary-color)] text-[var(--on-primary)] hover:opacity-90"
+            }`}
+          >
+            {picked ? <PiCheckBold size={16} /> : <PiPlusBold size={16} />}
+            {picked ? "Added" : "Add to interaction check"}
+          </button>
         </header>
 
         {!nclex && med.highlight.critical && (
-          <div className="crit-glow border-y border-solid border-[var(--primary-color)] bg-[var(--container-color)] px-7 py-4 [background-image:linear-gradient(color-mix(in_srgb,var(--primary-color)_10%,transparent),color-mix(in_srgb,var(--primary-color)_10%,transparent))] sm:px-5">
-            <p className="mb-1 text-[11px] font-bold uppercase tracking-wide text-[var(--primary-color)]">
+          <div className="border-y border-solid border-[var(--primary-color)] bg-[var(--container-color)] px-7 py-4 sm:px-5">
+            <p className="mb-1 text-[11px] font-bold uppercase tracking-wide text-[var(--accent-color)]">
               Do not miss
             </p>
             <Critical

@@ -97,7 +97,7 @@ export const SuggestModal = ({ onClose }: { onClose: () => void }) => {
         aria-modal="true"
         aria-label="Suggest a medication"
         onClick={(event) => event.stopPropagation()}
-        className="m-auto w-full max-w-[28rem] animate-fadeIn rounded-2xl bg-[var(--container-color)] p-6 shadow-2xl md:p-4"
+        className="m-auto w-full max-w-[28rem] animate-fadeIn rounded-2xl bg-[var(--popover-color)] p-6 shadow-2xl md:p-4"
       >
         <div
           className={`flex items-start gap-x-4 ${

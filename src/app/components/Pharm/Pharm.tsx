@@ -109,14 +109,14 @@ const Finale = ({
       <div className="grid gap-y-4">
         {habit && (
           <div
-            className={`rounded-lg border-l-4 px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass.idea}`}
+            className={`rounded-lg border px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass.idea}`}
           >
             <span className="mr-1 font-semibold">Your commitment:</span>
             {habit}
           </div>
         )}
         <div
-          className={`rounded-lg border-l-4 px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass.takeaway}`}
+          className={`rounded-lg border px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass.takeaway}`}
         >
           <span className="mr-1 font-semibold">Remember:</span>
           check → think → act → recheck. Every med, every time.
@@ -253,7 +253,7 @@ const Pharm = () => {
         return (
           <div
             key={key}
-            className={`rounded-lg border-l-4 px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass[block.tone]}`}
+            className={`rounded-lg border px-4 py-3 text-sm text-[var(--title-color)] ${calloutClass[block.tone]}`}
           >
             <span className="mr-1 font-semibold">{block.title}:</span>
             {block.text}
@@ -504,7 +504,7 @@ const Pharm = () => {
           delay={140}
           className="flex items-start gap-8 xl:flex-col xl:gap-6"
         >
-          <nav className="sticky top-8 w-72 shrink-0 rounded-xl bg-[var(--glass-bg)] p-4 shadow-xl backdrop-blur-xl xl:static xl:w-full">
+          <nav className="sticky top-8 w-72 shrink-0 rounded-xl bg-[var(--glass-bg)] p-4 shadow-xl xl:static xl:w-full">
             <button
               type="button"
               onClick={() => setNavOpen((open) => !open)}
@@ -578,7 +578,7 @@ const Pharm = () => {
             </div>
           </nav>
 
-          <div className="min-w-0 flex-1 rounded-xl bg-[var(--glass-bg)] p-7 shadow-xl backdrop-blur-xl xl:w-full sm:p-4">
+          <div className="min-w-0 flex-1 rounded-xl bg-[var(--glass-bg)] p-7 shadow-xl xl:w-full sm:p-4">
             {step.final ? (
               <Finale state={state} onReview={() => go(1)} />
             ) : (

@@ -97,7 +97,6 @@ const MedRow = ({
   med,
   query,
   showGroup,
-  accent,
   delay,
   onOpen,
   picked,
@@ -107,27 +106,24 @@ const MedRow = ({
   med: MedType;
   query: string;
   showGroup: boolean;
-  accent: string;
   delay: number;
   onOpen: (id: string) => void;
   picked: boolean;
   pickedFull: boolean;
   onPick: () => void;
 }) => (
-  <div className="relative h-full" data-tilt>
+  <div
+    className="flex h-full flex-col rounded-2xl bg-[var(--container-color)]"
+    data-tilt
+  >
     <button
       type="button"
       onClick={() => onOpen(med.id)}
-      className="group flex h-full w-full items-start gap-x-4 rounded-xl bg-[var(--container-color)] px-5 py-4 text-left shadow-xl duration-300 hover:shadow-2xl sm:px-4"
+      className="group flex w-full flex-1 items-start rounded-2xl bg-transparent px-6 pt-6 text-left sm:px-5"
     >
-      <span
-        aria-hidden
-        className="w-1.5 shrink-0 self-stretch rounded-sm"
-        style={{ background: accent }}
-      />
       <span className="min-w-0 flex-1">
-        <span className="flex flex-wrap items-center gap-x-2 gap-y-1.5 pr-8">
-          <span className="text-lg font-bold text-[var(--title-color)]">
+        <span className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
+          <span className="text-2xl leading-tight text-[var(--title-color)]">
             <Marked text={med.generic} query={query} />
           </span>
           <Badges med={med} />
@@ -150,10 +146,6 @@ const MedRow = ({
           <span className="mt-1 grid gap-y-1.5 text-sm leading-relaxed text-[var(--text-color)]">
             {med.why_this_one.points.map((point) => (
               <span key={point} className="flex gap-x-2.5">
-                <span
-                  aria-hidden
-                  className="mt-[0.55em] h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--chip-blue-border)]"
-                />
                 <span className="min-w-0">
                   <Marked text={point} query={query} />
                 </span>
@@ -166,10 +158,6 @@ const MedRow = ({
           </span>
         )}
       </span>
-      <PiCaretRightBold
-        aria-hidden
-        className="shrink-0 self-center text-[var(--muted-color)] duration-300 group-hover:translate-x-0.5 group-hover:text-[var(--title-color)]"
-      />
     </button>
     <button
       type="button"
@@ -188,26 +176,25 @@ const MedRow = ({
             ? "The interaction-check list is full (8)"
             : "Add to the interaction check"
       }
-      className={`absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border-2 border-solid duration-300 disabled:cursor-not-allowed disabled:opacity-40 ${
+      className={`mx-6 mb-6 mt-5 flex h-11 items-center justify-center gap-x-2 rounded-lg text-sm font-medium duration-300 disabled:cursor-not-allowed disabled:opacity-40 sm:mx-5 ${
         picked
-          ? "border-[hsl(156,100%,42%)] bg-[hsl(156,100%,42%)] text-white hover:brightness-110"
-          : "border-[var(--muted-color)] bg-[var(--container-color)] text-[var(--title-color)] hover:scale-105 hover:border-[var(--title-color)]"
+          ? "bg-[rgb(var(--success-rgb))] text-white"
+          : "bg-[var(--primary-color)] text-[var(--on-primary)] hover:opacity-90"
       }`}
     >
-      {picked ? <PiCheckBold size={16} /> : <PiPlusBold size={18} />}
+      {picked ? <PiCheckBold size={16} /> : <PiPlusBold size={16} />}
+      {picked ? "Added" : "Add to interaction check"}
     </button>
   </div>
 );
 
 const GroupCard = ({
   group,
-  index,
   query,
   selected,
   onPick,
 }: {
   group: GroupType;
-  index: number;
   query: string;
   selected: boolean;
   onPick: () => void;
@@ -217,21 +204,16 @@ const GroupCard = ({
     onClick={onPick}
     aria-pressed={selected}
     data-tilt
-    className={`flex h-full items-center gap-x-4 rounded-xl px-5 py-4 text-left shadow-xl duration-300 ${
+    className={`flex h-full items-center gap-x-4 rounded-2xl px-6 py-5 text-left duration-300 ${
       selected
         ? "bg-[var(--chip-blue-soft)]"
-        : "bg-[var(--container-color)] hover:shadow-2xl"
+        : "bg-[var(--container-color)] hover:brightness-125"
     }`}
   >
-    <span
-      aria-hidden
-      className="w-1.5 shrink-0 self-stretch rounded-sm"
-      style={{ background: accentOf(index) }}
-    />
     <span className="min-w-0 flex-1">
       <span
         title={group.name}
-        className="block text-lg font-bold leading-tight text-[var(--title-color)]"
+        className="block text-xl leading-tight text-[var(--title-color)]"
       >
         {group.name.split(" ").map((word, position) => (
           <Fragment key={position}>
@@ -246,13 +228,8 @@ const GroupCard = ({
         {group.count} {group.count === 1 ? "medication" : "medications"}
       </span>
     </span>
-    {selected ? (
+    {selected && (
       <PiXBold aria-hidden className="shrink-0 text-[var(--muted-color)]" />
-    ) : (
-      <PiCaretRightBold
-        aria-hidden
-        className="shrink-0 text-[var(--muted-color)]"
-      />
     )}
   </button>
 );
@@ -265,20 +242,18 @@ const ClassFilter = ({
   picked,
   onPick,
   labelOf,
-  accent,
 }: {
   classes: [string, number][];
   total: number;
   picked: string | null;
   onPick: (name: string | null) => void;
   labelOf: Record<string, string>;
-  accent: string;
 }) => {
   const chip =
     "inline-flex items-center gap-x-1.5 rounded-md border border-solid px-3 py-1.5 text-sm font-bold duration-300";
   const lit = {
-    borderColor: accent,
-    background: `color-mix(in srgb, ${accent} 18%, transparent)`,
+    borderColor: "var(--chip-blue-border)",
+    background: "var(--chip-blue-soft)",
   };
   return (
     <div
@@ -357,7 +332,7 @@ const Tray = ({
     <div
       role="region"
       aria-label="Medications picked for the interaction check"
-      className="pointer-events-auto flex max-h-[40dvh] w-full max-w-[52rem] animate-fadeIn flex-wrap items-center gap-x-4 gap-y-3 overflow-y-auto rounded-2xl bg-[var(--container-color)] p-3 shadow-2xl"
+      className="pointer-events-auto flex max-h-[40dvh] w-full max-w-[52rem] animate-fadeIn flex-wrap items-center gap-x-4 gap-y-3 overflow-y-auto rounded-2xl bg-[var(--popover-color)] p-3 shadow-2xl"
     >
       <div className="flex min-w-0 flex-1 basis-[18rem] flex-wrap items-center gap-2">
         <span className="mr-1 flex items-center gap-x-2 text-sm font-bold text-[var(--title-color)]">
@@ -408,43 +383,12 @@ const Tray = ({
 const SourcesNote = ({ clearTray }: { clearTray: boolean }) => {
   const link =
     "underline decoration-[var(--muted-color)] underline-offset-2 duration-300 hover:text-[var(--title-color)]";
-  const card = useRef<HTMLDivElement>(null);
-  const skirt = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const place = () => {
-      const strip = skirt.current;
-      const box = card.current?.getBoundingClientRect();
-      if (!strip || !box) return;
-      strip.style.left = `${box.left}px`;
-      strip.style.width = `${box.width}px`;
-      const root = document.documentElement;
-      const atEnd =
-        window.scrollY + window.innerHeight >= root.scrollHeight - 2;
-      strip.style.display = atEnd ? "block" : "none";
-    };
-    place();
-    window.addEventListener("scroll", place, { passive: true });
-    window.addEventListener("resize", place);
-    const watcher = new ResizeObserver(place);
-    watcher.observe(document.body);
-    return () => {
-      window.removeEventListener("scroll", place);
-      window.removeEventListener("resize", place);
-      watcher.disconnect();
-    };
-  }, []);
 
   return (
     <footer className="relative z-10 mx-auto mt-auto w-full max-w-[1080px] px-10 md:px-6">
       <div
-        ref={skirt}
-        aria-hidden
-        className="pointer-events-none fixed bottom-0 -z-[1] hidden h-20 bg-[var(--container-color)]"
-      />
-      <div
-        ref={card}
-        className={`rounded-b-none rounded-t-xl bg-[var(--container-color)] px-6 pt-5 text-center text-sm leading-relaxed text-[var(--muted-color)] shadow-[0_-8px_24px_rgba(0,0,0,0.25)] ${
+        className={`rounded-b-none rounded-t-xl bg-[var(--container-color)] px-6 pt-5 text-center text-sm leading-relaxed text-[var(--muted-color)] border border-b-0 border-solid border-[var(--border-color)] !shadow-none ${
           clearTray ? "pb-32" : "pb-5"
         }`}
       >
@@ -927,6 +871,7 @@ const Medications = () => {
                   </>
                 ) : med ? (
                   <MedDetail
+                    accent="var(--accent-color)"
                     med={med}
                     neighbours={neighbours}
                     onOpen={openMed}
@@ -936,7 +881,6 @@ const Medications = () => {
                       !picked.includes(med.id) && picked.length >= MAX_COMPARE
                     }
                     onPick={() => togglePicked(med.id)}
-                    accent={accentFor(med.group)}
                     nclex={nclexOnly}
                   />
                 ) : group ? (
@@ -948,7 +892,6 @@ const Medications = () => {
                         picked={classPick}
                         onPick={setClassPick}
                         labelOf={guide.filters.label_of}
-                        accent={accentOf(groupIndex)}
                       />
                     )}
                     {matches.length === 0 ? (
@@ -970,7 +913,6 @@ const Medications = () => {
                             query={query}
                             delay={Math.min(position, 10) * 0.07}
                             showGroup={false}
-                            accent={accentOf(groupIndex)}
                             picked={picked.includes(entry.id)}
                             pickedFull={
                               !picked.includes(entry.id) &&
@@ -995,9 +937,6 @@ const Medications = () => {
                             <GroupCard
                               key={entry.name}
                               group={entry}
-                              index={guide.groups.findIndex(
-                                (one) => one.name === entry.name,
-                              )}
                               query={query}
                               selected={false}
                               onPick={() => openGroup(entry.name)}
@@ -1025,7 +964,6 @@ const Medications = () => {
                               query={query}
                               delay={Math.min(position, 10) * 0.07}
                               showGroup
-                              accent={accentFor(entry.group)}
                               picked={picked.includes(entry.id)}
                               pickedFull={
                                 !picked.includes(entry.id) &&
@@ -1045,9 +983,6 @@ const Medications = () => {
                       <GroupCard
                         key={entry.name}
                         group={entry}
-                        index={guide.groups.findIndex(
-                          (one) => one.name === entry.name,
-                        )}
                         query=""
                         selected={false}
                         onPick={() => openGroup(entry.name)}

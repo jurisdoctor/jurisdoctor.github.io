@@ -3,79 +3,76 @@
 @tailwind utilities;
 
 :root {
-  --primary-color: #4069e1;
-  --on-primary: #fff;
-  --accent-color: #f4a825;
-  --title-color: #f7f8fa;
-  --text-color: #d5d8e0;
-  --body-color: #14161b;
-  --container-color: #1d2027;
-  --muted-color: #8a90a0;
-  --track-color: #2b2f3a;
-  --icon-muted-color: #5c6272;
-  --border-color: #2b2f3a;
-  --scroll-icon-color: #b8bdc9;
-  --chip-blue: #0034c5;
-  --chip-blue-soft: #14245a;
-  --chip-blue-border: #f4a825;
-  --chip-blue-track: #2a4db0;
-  --case-label-color: #f4a825;
-  --chip-amber: #4a3510;
-  --glass-bg: #1b1e25;
-  --glass-bg-soft: #16181e;
-  --glass-border: #2b2f3a;
-  --danger-color: #f0524c;
-  --warning-color: #f4a825;
-  --lava-1: #4069e1;
-  --lava-2: #7b5ce6;
-  --lava-3: #f4a825;
-  --lava-4: #f769dd;
-  --lava-5: #10808e;
-  --shape-a: #7b5ce6;
-  --shape-b: #f4a825;
-  --shape-c: #4069e1;
-  --shape-d: #f769dd;
-  --lava-opacity: 0.4;
-  --lava-blend: screen;
+  --primary-color: #ffffff;
+  --on-primary: #10222b;
+  --accent-color: #f6dc93;
+  --title-color: #ffffff;
+  --text-color: rgba(255, 255, 255, 0.86);
+  --body-color: #10222b;
+  --container-color: rgba(10, 26, 34, 0.5);
+  --muted-color: rgba(255, 255, 255, 0.66);
+  --track-color: rgba(255, 255, 255, 0.18);
+  --icon-muted-color: rgba(255, 255, 255, 0.45);
+  --border-color: rgba(255, 255, 255, 0.15);
+  --scroll-icon-color: #ffffff;
+  --chip-blue: rgba(255, 255, 255, 0.16);
+  --chip-blue-soft: rgba(246, 220, 147, 0.14);
+  --chip-blue-border: #f6dc93;
+  --chip-blue-track: rgba(255, 255, 255, 0.22);
+  --case-label-color: #f6dc93;
+  --chip-amber: rgba(246, 220, 147, 0.2);
+  --glass-bg: rgba(10, 26, 34, 0.5);
+  --glass-bg-soft: rgba(10, 26, 34, 0.3);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --danger-color: #f0605a;
+  --warning-color: #f6dc93;
+  --shape-a: rgba(255, 255, 255, 0.6);
+  --shape-b: #f6dc93;
+  --shape-c: #ffffff;
+  --shape-d: #f6dc93;
   --success-rgb: 30, 170, 70;
+  --popover-color: #173039;
+  --on-accent: #10222b;
+  --backdrop: radial-gradient(38rem 24rem at 82% 78%, rgba(235, 150, 60, 0.55), transparent 70%),
+    radial-gradient(30rem 22rem at 8% 62%, rgba(16, 52, 64, 0.9), transparent 70%),
+    linear-gradient(180deg, #7fa4ad 0%, #4a727d 38%, #1d3a45 72%, #10222b 100%);
 }
 
 :root[data-theme="light"] {
-  --primary-color: #4069e1;
-  --on-primary: #fff;
-  --accent-color: #1f1f1f;
-  --title-color: #1f1f1f;
-  --text-color: #4a4a4a;
-  --body-color: #f7f8fa;
-  --container-color: #ffffff;
-  --muted-color: #6f6f6f;
-  --track-color: #e4e6ec;
-  --icon-muted-color: #8a90a0;
-  --border-color: #d5d8e0;
-  --chip-blue: #e8eeff;
-  --chip-blue-soft: #f2f5ff;
-  --chip-blue-border: #4069e1;
-  --chip-blue-track: #c7d4fa;
-  --case-label-color: #0034c5;
-  --chip-amber: #ffefc7;
-  --scroll-icon-color: #4a4a4a;
-  --glass-bg: #ffffff;
-  --glass-bg-soft: #f7f8fa;
-  --glass-border: #d5d8e0;
-  --danger-color: #e03131;
-  --warning-color: #b7791f;
-  --lava-1: #4069e1;
-  --lava-2: #7b5ce6;
-  --lava-3: #f4a825;
-  --lava-4: #f769dd;
-  --lava-5: #10808e;
-  --shape-a: #7b5ce6;
-  --shape-b: #f4a825;
-  --shape-c: #4069e1;
-  --shape-d: #f769dd;
-  --lava-opacity: 0.22;
-  --lava-blend: normal;
+  --primary-color: #10222b;
+  --on-primary: #ffffff;
+  --accent-color: #6b4a00;
+  --title-color: #10222b;
+  --text-color: #173038;
+  --body-color: #cbd9dc;
+  --container-color: rgba(255, 255, 255, 0.38);
+  --muted-color: #35525c;
+  --track-color: rgba(16, 34, 43, 0.14);
+  --icon-muted-color: rgba(16, 34, 43, 0.45);
+  --border-color: rgba(255, 255, 255, 0.62);
+  --chip-blue: rgba(16, 34, 43, 0.1);
+  --chip-blue-soft: rgba(214, 164, 40, 0.16);
+  --chip-blue-border: #8a6300;
+  --chip-blue-track: rgba(16, 34, 43, 0.18);
+  --case-label-color: #6b4a00;
+  --chip-amber: rgba(214, 164, 40, 0.24);
+  --scroll-icon-color: #10222b;
+  --glass-bg: rgba(255, 255, 255, 0.38);
+  --glass-bg-soft: rgba(255, 255, 255, 0.24);
+  --glass-border: rgba(255, 255, 255, 0.62);
+  --danger-color: #c92a2a;
+  --warning-color: #7a5600;
+  --shape-a: #4a727d;
+  --shape-b: #8a6300;
+  --shape-c: #10222b;
+  --shape-d: #8a6300;
   --success-rgb: 0, 126, 20;
+  --popover-color: #eef3f4;
+  --on-accent: #ffffff;
+  --backdrop: radial-gradient(38rem 24rem at 82% 78%, rgba(235, 150, 60, 0.45), transparent 70%),
+    radial-gradient(30rem 22rem at 8% 62%, rgba(58, 98, 110, 0.5), transparent 70%),
+    radial-gradient(46rem 26rem at 62% 8%, rgba(255, 255, 255, 0.45), transparent 70%),
+    linear-gradient(180deg, #8aaab3 0%, #a9c0c6 38%, #94adb4 72%, #7d979f 100%);
 }
 
 * {
@@ -169,6 +166,51 @@ h3 {
 
 a {
   text-decoration: none;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  background: var(--backdrop);
+}
+
+:where(
+    .bg-\[var\(--container-color\)\],
+    .bg-\[var\(--glass-bg\)\]
+  ) {
+  box-shadow: inset 0 0 0 1px var(--border-color);
+}
+
+h1,
+h2 {
+  font-weight: 400 !important;
+}
+
+h3 {
+  font-weight: 500 !important;
+}
+
+.bg-\[var\(--container-color\)\]:where(
+    .rounded-xl,
+    .rounded-2xl,
+    .rounded-3xl,
+    .rounded-t-xl
+  ),
+.bg-\[var\(--glass-bg\)\] {
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.bg-\[var\(--container-color\)\]:has([role="listbox"]) {
+  position: relative;
+  z-index: 20;
+}
+
+.uppercase {
+  text-transform: none !important;
+  letter-spacing: normal !important;
 }
 
 button {
@@ -492,46 +534,13 @@ button {
 }
 
 .hl-flow {
-  background-image: linear-gradient(
-    90deg,
-    var(--title-color) 0%,
-    hsl(43, 100%, 66%) 22%,
-    hsl(257, 100%, 90%) 46%,
-    hsl(219, 100%, 76%) 70%,
-    var(--title-color) 100%
-  );
-  background-size: 300% 100%;
-  background-position: 0% 0;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
-
-:root[data-theme="light"] .hl-flow {
-  background-image: linear-gradient(
-    90deg,
-    var(--title-color) 0%,
-    hsl(30, 95%, 42%) 22%,
-    hsl(343, 85%, 50%) 46%,
-    hsl(219, 85%, 52%) 70%,
-    var(--title-color) 100%
-  );
+  color: var(--accent-color);
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .hl-flow {
-    animation:
-      hlIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--hl-delay, 0s) both,
-      hlFlow 6s linear var(--hl-delay, 0s) infinite;
-  }
-  .crit-dot {
-    animation: critPulse 1.8s ease-out infinite;
-  }
-  .crit-glow {
-    animation: critGlow 3.2s ease-in-out infinite;
+    animation: hlIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--hl-delay, 0s)
+      both;
   }
 }
 
@@ -543,15 +552,6 @@ button {
   to {
     opacity: 1;
     filter: blur(0);
-  }
-}
-
-@keyframes hlFlow {
-  from {
-    background-position: 0% 0;
-  }
-  to {
-    background-position: 300% 0;
   }
 }
 
@@ -573,58 +573,6 @@ button {
   50% {
     box-shadow: 0 0 18px 0 hsla(352, 84%, 62%, 0.28);
   }
-}
-
-:root {
-  --lava-scale: 1;
-}
-@media (max-width: 767px) {
-  :root {
-    --lava-scale: 0.7;
-  }
-}
-@media (max-width: 480px) {
-  :root {
-    --lava-scale: 0.55;
-  }
-}
-
-@keyframes lavaDrift {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
-  25% {
-    transform: translate(var(--x1), var(--y1)) scale(1.15);
-  }
-  50% {
-    transform: translate(var(--x2), var(--y2)) scale(0.88);
-  }
-  75% {
-    transform: translate(var(--x3), var(--y3)) scale(1.08);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .lava-blob {
-    animation-name: lavaDrift;
-    animation-timing-function: ease-in-out;
-    animation-iteration-count: infinite;
-  }
-}
-
-.lava-goo {
-  filter: url(#lava-goo-filter);
-}
-
-:root.no-goo .lava-goo {
-  filter: none;
-}
-:root.no-goo .lava-blob {
-  display: none;
-}
-:root.no-goo .lava-canvas {
-  display: block;
 }
 
 .cert-print {
@@ -1326,94 +1274,104 @@ button {
   }
 }
 
-.shake-head,
-.shake-face,
-.shake-ear-left,
-.shake-ear-right {
+.sad-head,
+.sad-face,
+.sad-ear-left,
+.sad-ear-right,
+.sad-tear {
   transform-box: view-box;
 }
 
-.shake-head {
-  transform-origin: 32px 42px;
+.sad-head {
+  transform-origin: 32px 46px;
 }
 
-.shake-ear-left {
+.sad-ear-left {
   transform-origin: 17px 23px;
 }
 
-.shake-ear-right {
+.sad-ear-right {
   transform-origin: 47px 23px;
 }
 
-@keyframes shakeHead {
+@keyframes sadHead {
   0%,
-  64%,
   100% {
-    transform: translateX(0) rotate(0deg);
+    transform: none;
   }
-  8% {
-    transform: translateX(-2px) rotate(-7deg);
-  }
-  22% {
-    transform: translateX(2px) rotate(7deg);
-  }
-  36% {
-    transform: translateX(-2px) rotate(-6deg);
-  }
-  50% {
-    transform: translateX(1.5px) rotate(5deg);
+  30%,
+  75% {
+    transform: translateY(2px) rotate(-11deg);
   }
 }
 
-@keyframes shakeFace {
+@keyframes sadFace {
   0%,
-  64%,
   100% {
-    transform: translateX(0);
+    transform: none;
   }
-  8% {
-    transform: translateX(-4.5px);
-  }
-  22% {
-    transform: translateX(4.5px);
-  }
-  36% {
-    transform: translateX(-4px);
-  }
-  50% {
-    transform: translateX(3px);
+  30%,
+  75% {
+    transform: translateY(1.5px);
   }
 }
 
-@keyframes shakeEar {
+@keyframes sadEarLeft {
   0%,
-  70%,
   100% {
-    transform: rotate(0deg);
+    transform: none;
   }
-  14% {
-    transform: rotate(16deg);
+  35%,
+  75% {
+    transform: translateY(3px) rotate(9deg);
   }
-  28% {
-    transform: rotate(-16deg);
+}
+
+@keyframes sadEarRight {
+  0%,
+  100% {
+    transform: none;
   }
-  42% {
-    transform: rotate(13deg);
+  35%,
+  75% {
+    transform: translateY(3px) rotate(-9deg);
   }
-  56% {
-    transform: rotate(-9deg);
+}
+
+@keyframes sadTear {
+  0%,
+  25% {
+    transform: none;
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(16px);
+    opacity: 1;
+  }
+  90%,
+  100% {
+    transform: translateY(18px);
+    opacity: 0;
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .shake-head {
-    animation: shakeHead 1.6s 0.35s ease-in-out infinite;
+  .sad-head {
+    animation: sadHead 2.6s 0.2s ease-in-out infinite;
   }
-  .shake-face {
-    animation: shakeFace 1.6s 0.35s ease-in-out infinite;
+  .sad-face {
+    animation: sadFace 2.6s 0.2s ease-in-out infinite;
   }
-  .shake-ear-left,
-  .shake-ear-right {
-    animation: shakeEar 1.6s 0.35s ease-in-out infinite;
+  .sad-ear-left {
+    animation: sadEarLeft 2.6s 0.2s ease-in-out infinite;
+  }
+  .sad-ear-right {
+    animation: sadEarRight 2.6s 0.2s ease-in-out infinite;
+  }
+  .sad-tear {
+    animation: sadTear 2.6s 0.2s ease-in infinite;
   }
 }

@@ -23,15 +23,8 @@ import {
   OptionType,
   QuestionType,
 } from "./Questions";
+import SLUMP from "./Slump";
 
-const SHAKE = [
-  { transform: "translateX(0)" },
-  { transform: "translateX(-9px)" },
-  { transform: "translateX(8px)" },
-  { transform: "translateX(-5px)" },
-  { transform: "translateX(3px)" },
-  { transform: "translateX(0)" },
-];
 const POP = [
   { transform: "scale(1)" },
   { transform: "scale(1.035)" },
@@ -62,8 +55,8 @@ const Option = ({
     if (!node || !answered || !chosen) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const animation = node.animate(option.correct ? POP : SHAKE, {
-      duration: option.correct ? 460 : 520,
+    const animation = node.animate(option.correct ? POP : SLUMP, {
+      duration: option.correct ? 460 : 900,
       easing: "ease-out",
     });
 
@@ -89,7 +82,7 @@ const Option = ({
         ? "bg-[var(--danger-color)] text-[var(--on-primary)]"
         : "border-2 border-solid border-[var(--chip-blue-border)] text-[var(--chip-blue-border)]"
     : chosen
-      ? "bg-[var(--chip-blue-border)] text-white"
+      ? "bg-[var(--chip-blue-border)] text-[var(--on-accent)]"
       : "border-2 border-solid border-[var(--chip-blue-border)] text-[var(--chip-blue-border)]";
 
   return (

@@ -15,10 +15,10 @@ const ActivityShell = ({
   children: ReactNode;
 }) => (
   <div
-    className={`rounded-lg border border-l-4 border-solid bg-[var(--body-color)] p-5 duration-300 ${
+    className={`rounded-lg border border border-solid bg-[var(--body-color)] p-5 duration-300 ${
       done
-        ? "border-transparent border-l-[rgb(var(--success-rgb))]"
-        : "border-transparent border-l-[var(--chip-blue-border)]"
+        ? "border-[rgb(var(--success-rgb))]"
+        : "border-[var(--chip-blue-border)]"
     }`}
   >
     <div className="mb-3 flex items-center justify-between gap-x-3">
@@ -553,7 +553,7 @@ export const Fields = ({
                     onClick={() => set(field.key, n)}
                     className={`flex h-9 w-9 items-center justify-center rounded-full border border-solid font-bold duration-150 ${
                       state[field.key] === n
-                        ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-white"
+                        ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-[var(--on-accent)]"
                         : "border-transparent bg-[var(--body-color)] text-[var(--text-color)] hover:border-[var(--chip-blue-border)]"
                     }`}
                   >

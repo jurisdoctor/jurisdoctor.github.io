@@ -9,14 +9,8 @@ import {
 import { PiCaretDownBold } from "react-icons/pi";
 import { useKeepInView } from "./KeepInView";
 import { QuestionType } from "./Questions";
+import SLUMP from "./Slump";
 
-const SHAKE = [
-  { transform: "translateX(0)" },
-  { transform: "translateX(-7px)" },
-  { transform: "translateX(6px)" },
-  { transform: "translateX(-4px)" },
-  { transform: "translateX(0)" },
-];
 const POP = [
   { transform: "scale(1)" },
   { transform: "scale(1.02)" },
@@ -151,7 +145,7 @@ const Blank = ({
           ref={panel}
           role="listbox"
           style={{ left: shift }}
-          className="absolute left-0 top-full z-30 mt-1.5 max-h-72 w-max min-w-full max-w-[min(26rem,calc(100vw-4rem))] animate-fadeIn overflow-auto rounded-xl bg-[var(--container-color)] p-1.5 text-left leading-snug shadow-xl ring-1 ring-[var(--chip-blue-border)]"
+          className="absolute left-0 top-full z-30 mt-1.5 max-h-72 w-max min-w-full max-w-[min(26rem,calc(100vw-4rem))] animate-fadeIn overflow-auto rounded-xl bg-[var(--popover-color)] p-1.5 text-left leading-snug shadow-xl ring-1 ring-[var(--chip-blue-border)]"
         >
           {choices.map((choice, index) => (
             <li
@@ -212,8 +206,8 @@ const Cloze = ({
       node &&
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
-      node.animate(perfect ? POP : SHAKE, {
-        duration: perfect ? 460 : 480,
+      node.animate(perfect ? POP : SLUMP, {
+        duration: perfect ? 460 : 900,
         easing: "ease-out",
       });
     }

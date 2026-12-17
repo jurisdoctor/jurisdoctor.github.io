@@ -2,14 +2,8 @@
 import { useMemo, useRef, useState } from "react";
 import { QuestionType, shuffled } from "./Questions";
 import Temps from "./Temps";
+import SLUMP from "./Slump";
 
-const SHAKE = [
-  { transform: "translateX(0)" },
-  { transform: "translateX(-7px)" },
-  { transform: "translateX(6px)" },
-  { transform: "translateX(-4px)" },
-  { transform: "translateX(0)" },
-];
 const POP = [
   { transform: "scale(1)" },
   { transform: "scale(1.02)" },
@@ -64,8 +58,8 @@ const Ordered = ({
       node &&
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
-      node.animate(perfect ? POP : SHAKE, {
-        duration: perfect ? 460 : 480,
+      node.animate(perfect ? POP : SLUMP, {
+        duration: perfect ? 460 : 900,
         easing: "ease-out",
       });
     }

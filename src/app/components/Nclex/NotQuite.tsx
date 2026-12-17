@@ -43,9 +43,9 @@ const NotQuite = () => (
           [40.5, 64, 4.4],
         ]}
       />
-      <g className="shake-head">
+      <g className="sad-head">
         {[13.5, 50.5].map((x) => (
-          <g key={x} className={x < 32 ? "shake-ear-left" : "shake-ear-right"}>
+          <g key={x} className={x < 32 ? "sad-ear-left" : "sad-ear-right"}>
             <ellipse
               cx={x}
               cy="33"
@@ -59,7 +59,7 @@ const NotQuite = () => (
           </g>
         ))}
         <Fluff line={3.2} puffs={HEAD} />
-        <g className="shake-face">
+        <g className="sad-face">
           <ellipse cx="32" cy="35" rx="10.5" ry="8" fill={CREAM} />
           <circle cx="24.5" cy="25" r="2.8" fill={INK} />
           <circle cx="25.4" cy="24" r="0.9" fill="#ffffff" />
@@ -85,6 +85,14 @@ const NotQuite = () => (
           />
           <circle cx="19.5" cy="33" r="2.4" fill="#F4A58A" opacity="0.55" />
           <circle cx="44.5" cy="33" r="2.4" fill="#F4A58A" opacity="0.55" />
+          <path
+            className="sad-tear"
+            d="M24.5 28.5q2.6 3.6 2.6 5.1a2.6 2.6 0 0 1-5.2 0q0-1.5 2.6-5.1z"
+            fill="#8fd0ff"
+            stroke={INK}
+            strokeWidth="0.8"
+            opacity="0"
+          />
         </g>
       </g>
     </svg>

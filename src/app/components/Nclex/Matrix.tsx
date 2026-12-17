@@ -2,14 +2,8 @@
 import { useRef, useState } from "react";
 import { QuestionType, rowKeys, RowType } from "./Questions";
 import Temps from "./Temps";
+import SLUMP from "./Slump";
 
-const SHAKE = [
-  { transform: "translateX(0)" },
-  { transform: "translateX(-7px)" },
-  { transform: "translateX(6px)" },
-  { transform: "translateX(-4px)" },
-  { transform: "translateX(0)" },
-];
 const POP = [
   { transform: "scale(1)" },
   { transform: "scale(1.02)" },
@@ -41,7 +35,7 @@ const Cell = ({
           ? "border-dashed border-[rgb(var(--success-rgb))] bg-[rgba(var(--success-rgb),0.12)] text-[rgb(var(--success-rgb))]"
           : "border-[#cfc9bb] bg-[var(--container-color)] text-transparent"
     : on
-      ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-white"
+      ? "border-[var(--chip-blue-border)] bg-[var(--chip-blue-border)] text-[var(--on-accent)]"
       : "border-[#cfc9bb] bg-[var(--container-color)] text-transparent hover:border-[var(--chip-blue-border)]";
 
   return (
@@ -125,8 +119,8 @@ const Matrix = ({
       node &&
       !window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
-      node.animate(perfect ? POP : SHAKE, {
-        duration: perfect ? 460 : 480,
+      node.animate(perfect ? POP : SLUMP, {
+        duration: perfect ? 460 : 900,
         easing: "ease-out",
       });
     }

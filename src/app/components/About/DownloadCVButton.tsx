@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 
 const DownloadCVButton = () => {
   const [open, setOpen] = useState(false);
@@ -24,27 +25,29 @@ const DownloadCVButton = () => {
         Download CV
       </button>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/40"
-          onClick={() => setOpen(false)}
-        >
+      {open &&
+        createPortal(
           <div
-            className="mx-4 max-w-sm rounded-xl bg-[var(--container-color)] p-7 text-center shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/40"
+            onClick={() => setOpen(false)}
           >
-            <h3 className="mb-3 text-xl font-bold">Sorry!</h3>
-            <p className="mb-6">It is still in progress!</p>
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              className="inline-block rounded-md border-[1px] border-solid border-transparent bg-[var(--primary-color)] px-8 py-3 font-bold leading-4 text-[var(--on-primary)] shadow-lg"
+            <div
+              className="mx-4 max-w-sm rounded-xl bg-[var(--popover-color)] p-7 text-center shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
             >
-              Got it
-            </button>
-          </div>
-        </div>
-      )}
+              <h3 className="mb-3 text-xl font-bold">Sorry!</h3>
+              <p className="mb-6">It is still in progress!</p>
+              <button
+                type="button"
+                onClick={() => setOpen(false)}
+                className="inline-block rounded-md border-[1px] border-solid border-transparent bg-[var(--primary-color)] px-8 py-3 font-bold leading-4 text-[var(--on-primary)] shadow-lg"
+              >
+                Got it
+              </button>
+            </div>
+          </div>,
+          document.body,
+        )}
     </>
   );
 };

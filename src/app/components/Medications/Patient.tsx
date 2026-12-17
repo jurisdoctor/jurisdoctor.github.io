@@ -97,7 +97,7 @@ const Panel = ({
   children: ReactNode;
 }) => (
   <div
-    className="rounded-md border-l-4 border-solid p-4 text-left"
+    className="rounded-md border border-solid p-4 text-left"
     style={{ borderColor: TONE[tone].color, background: TONE[tone].wash }}
   >
     {title && (
@@ -211,7 +211,7 @@ const Reading = ({
 
   return (
     <li
-      className="rounded-md border-l-4 border-solid"
+      className="rounded-md border border-solid"
       style={{ borderColor: tone.color, background: tone.wash }}
     >
       <button
@@ -524,7 +524,7 @@ export const PatientModal = ({
         aria-modal="true"
         aria-label="Test patient: labs and vitals"
         onClick={(event) => event.stopPropagation()}
-        className="m-auto w-full max-w-[56rem] animate-fadeIn rounded-2xl bg-[var(--container-color)] p-6 shadow-2xl md:p-4"
+        className="m-auto w-full max-w-[56rem] animate-fadeIn rounded-2xl bg-[var(--popover-color)] p-6 shadow-2xl md:p-4"
       >
         <div className="mb-4 flex items-start justify-between gap-x-4">
           <div>

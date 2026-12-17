@@ -2,7 +2,7 @@
 
 import { PiPause, PiSparkle } from "react-icons/pi";
 
-// Flips the saved choice for the lava lamp and floating shapes and reloads so
+// Flips the saved choice for the floating shapes and reloads so
 // both start from a clean state. Both icons are always rendered and CSS shows
 // the right one, so the sidebar never shifts.
 const MotionToggle = () => {
@@ -19,8 +19,8 @@ const MotionToggle = () => {
     <button
       type="button"
       onClick={toggle}
-      aria-label="Turn the lava lamp and floating shapes on or off"
-      title="Turn the lava lamp and floating shapes on or off"
+      aria-label="Turn the floating shapes on or off"
+      title="Turn the floating shapes on or off"
       className="text-xl text-[var(--title-color)] duration-300 hover:text-[var(--accent-color)]"
     >
       <PiSparkle className="motion-on" />
