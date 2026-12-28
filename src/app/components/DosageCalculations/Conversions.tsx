@@ -11,7 +11,7 @@ import {
 const card =
   "rounded-xl bg-[var(--container-color)] p-7 lg:p-5 sm:p-7 shadow-xl animate-fadeIn mb-6 break-inside-avoid";
 const rowClass =
-  "grid grid-cols-[1fr_auto_1fr] items-center gap-x-4 border-b border-solid border-[var(--track-color)] py-2 last:border-none sm:border-none lg:gap-x-2 lg:text-sm md:gap-x-1 md:text-xs sm:flex sm:flex-wrap sm:items-baseline sm:justify-center sm:gap-x-2 sm:text-sm xs:gap-x-1 xs:text-xs";
+  "grid grid-cols-[1fr_auto_1fr] items-center gap-x-4 py-2 lg:gap-x-2 lg:text-sm md:gap-x-1 md:text-xs sm:flex sm:flex-wrap sm:items-baseline sm:justify-center sm:gap-x-2 sm:text-sm xs:gap-x-1 xs:text-xs";
 const tableCard =
   "rounded-xl bg-[var(--container-color)] shadow-xl animate-fadeIn p-7 md:p-4";
 const Table = ({
